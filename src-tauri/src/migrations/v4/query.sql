@@ -15,7 +15,14 @@ CREATE TABLE transactions_new (
     FOREIGN KEY (category_id) REFERENCES categories (id)
 );
 
-INSERT INTO transactions_new SELECT * FROM transactions;
+INSERT INTO transactions_new (
+    id, description, amount, type, create_date, due_date, payment_date,
+    category_id, current_installment, installments, installment_code
+)
+SELECT
+    id, description, amount, type, create_date, due_date, payment_date,
+    category_id, current_installment, installments, installment_code
+FROM transactions;
 DROP TABLE transactions;
 ALTER TABLE transactions_new RENAME TO transactions;
 
@@ -32,7 +39,12 @@ CREATE TABLE recurrences_new (
     FOREIGN KEY (category_id) REFERENCES categories (id)
 );
 
-INSERT INTO recurrences_new SELECT * FROM recurrences;
+INSERT INTO recurrences_new (
+    id, description, amount, type, create_date, due_date, category_id, next_execution_date
+)
+SELECT
+    id, description, amount, type, create_date, due_date, category_id, next_execution_date
+FROM recurrences;
 DROP TABLE recurrences;
 ALTER TABLE recurrences_new RENAME TO recurrences;
 
