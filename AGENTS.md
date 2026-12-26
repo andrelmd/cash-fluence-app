@@ -3,17 +3,16 @@
 Tauri v2 desktop app: React 19 + Vite 7 + Tailwind 4 frontend in `src/`, Rust backend in `src-tauri/`. shadcn/ui (`components.json`, `new-york` style); `@/*` -> `src/*`. UI text and dayjs locale (`pt-br`) are Portuguese.
 
 ## Folder architecture
-Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. Existing files keep their current names; new files follow the Angular-style naming conventions below (do not mass-rename legacy files).
+Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`). Existing symbols keep their legacy `I`/`T` prefixes until a separate cleanup.
 
 ```text
 src/                          # React frontend
 ├── App.tsx, main.tsx, index.css, vite-env.d.ts
 ├── assets/                   # static frontend assets
 ├── components/
-│   ├── layouts/app-layout/   # app shell (+ constants/)
-│   ├── theme/                # theme provider/toggle
-│   ├── ui/                   # shadcn/ui primitives
-│   └── update-checker.tsx, update-notification.tsx
+│   ├── layouts/app-layout/   # app shell (+ constants/app-pages.constants.tsx)
+│   ├── ui/                   # shadcn/ui primitives (*.component.tsx)
+│   └── update-checker.component.tsx, update-notification.component.tsx
 ├── categories/               # feature slice: components/ entities/ helpers/ pages/ services/
 ├── dashboard/                # feature slice: components/ pages/
 ├── transactions/             # feature slice: components/ constants/ entities/ pages/ services/
@@ -22,23 +21,22 @@ src/                          # React frontend
 ├── lock/                     # feature slice: entities/ services/
 ├── settings/                 # feature slice: components/ entities/ pages/ services/
 ├── database/
-│   ├── adapters/             # sqlite.adpater.ts (typo is real)
+│   ├── adapters/             # sqlite.adapter.ts
 │   ├── components/           # database-gate.component.tsx
-│   ├── constants/            # tables.ts, sql-operators.ts
-│   ├── helpers/              # data-mapper.ts, query-builder.ts
-│   ├── interfaces/           # adapter/service/repository contracts
-│   ├── operators/            # query-operators.ts
-│   ├── services/             # database-service-impl.ts singleton
-│   └── types/                # query/where/options types
-├── constants/                # colors.ts, use-query-keys.ts
-├── contexts/                 # period-filter, updater
-├── hooks/                    # TanStack Query fetch/update/delete hooks
-├── helpers/                  # dashboard/balance calculations
-├── interfaces/               # generic entity-service contracts
-├── logger/                   # logger.class.ts (Tauri log bridge)
-├── lib/                      # utils.ts (cn)
-├── types/                    # shared types (color.ts)
-└── utils/                    # case conversion, currency mask/format, query-invalidation.ts
+│   ├── constants/            # tables.constants.ts, sql-operators.constants.ts
+│   ├── helpers/              # data-mapper.helper.ts, query-builder.helper.ts
+│   ├── interfaces/           # adapter/service/repository contracts (*.interface.ts)
+│   ├── operators/            # query-operators.helper.ts
+│   ├── services/             # database.service.ts, database-service-impl.ts singleton
+│   └── types/                # query/where/options types (*.type.ts)
+├── constants/                # colors.constants.ts, use-query-keys.constants.ts
+├── contexts/                 # period-filter.context.tsx, updater.context.tsx, theme.context.tsx
+├── hooks/                    # TanStack Query fetch/update/delete hooks (*.hook.ts)
+├── helpers/                  # dashboard/balance calculations (*.helper.ts)
+├── interfaces/               # generic entity-service contracts (*.interface.ts)
+├── logger/                   # logger.service.ts (Tauri log bridge)
+├── types/                    # shared types (*.type.ts)
+└── utils/                    # case conversion, currency mask/format, cn.util.ts, *.util.ts
 
 src-tauri/                    # Rust backend
 ├── Cargo.toml, build.rs, tauri.conf.json
@@ -61,17 +59,19 @@ Apply to all new or modified code.
 - **SOLID**: one reason to change per file/component; new feature slices follow the existing `*Repository*` / `*Service*` interface + impl pattern; extend generic contracts in `src/database/interfaces` and `src/interfaces` rather than special-casing them; depend on interfaces/contracts and pass dependencies in (`databaseService`, `sqliteAdapter`) instead of constructing I/O inside features; keep interfaces small and focused.
 
 ## Naming & folder conventions (Angular-style)
-Applied strictly to **new files**; existing files keep their names until touched for another reason (e.g. legacy `sqlite.adpater.ts` typo, `Category.ts`, `app-layout/constants/`).
-- **Folders**: kebab-case, as flat as possible. Each feature slice lives in `src/<feature>/` with type folders: `components/`, `pages/`, `services/`, `entities/` (models + repositories), `helpers/`, `constants/`. Shared code only in top-level `src/{components/ui,hooks,helpers,utils,interfaces,types,constants,contexts}`; a feature slice must not import from another feature slice.
+Applied to **all files**; the legacy tree was migrated to these conventions (typo `sqlite.adpater.ts` fixed to `sqlite.adapter.ts`, `Category.ts` -> `category.model.ts`, etc.). Legacy symbol prefixes (`I`/`T`) are excluded from this rule until a separate rename.
+- **Folders**: kebab-case, as flat as possible. Each feature slice lives in `src/<feature>/` with type folders: `components/`, `pages/`, `services/`, `entities/` (models + repositories), `helpers/`, `constants/`. Shared code only in top-level `src/{components/ui,hooks,helpers,utils,interfaces,types,constants,contexts}`; a feature slice must not import from another feature slice. No `src/lib/` folder (`cn` lives in `src/utils/cn.util.ts`).
 - **File names**: kebab-case with an Angular-style type suffix, one primary export per file:
   - `foo.component.tsx` — React component (symbol `Foo`)
   - `foo.page.tsx` — routed page (symbol `FooPage`)
-  - `foo.service.ts` / `foo-service-impl.ts` — service contract / implementation
-  - `foo-repository.ts` / `foo-repository-impl.ts` — repository contract / implementation
-  - `foo.helper.ts` — pure functions; `foo.constants.ts` — constants; `foo.context.tsx` — React context
+  - `foo.service.ts` — service class; `foo-service-impl.ts` — singleton/wiring module exporting its instance
+  - `foo-repository.ts` — repository class; `foo-repository-impl.ts` — singleton/wiring module exporting its instance
+  - `foo.helper.ts` — pure functions/stateless utility classes; `foo.constants.ts` (`*.tsx` only if it contains JSX, e.g. `app-pages.constants.tsx`) — constants/enums; `foo.util.ts` — small stateless utilities (`cn.util.ts`, `format-currency.util.ts`)
+  - `foo.context.tsx` — React context/provider and its hook; `foo.hook.ts` — standalone React hook (`useFoo`)
   - `foo.model.ts` — domain model/class; `foo.interface.ts` / `foo.type.ts` — contracts and types
-  - `foo.spec.ts(x)` — colocated test mirroring the file it tests
-- **Symbols**: PascalCase for components, classes, types, interfaces, enums; camelCase for functions, variables, hooks (`useXxx`); SCREAMING_SNAKE_CASE only for true constants; no `I` prefix on interfaces; component props named `XxxProps`; booleans read as predicates (`isXxx`, `hasXxx`, `canXxx`).
+  - `foo.adapter.ts` — adapter implementations (`sqlite.adapter.ts`)
+  - `foo.spec.ts(x)` — colocated test mirroring the file it tests (`foo.component.spec.tsx`, `foo.helper.spec.ts`, `foo.adapter.spec.ts`, `foo.constants.spec.ts`)
+- **Symbols**: PascalCase for components, classes, types, interfaces, enums; camelCase for functions, variables, hooks (`useXxx`); SCREAMING_SNAKE_CASE only for true constants; no `I` prefix on new interfaces (existing `I*` symbols are legacy, pending cleanup); component props named `XxxProps`; booleans read as predicates (`isXxx`, `hasXxx`, `canXxx`).
 
 ## Commands & verification
 - `npm run tauri dev` is the real dev loop: Tauri runs `beforeDevCommand: npm run dev` and loads `http://localhost:1420` (strict port; Vite watch ignores `src-tauri/**`).
@@ -82,13 +82,13 @@ Applied strictly to **new files**; existing files keep their names until touched
 ## Database (Rust owns the schema)
 - `src-tauri/src/database.rs` owns the database file path: the default is `${VITE_DB_HOST || "cash_fluence"}.db` in `app_config_dir` (read from `dotenv()` in Rust; `.env*` is gitignored and CI injects `VITE_DB_HOST` from repo vars), and a user-selected location is persisted in `database-config.json` in `app_config_dir`. Rust resolves the path, registers migrations for its `sqlite:<path>` URL and exposes `get_database_info`, `ensure_database_directory`, `check_move_destination`, `move_database`, `delete_database`, `reset_database_location`. The frontend (`SqliteAdapter.init()`) loads the URL returned by Rust; never hardcode the DB path in the frontend.
 - `DatabaseGate` (`src/database/components/database-gate.component.tsx`) initializes the database before mounting `RecurrenceProcessor` and `AppLayout`. If the configured directory is unavailable, it blocks the app with a retry screen instead of falling back to another location.
-- Migrations live in `src-tauri/src/migrations/v1..v4/{mod.rs,query.sql}` and are registered explicitly, in order, in `src-tauri/src/lib.rs` `add_migrations`. A new schema change needs both a new module and a `lib.rs` entry; mirror new table names in `src/database/constants/tables.ts` (`Tables` enum).
-- `src/database/` is a generic adapter/service layer: `DataMapper` converts camelCase TS fields <-> snake_case SQL columns and ISO date strings -> dayjs objects, so entities are camelCase while columns are snake_case. `QueryBuilder` handles `where` (arrays = `IN`, `$or`, helper operators from `src/database/operators/query-operators.ts`), `orderBy`, and `upsert` (`conflictTarget`). Every query is logged through Tauri `invoke("log")` -> Rust `println!`.
+- Migrations live in `src-tauri/src/migrations/v1..v4/{mod.rs,query.sql}` and are registered explicitly, in order, in `src-tauri/src/lib.rs` `add_migrations`. A new schema change needs both a new module and a `lib.rs` entry; mirror new table names in `src/database/constants/tables.constants.ts` (`Tables` enum).
+- `src/database/` is a generic adapter/service layer: `DataMapper` converts camelCase TS fields <-> snake_case SQL columns and ISO date strings -> dayjs objects, so entities are camelCase while columns are snake_case. `QueryBuilder` handles `where` (arrays = `IN`, `$or`, helper operators from `src/database/operators/query-operators.helper.ts`), `orderBy`, and `upsert` (`conflictTarget`). Every query is logged through Tauri `invoke("log")` -> Rust `println!`.
 - `databaseService` (`src/database/services/database-service-impl.ts`) is a module-level singleton; initialization is explicit via `databaseService.init()` (with `close()` for move/delete flows), not started at import time.
 
 ## App structure & runtime behavior
 - Feature slices under `src/<feature>/{components,entities,pages,services}` follow a `*Repository*` / `*Service*` interface + impl pattern (`categories`, `transactions`, `plannings`, `recurrences`, `lock`).
-- Query state uses TanStack Query with the `UseQueryKeys` enum (`src/constants/use-query-keys.ts`) and `useInvalidateAll(key)` (`src/utils/query-invalidation.ts`) for cache invalidation.
+- Query state uses TanStack Query with the `UseQueryKeys` enum (`src/constants/use-query-keys.constants.ts`) and `useInvalidateAll(key)` (`src/utils/query-invalidation.util.ts`) for cache invalidation.
 - `App.tsx` mounts `<RecurrenceProcessor />` outside `QueryClientProvider` but inside `<DatabaseGate>`: on every app start it tries `lockService.acquireLock("recurrence_processor")` before processing due recurrences; a held lock is expected when another instance or the same day's run already processed them.
 - Settings (`src/settings/`) has the `DatabaseCard` for moving the database file to another folder (closing the connection, moving `.db`/`-wal`/`-shm`, updating config and relaunching) and deleting it (recreated empty at the same location after relaunch), using `tauri-plugin-dialog` for folder selection.
 
