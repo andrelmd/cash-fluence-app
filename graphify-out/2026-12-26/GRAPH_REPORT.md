@@ -11,7 +11,7 @@
 - Token cost: 26,137 input · 1,179 output
 
 ## Graph Freshness
-- Built from commit: `21106ce5`
+- Built from commit: `e3ea113e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -384,7 +384,7 @@ Cohesion: 0.17
 Nodes (13): ControlledSelect(), IShowIfProps, ShowIf(), CalculatedValues, useUpdateTransaction(), formSchema, RecurrenceForm(), handleOnClose() (+5 more)
 
 ## Knowledge Gaps
-- **36 isolated node(s):** `cash-fluence`, `BETWEEN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL`, `LESS_THAN` (+31 more)
+- **36 isolated node(s):** `DASHBOARD`, `TRANSACTIONS`, `CATEGORIES`, `PLANNINGS`, `RECURRENCES` (+31 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 472 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **29 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -392,16 +392,16 @@ Nodes (13): ControlledSelect(), IShowIfProps, ShowIf(), CalculatedValues, useUpd
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `react` to `categories.tsx`, `app-layout.tsx`, `sidebar.tsx`, `date-filter.tsx`, `Planning`, `pending-transactions-table.tsx`, `dependencies`, `multi-select.tsx`, `package.json`, `app-layout.tsx`, `class-variance-authority`, `dropdown-menu.tsx`, `dialog.tsx`, `sheet.tsx`, `Button`, `calendar.tsx`, `transaction-form.tsx`, `cn`, `recurrence-form.tsx`?**
-  _High betweenness centrality (0.088) - this node is a cross-community bridge._
-- **What connects `cash-fluence`, `BETWEEN`, `GREATER_THAN` to the rest of the system?**
+  _High betweenness centrality (0.077) - this node is a cross-community bridge._
+- **What connects `DASHBOARD`, `TRANSACTIONS`, `CATEGORIES` to the rest of the system?**
   _36 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `query-builder.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.052805280528052806 - nodes in this community are weakly interconnected._
 - **Why does `cn()` connect `cn` to `Button`, `app-layout.tsx`, `sidebar.tsx`, `date-filter.tsx`, `pending-transactions-table.tsx`, `calendar.tsx`, `multi-select.tsx`, `sheet.tsx`, `transaction-form.tsx`, `app-layout.tsx`, `class-variance-authority`, `dropdown-menu.tsx`, `dialog.tsx`?**
-  _High betweenness centrality (0.068) - this node is a cross-community bridge._
+  _High betweenness centrality (0.069) - this node is a cross-community bridge._
 - **Should `@testing-library/react` be split into smaller, more focused modules?**
   _Cohesion score 0.13157894736842105 - nodes in this community are weakly interconnected._
-- **Why does `dayjs` connect `pending-transactions-table.tsx` to `categories.tsx`, `query-builder.ts`, `Button`, `react`, `app-layout.tsx`, `TransactionType`, `date-filter.tsx`, `Tables`, `TSelectOptionsWithoutTable`, `categories.spec.tsx`, `dependencies`, `transaction-form.tsx`, `package.json`, `recurrence-form.tsx`, `dialog.tsx`?**
+- **Why does `Button()` connect `Button` to `categories.tsx`, `app-layout.tsx`, `sidebar.tsx`, `date-filter.tsx`, `Planning`, `pending-transactions-table.tsx`, `calendar.tsx`, `multi-select.tsx`, `app-layout.tsx`, `transaction-form.tsx`, `cn`, `recurrence-form.tsx`, `dropdown-menu.tsx`, `dialog.tsx`?**
   _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
   _Cohesion score 0.12326530612244897 - nodes in this community are weakly interconnected._
