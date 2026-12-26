@@ -1,4 +1,4 @@
-import { ArrowLeftRight, FolderKanban, LayoutDashboard, RefreshCcw, Target } from "lucide-react"
+import { ArrowLeftRight, FolderKanban, LayoutDashboard, RefreshCcw, Settings, Target } from "lucide-react"
 
 export enum AppPage {
 	DASHBOARD = "dashboard",
@@ -6,6 +6,7 @@ export enum AppPage {
 	CATEGORIES = "categories",
 	PLANNINGS = "plannings",
 	RECURRENCES = "recurrences",
+	SETTINGS = "settings",
 }
 
 export const appPages = [
@@ -33,5 +34,10 @@ export const appPages = [
 		icon: <RefreshCcw />,
 		label: "Recorrências",
 		value: AppPage.RECURRENCES,
+	},
+	{
+		icon: <Settings />,
+		label: "Configurações",
+		value: AppPage.SETTINGS,
 	},
 ]
