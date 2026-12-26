@@ -1,21 +1,21 @@
 import { motion } from "framer-motion"
 import { Edit, Trash } from "lucide-react"
-import { useMemo } from "react"
+import { memo } from "react"
 import { Badge } from "../../components/ui/badge"
 import { Button } from "../../components/ui/button"
 import { Card, CardHeader, CardTitle } from "../../components/ui/card"
 import { ColorCircle } from "../../components/ui/color-circle"
 import { CategoryProgressChart } from "../../dashboard/components/category-progress-chart"
-import { useDashboardData } from "../../hooks/use-dashboard-data"
 import { useDeleteCategory } from "../../hooks/use-delete-category"
 import { Category } from "../entities/Category"
 
 interface ICategoryCardProps {
 	category: Category
+	spent: number
 	onEdit?: (category: Category) => void
 }
 
-export const CategoryCard = ({ category, onEdit }: ICategoryCardProps) => {
+export const CategoryCard = memo(({ category, spent, onEdit }: ICategoryCardProps) => {
 	const { color, name, monthlyLimit } = category
 	const { mutateAsync: deleteFn } = useDeleteCategory()
 
@@ -28,12 +28,6 @@ export const CategoryCard = ({ category, onEdit }: ICategoryCardProps) => {
 		e.stopPropagation()
 		await deleteFn(category)
 	}
-
-	const { projectedVsRealizedData } = useDashboardData()
-
-	const spentAmount = useMemo(() => {
-		return projectedVsRealizedData.find((item) => item.category === category.name)?.projected || 0
-	}, [projectedVsRealizedData, category.name])
 
 	return (
 		<motion.div
@@ -53,7 +47,7 @@ export const CategoryCard = ({ category, onEdit }: ICategoryCardProps) => {
 						<div className="flex items-center gap-2">
 							{monthlyLimit && monthlyLimit > 0 ? (
 								<div className="h-20 w-20">
-									<CategoryProgressChart spent={spentAmount} limit={monthlyLimit} />
+									<CategoryProgressChart spent={spent} limit={monthlyLimit} />
 								</div>
 							) : (
 								<div className="flex flex-col items-end">
@@ -84,4 +78,6 @@ export const CategoryCard = ({ category, onEdit }: ICategoryCardProps) => {
 			</Card>
 		</motion.div>
 	)
-}
+})
+
+CategoryCard.displayName = "CategoryCard"
