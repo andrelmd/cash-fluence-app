@@ -9,13 +9,13 @@ import { CategoryProgressChart } from "../../dashboard/components/category-progr
 import { useDeleteCategory } from "../../hooks/use-delete-category.hook"
 import { Category } from "../entities/category.model"
 
-interface ICategoryCardProps {
+interface CategoryCardProps {
 	category: Category
 	spent: number
 	onEdit?: (category: Category) => void
 }
 
-export const CategoryCard = memo(({ category, spent, onEdit }: ICategoryCardProps) => {
+export const CategoryCard = memo(({ category, spent, onEdit }: CategoryCardProps) => {
 	const { color, name, monthlyLimit } = category
 	const { mutateAsync: deleteFn } = useDeleteCategory()
 

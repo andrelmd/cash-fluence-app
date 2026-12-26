@@ -1,8 +1,8 @@
-import { TWhere } from "../types/where.type"
+import { Where } from "../types/where.type"
 
-export interface IUpsertOptions<TEntity> {
+export interface UpsertOptions<TEntity> {
 	table: string
 	data: Partial<TEntity>
-	where?: TWhere<TEntity>
+	where?: Where<TEntity>
 	conflictTarget: Array<keyof TEntity>
 }

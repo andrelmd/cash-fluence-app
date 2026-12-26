@@ -11,7 +11,7 @@ import { useFetchCategories } from "../../hooks/use-fetch-categories.hook"
 import { TransactionType } from "../../transactions/constants/transaction-type.constants"
 import { Recurrence } from "../entities/recurrence.model"
 
-interface IRecurrenceCardProps {
+interface RecurrenceCardProps {
 	recurrence: Recurrence
 	onEdit?: (recurrence: Recurrence) => void
 }
@@ -34,7 +34,7 @@ const amountVariants = cva("font-bold text-base", {
 	},
 })
 
-export const RecurrenceCard = ({ recurrence, onEdit }: IRecurrenceCardProps) => {
+export const RecurrenceCard = ({ recurrence, onEdit }: RecurrenceCardProps) => {
 	const { amount, categoryIds, dueDate, description, type } = recurrence
 
 	const { data: allCategories } = useFetchCategories()

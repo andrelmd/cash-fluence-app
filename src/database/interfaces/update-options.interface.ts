@@ -1,7 +1,7 @@
-import { TWhere } from "../types/where.type"
+import { Where } from "../types/where.type"
 
-export interface IUpdateOptions<TEntity> {
+export interface UpdateOptions<TEntity> {
 	table: string
 	data: Partial<TEntity>
-	where?: TWhere<TEntity>
+	where?: Where<TEntity>
 }

@@ -1,14 +1,14 @@
 import { cva, VariantProps } from "class-variance-authority"
 import React from "react"
 import { cn } from "../../utils/cn.util"
-import { TColor } from "../../types/color.type"
+import { Color } from "../../types/color.type"
 
-interface IColorCircleProps extends React.ComponentProps<"div">, VariantProps<typeof colorCircleVariants> {
-	color: TColor
+interface ColorCircleProps extends React.ComponentProps<"div">, VariantProps<typeof colorCircleVariants> {
+	color: Color
 	className?: string
 }
 
-const colorVariants: Record<TColor, string> = {
+const colorVariants: Record<Color, string> = {
 	red: "bg-red-500",
 	orange: "bg-orange-500",
 	amber: "bg-amber-500",
@@ -37,6 +37,6 @@ const colorCircleVariants = cva("rounded-full w-8 h-8", {
 	},
 })
 
-export const ColorCircle = ({ color, className, ...props }: IColorCircleProps) => {
+export const ColorCircle = ({ color, className, ...props }: ColorCircleProps) => {
 	return <div data-slot="color-circle" className={cn(colorCircleVariants({ color }), className)} {...props} />
 }

@@ -3,15 +3,15 @@ import Database, { QueryResult } from "@tauri-apps/plugin-sql"
 import { Logger } from "../../logger/logger.service"
 import { DataMapper } from "../helpers/data-mapper.helper"
 import { QueryBuilder } from "../helpers/query-builder.helper"
-import { IDatabaseAdapter } from "../interfaces/database-adapter.interface"
-import { IDeleteOptions } from "../interfaces/delete-options.interface"
+import { DatabaseAdapter } from "../interfaces/database-adapter.interface"
+import { DeleteOptions } from "../interfaces/delete-options.interface"
 import { DatabaseInfo } from "../interfaces/database-info.interface"
-import { ISaveOptions } from "../interfaces/save-options.interface"
-import { ISelectOptions } from "../interfaces/select-options.interface"
-import { IUpdateOptions } from "../interfaces/update-options.interface"
-import { IUpsertOptions } from "../interfaces/upsert-options.interface"
+import { SaveOptions } from "../interfaces/save-options.interface"
+import { SelectOptions } from "../interfaces/select-options.interface"
+import { UpdateOptions } from "../interfaces/update-options.interface"
+import { UpsertOptions } from "../interfaces/upsert-options.interface"
 
-export class SqliteAdapter implements IDatabaseAdapter {
+export class SqliteAdapter implements DatabaseAdapter {
 	private database: Database | null = null
 	private databaseUrl: string | null = null
 	private initPromise: Promise<void> | null = null
@@ -56,11 +56,11 @@ export class SqliteAdapter implements IDatabaseAdapter {
 		}
 	}
 
-	async find<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity[]> {
+	async find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]> {
 		const db = this.getDB()
 
-		const rawHere = this.dataMapper.trasformToRaw(options.where)
-		const rawOrderBy = this.dataMapper.trasformToRaw(options.orderBy)
+		const rawHere = this.dataMapper.transformToRaw(options.where)
+		const rawOrderBy = this.dataMapper.transformToRaw(options.orderBy)
 		const { query, values } = this.queryBuilder.buildSelectQuery({
 			...options,
 			where: rawHere,
@@ -72,10 +72,10 @@ export class SqliteAdapter implements IDatabaseAdapter {
 		return rawEntities.map((entity) => this.dataMapper.transformToEntity<TEntity>(entity))
 	}
 
-	async save<TEntity>(options: ISaveOptions<TEntity>): Promise<QueryResult> {
+	async save<TEntity>(options: SaveOptions<TEntity>): Promise<QueryResult> {
 		const db = this.getDB()
 
-		const rawData = this.dataMapper.trasformToRaw(options.data)
+		const rawData = this.dataMapper.transformToRaw(options.data)
 		const { query, values } = this.queryBuilder.buildInsertQuery({
 			...options,
 			data: rawData,
@@ -86,11 +86,11 @@ export class SqliteAdapter implements IDatabaseAdapter {
 		return result
 	}
 
-	async findOne<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity | null> {
+	async findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
 		const db = this.getDB()
 
-		const rawWhere = this.dataMapper.trasformToRaw(options.where)
-		const rawOrderBy = this.dataMapper.trasformToRaw(options.orderBy)
+		const rawWhere = this.dataMapper.transformToRaw(options.where)
+		const rawOrderBy = this.dataMapper.transformToRaw(options.orderBy)
 		const { query, values } = this.queryBuilder.buildSelectQuery({
 			...options,
 			where: rawWhere,
@@ -105,11 +105,11 @@ export class SqliteAdapter implements IDatabaseAdapter {
 		return rawEntities.map((entity) => this.dataMapper.transformToEntity<TEntity>(entity))[0]
 	}
 
-	async update<TEntity>(options: IUpdateOptions<TEntity>): Promise<QueryResult> {
+	async update<TEntity>(options: UpdateOptions<TEntity>): Promise<QueryResult> {
 		const db = this.getDB()
 
-		const rawData = this.dataMapper.trasformToRaw(options.data)
-		const rawWhere = this.dataMapper.trasformToRaw(options.where || {})
+		const rawData = this.dataMapper.transformToRaw(options.data)
+		const rawWhere = this.dataMapper.transformToRaw(options.where || {})
 		const { query, values } = this.queryBuilder.buildUpdateQuery({
 			...options,
 			data: rawData,
@@ -119,9 +119,9 @@ export class SqliteAdapter implements IDatabaseAdapter {
 		return await this.executeLoggedMutation(db, query, values)
 	}
 
-	async delete<TEntity>(options: IDeleteOptions<TEntity>): Promise<void> {
+	async delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void> {
 		const db = this.getDB()
-		const rawWhere = this.dataMapper.trasformToRaw(options.where || {})
+		const rawWhere = this.dataMapper.transformToRaw(options.where || {})
 		const { query, values } = this.queryBuilder.buildDeleteQuery({
 			...options,
 			where: rawWhere,
@@ -164,12 +164,12 @@ export class SqliteAdapter implements IDatabaseAdapter {
 		}
 	}
 
-	async upsert<TEntity>(options: IUpsertOptions<TEntity>): Promise<QueryResult> {
+	async upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult> {
 		const db = this.getDB()
 
-		const rawData = this.dataMapper.trasformToRaw(options.data)
-		const rawWhere = this.dataMapper.trasformToRaw(options.where)
-		const rawConflictTarget = this.dataMapper.trasformToRaw(
+		const rawData = this.dataMapper.transformToRaw(options.data)
+		const rawWhere = this.dataMapper.transformToRaw(options.where)
+		const rawConflictTarget = this.dataMapper.transformToRaw(
 			options.conflictTarget.reduce((acc, key) => ({ ...acc, [key]: null }), {})
 		)
 

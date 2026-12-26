@@ -1,5 +1,5 @@
 import dayjs from "dayjs"
-import { cameCaseToSnakeCase } from "../../utils/camel-case-to-snake-case.util"
+import { camelCaseToSnakeCase } from "../../utils/camel-case-to-snake-case.util"
 import { snakeCaseToCamelCase } from "../../utils/snake-case-to-camel-case.util"
 
 export class DataMapper {
@@ -23,7 +23,7 @@ export class DataMapper {
 		return entity
 	}
 
-	trasformToRaw<TData>(entity?: TData): Record<string, any> {
+	transformToRaw<TData>(entity?: TData): Record<string, any> {
 		const rawEntity = {} as Record<string, any>
 		if (!entity) return rawEntity
 
@@ -31,9 +31,9 @@ export class DataMapper {
 			if (Object.prototype.hasOwnProperty.call(entity, key)) {
 				// Tratar $or especialmente - processar cada condição no array
 				if (key === "$or" && Array.isArray(entity[key])) {
-					rawEntity["$or"] = (entity[key] as any[]).map((condition) => this.trasformToRaw(condition))
+					rawEntity["$or"] = (entity[key] as any[]).map((condition) => this.transformToRaw(condition))
 				} else {
-					const snakeCaseKey = cameCaseToSnakeCase(key)
+					const snakeCaseKey = camelCaseToSnakeCase(key)
 					let value = entity[key as keyof TData]
 					rawEntity[snakeCaseKey] = value
 				}

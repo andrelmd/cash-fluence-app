@@ -3,9 +3,9 @@ import React from "react"
 import { Badge } from "../../components/ui/badge.component"
 import { ColorCircle } from "../../components/ui/color-circle.component"
 import { Progress } from "../../components/ui/progress.component"
-import { TColor } from "../../types/color.type"
+import { Color } from "../../types/color.type"
 
-interface ICategoryExpenseProgressProps extends React.ComponentPropsWithoutRef<"div"> {
+interface CategoryExpenseProgressProps extends React.ComponentPropsWithoutRef<"div"> {
 	category: string
 	percentage: number
 	color: string
@@ -19,7 +19,7 @@ export const CategoryExpenseProgress = ({
 	projected,
 	color,
 	planned,
-}: ICategoryExpenseProgressProps) => {
+}: CategoryExpenseProgressProps) => {
 	const currencyProgress = Number.isFinite(percentage) ? (
 		`${percentage.toFixed(2)}% utilizado`
 	) : (
@@ -35,7 +35,7 @@ export const CategoryExpenseProgress = ({
 		<div className="flex flex-col gap-2">
 			<div className="flex justify-between items-center">
 				<div className="flex items-center gap-2 text-md">
-					<ColorCircle color={color as TColor} className="w-4 h-4" />
+					<ColorCircle color={color as Color} className="w-4 h-4" />
 					{category}
 				</div>
 				<div className="text-muted-foreground font-medium text-sm">{actualVsPlanned}</div>

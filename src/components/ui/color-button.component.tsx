@@ -1,15 +1,15 @@
 import { cva } from "class-variance-authority"
 import { cn } from "../../utils/cn.util"
-import { TColor } from "../../types/color.type"
+import { Color } from "../../types/color.type"
 import { Button } from "./button.component"
 
-interface IColorButtonProps extends React.ComponentProps<"button"> {
-	color: TColor
+interface ColorButtonProps extends React.ComponentProps<"button"> {
+	color: Color
 	className?: string
 	selected?: boolean
 }
 
-const colorHover: Record<TColor, string> = {
+const colorHover: Record<Color, string> = {
 	red: "bg-red-500 hover:bg-red-500/30",
 	orange: "bg-orange-500 hover:bg-orange-500/30",
 	amber: "bg-amber-500 hover:bg-amber-500/30",
@@ -42,7 +42,7 @@ const colorButtonVariants = cva("rounded-full w-8 h-8", {
 	},
 })
 
-export const ColorButton = ({ color, className, selected = false, ...props }: IColorButtonProps) => {
+export const ColorButton = ({ color, className, selected = false, ...props }: ColorButtonProps) => {
 	return (
 		<Button
 			key={color}

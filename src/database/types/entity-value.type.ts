@@ -1,7 +1,7 @@
-import { TWhereOperator } from "./where-operator.type"
+import { WhereOperator } from "./where-operator.type"
 
-export type TEntityValue<TEntity> =
+export type EntityValue<TEntity> =
 	| Partial<TEntity[keyof TEntity]>
 	| Partial<TEntity[keyof TEntity]>[]
-	| TWhereOperator<TEntity>
+	| WhereOperator<TEntity>
 	| undefined

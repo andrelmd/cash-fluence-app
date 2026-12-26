@@ -1,5 +1,5 @@
-import { TDeleteOptionsWithoutTable } from "../types/delete-options-without-table.type"
+import { DeleteOptionsWithoutTable } from "../types/delete-options-without-table.type"
 
-export interface IRepositoryDelete<TEntity> {
-	delete(options: TDeleteOptionsWithoutTable<TEntity>): Promise<void>
+export interface RepositoryDelete<TEntity> {
+	delete(options: DeleteOptionsWithoutTable<TEntity>): Promise<void>
 }

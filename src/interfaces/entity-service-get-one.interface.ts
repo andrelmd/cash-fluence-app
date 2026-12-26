@@ -1,5 +1,5 @@
-import { TSelectOptionsWithoutTable } from "../database/types/select-options-without-table.type"
+import { SelectOptionsWithoutTable } from "../database/types/select-options-without-table.type"
 
-export interface IEntityServiceGetOne<TEntity> {
-	getOne(options: TSelectOptionsWithoutTable<TEntity>): Promise<TEntity | null>
+export interface EntityServiceGetOne<TEntity> {
+	getOne(options: SelectOptionsWithoutTable<TEntity>): Promise<TEntity | null>
 }

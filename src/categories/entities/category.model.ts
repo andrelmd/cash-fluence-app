@@ -1,9 +1,9 @@
-import { TColor } from "../../types/color.type"
+import { Color } from "../../types/color.type"
 
 export class Category {
 	id?: number
 	name: string
-	color: TColor
+	color: Color
 	monthlyLimit?: number
 
 	constructor({
@@ -14,7 +14,7 @@ export class Category {
 	}: {
 		id?: number
 		name: string
-		color: TColor
+		color: Color
 		monthlyLimit?: number
 	}) {
 		this.id = id

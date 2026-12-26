@@ -1,21 +1,21 @@
 import * as SelectPrimitive from "@radix-ui/react-select"
 import React from "react"
 import { Controller, useFormContext } from "react-hook-form"
-import { ISelectFieldOptions } from "../../interfaces/select-field-options.interface"
+import { SelectFieldOptions } from "../../interfaces/select-field-options.interface"
 import { Field } from "./field.component"
 import { SelectField } from "./select-field.component"
 
-interface IControlledSelect extends React.ComponentProps<typeof Field> {
+interface ControlledSelectProps extends React.ComponentProps<typeof Field> {
 	name: string
 	label: string
 	placeholder?: string
-	options: ISelectFieldOptions[]
+	options: SelectFieldOptions[]
 	slotProps?: {
 		select: React.ComponentProps<typeof SelectPrimitive.Root>
 	}
 }
 
-export const ControlledSelect = ({ label, name, options, placeholder, ...props }: IControlledSelect) => {
+export const ControlledSelect = ({ label, name, options, placeholder, ...props }: ControlledSelectProps) => {
 	const { control } = useFormContext()
 
 	return (

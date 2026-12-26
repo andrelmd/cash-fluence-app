@@ -3,7 +3,7 @@ import { Planning } from "../plannings/entities/planning.model"
 import { TransactionType } from "../transactions/constants/transaction-type.constants"
 import { Transaction } from "../transactions/entities/transaction.model"
 
-export interface IProjectedVsRealizedData {
+export interface ProjectedVsRealizedData {
 	category: string
 	planned: number
 	projected: number
@@ -47,7 +47,7 @@ export function calculateProjectedVsRealized(
 		})
 
 		return acc
-	}, [] as IProjectedVsRealizedData[])
+	}, [] as ProjectedVsRealizedData[])
 
 	return chartData
 }

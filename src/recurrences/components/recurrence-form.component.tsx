@@ -20,7 +20,7 @@ import { ShowIf } from "../../components/ui/show-if.component"
 import { TextField } from "../../components/ui/text-field.component"
 import { useUpdateRecurrence } from "../../hooks/use-update-recurrences.hook"
 import { useUpdateTransaction } from "../../hooks/use-update-transaction.hook"
-import { ISelectFieldOptions } from "../../interfaces/select-field-options.interface"
+import { SelectFieldOptions } from "../../interfaces/select-field-options.interface"
 import { TransactionType } from "../../transactions/constants/transaction-type.constants"
 import { Transaction } from "../../transactions/entities/transaction.model"
 import { currencyMask } from "../../utils/currency-mask.util"
@@ -44,14 +44,14 @@ const formSchema = z.object({
 type SchemaInput = z.input<typeof formSchema>
 type SchemaOutput = z.output<typeof formSchema>
 
-interface IRecurrenceFormProps {
+interface RecurrenceFormProps {
 	open: boolean
 	onOpenChange: (open: boolean) => void
 	recurrence: Recurrence | null
 	onClose?: () => void
 }
 
-export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: IRecurrenceFormProps) => {
+export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: RecurrenceFormProps) => {
 	const { mutateAsync: updateFn } = useUpdateRecurrence()
 	const { mutateAsync: createTransactionFn } = useUpdateTransaction()
 	const [createTransaction, setCreateTransaction] = useState(false)
@@ -62,7 +62,7 @@ export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: IRec
 
 	const watchMonth = methods.watch("month")
 
-	const MonthOptions: ISelectFieldOptions[] = useMemo(
+	const MonthOptions: SelectFieldOptions[] = useMemo(
 		() =>
 			Array.from({ length: 12 }, (_, index) => ({
 				label: dayjs().month(index).format("MMMM"),
@@ -71,7 +71,7 @@ export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: IRec
 		[]
 	)
 
-	const dayOptions: ISelectFieldOptions[] = useMemo(
+	const dayOptions: SelectFieldOptions[] = useMemo(
 		() =>
 			Array.from({ length: dayjs().set("month", Number(watchMonth)).daysInMonth() }, (_, index) => ({
 				label: String(index + 1),

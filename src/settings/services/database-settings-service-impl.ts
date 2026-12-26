@@ -2,7 +2,7 @@ import { invoke } from "@tauri-apps/api/core"
 import { open } from "@tauri-apps/plugin-dialog"
 import { relaunch } from "@tauri-apps/plugin-process"
 import { DatabaseInfo } from "../../database/interfaces/database-info.interface"
-import { IDatabaseService } from "../../database/interfaces/database-service.interface"
+import { DatabaseService } from "../../database/interfaces/database-service.interface"
 import { databaseService } from "../../database/services/database-service-impl"
 import { Logger } from "../../logger/logger.service"
 import { DatabaseMoveDestination } from "../entities/database-move-destination.interface"
@@ -20,7 +20,7 @@ const pickDatabaseFolder = async (): Promise<string | null> => {
 
 export class DatabaseSettingsServiceImpl implements DatabaseSettingsService {
 	constructor(
-		private readonly database: IDatabaseService,
+		private readonly database: DatabaseService,
 		private readonly invokeCommand: typeof invoke = invoke,
 		private readonly pickDirectory: () => Promise<string | null> = pickDatabaseFolder,
 		private readonly relaunchApp: () => Promise<void> = relaunch

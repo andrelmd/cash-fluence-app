@@ -4,11 +4,11 @@ import { UseQueryKeys } from "../constants/use-query-keys.constants"
 import { recurrencesService } from "../recurrences/services/recurrences-service-impl"
 import { TransactionType } from "../transactions/constants/transaction-type.constants"
 
-interface IUseFetchTransactionsOptions {
+interface UseFetchRecurrencesOptions {
 	type?: TransactionType
 }
 
-export function useFetchRecurrences(options: IUseFetchTransactionsOptions = {}) {
+export function useFetchRecurrences(options: UseFetchRecurrencesOptions = {}) {
 	const queryKey = useMemo(() => [UseQueryKeys.RECURRENCES, options], [options])
 
 	const getFetchFn = useCallback(() => {

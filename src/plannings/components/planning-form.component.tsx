@@ -17,12 +17,12 @@ import {
 import { TextField } from "../../components/ui/text-field.component"
 import { useFetchCategories } from "../../hooks/use-fetch-categories.hook"
 import { useUpdatePlanning } from "../../hooks/use-update-planning.hook"
-import { ISelectFieldOptions } from "../../interfaces/select-field-options.interface"
+import { SelectFieldOptions } from "../../interfaces/select-field-options.interface"
 import { currencyMask } from "../../utils/currency-mask.util"
 import { currencyMaskToNumber } from "../../utils/currency-mask-to-number.util"
 import { Planning } from "../entities/planning.model"
 
-interface IPlanningFormProps {
+interface PlanningFormProps {
 	open: boolean
 	onOpenChange: (open: boolean) => void
 	planning: Planning | null
@@ -43,7 +43,7 @@ const formSchema = z.object({
 type SchemaInput = z.input<typeof formSchema>
 type SchemaOutput = z.output<typeof formSchema>
 
-export const CategoryForm = ({ planning: planning, onOpenChange, open, onClose }: IPlanningFormProps) => {
+export const PlanningForm = ({ planning: planning, onOpenChange, open, onClose }: PlanningFormProps) => {
 	const methods = useForm<SchemaInput, any, SchemaOutput>({
 		resolver: zodResolver(formSchema),
 	})
@@ -59,7 +59,7 @@ export const CategoryForm = ({ planning: planning, onOpenChange, open, onClose }
 		}))
 	}, [categories])
 
-	const MonthOptions: ISelectFieldOptions[] = useMemo(
+	const monthOptions: SelectFieldOptions[] = useMemo(
 		() =>
 			Array.from({ length: 12 }, (_, index) => ({
 				label: dayjs().month(index).format("MMMM"),
@@ -113,7 +113,7 @@ export const CategoryForm = ({ planning: planning, onOpenChange, open, onClose }
 								options={categoryOptions}
 							/>
 							<div className="flex gap-8">
-								<ControlledSelect label="Mês" name="month" options={MonthOptions} />
+								<ControlledSelect label="Mês" name="month" options={monthOptions} />
 								<TextField label="Ano" name="year" mask={(value) => value.replace(/\D/g, "")} />
 							</div>
 						</div>

@@ -4,12 +4,12 @@ import { camelCaseToKebabCase } from "../../utils/camel-case-to-kebab-case.util"
 import { ColorButton } from "./color-button.component"
 import { Field, FieldError, FieldLabel } from "./field.component"
 
-interface IColorSelectProps {
+interface ControlledColorSelectProps {
 	name: string
 	label: string
 }
 
-export const ControlledColorSelect = ({ label, name }: IColorSelectProps) => {
+export const ControlledColorSelect = ({ label, name }: ControlledColorSelectProps) => {
 	const { control } = useFormContext()
 
 	const fieldId = `color-select-${camelCaseToKebabCase(name)}`

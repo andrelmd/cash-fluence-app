@@ -7,7 +7,7 @@ import { TransactionFilterType } from "../transactions/constants/transaction-fil
 import { TransactionType } from "../transactions/constants/transaction-type.constants"
 import { transactionsService } from "../transactions/services/transactions-service-impl"
 
-interface IUseFetchTransactionsOptions {
+interface UseFetchTransactionsOptions {
 	type?: TransactionType
 	startDate?: Dayjs
 	endDate?: Dayjs
@@ -15,7 +15,7 @@ interface IUseFetchTransactionsOptions {
 	filterType?: TransactionFilterType
 }
 
-export function useFetchTransactions(options: IUseFetchTransactionsOptions = {}) {
+export function useFetchTransactions(options: UseFetchTransactionsOptions = {}) {
 	const queryKey = useMemo(() => [UseQueryKeys.TRANSACTIONS, options], [options])
 
 	const getFetchFn = useCallback(() => {

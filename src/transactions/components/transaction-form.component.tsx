@@ -51,14 +51,14 @@ const formSchema = z.object({
 type SchemaInput = z.input<typeof formSchema>
 type SchemaOutput = z.output<typeof formSchema>
 
-interface ITransactionFormProps {
+interface TransactionFormProps {
 	open: boolean
 	onOpenChange: (open: boolean) => void
 	transaction: Transaction | null
 	onClose?: () => void
 }
 
-export const TransactionForm = ({ onOpenChange, open, transaction, onClose }: ITransactionFormProps) => {
+export const TransactionForm = ({ onOpenChange, open, transaction, onClose }: TransactionFormProps) => {
 	const [isInstallment, setIsInstallment] = useState(false)
 	const [isPaid, setIsPaid] = useState(false)
 	const { mutateAsync: updateFn } = useUpdateTransaction()

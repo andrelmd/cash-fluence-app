@@ -4,7 +4,7 @@ import { useMemo } from "react"
 import { usePeriodFilterContext } from "../../contexts/period-filter.context"
 import { useFetchFirstYearTransaction } from "../../hooks/use-fetch-first-year-transaction.hook"
 import { useFetchLastYearTransaction } from "../../hooks/use-fetch-last-year-transaction.hook"
-import { ISelectFieldOptions } from "../../interfaces/select-field-options.interface"
+import { SelectFieldOptions } from "../../interfaces/select-field-options.interface"
 import { Button } from "./button.component"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "./select.component"
 
@@ -14,7 +14,7 @@ export const DateFilter = () => {
 	const { data: firstYear } = useFetchFirstYearTransaction()
 	const { data: lastYear } = useFetchLastYearTransaction()
 
-	const MonthOptions: ISelectFieldOptions[] = useMemo(
+	const monthOptions: SelectFieldOptions[] = useMemo(
 		() =>
 			Array.from({ length: 12 }, (_, index) => ({
 				label: dayjs().month(index).format("MMMM"),
@@ -23,7 +23,7 @@ export const DateFilter = () => {
 		[]
 	)
 
-	const YearOptions: ISelectFieldOptions[] = useMemo(() => {
+	const yearOptions: SelectFieldOptions[] = useMemo(() => {
 		const latestYear = lastYear || dayjs().year()
 
 		if (!firstYear)
@@ -52,7 +52,7 @@ export const DateFilter = () => {
 						<SelectValue placeholder="Mês" />
 					</SelectTrigger>
 					<SelectContent>
-						{MonthOptions.map((option) => (
+						{monthOptions.map((option) => (
 							<SelectItem key={option.value} value={option.value} className="capitalize">
 								{option.label}
 							</SelectItem>
@@ -67,7 +67,7 @@ export const DateFilter = () => {
 						<SelectValue placeholder="Ano" />
 					</SelectTrigger>
 					<SelectContent>
-						{YearOptions.map((option) => (
+						{yearOptions.map((option) => (
 							<SelectItem key={option.value} value={option.value}>
 								{option.label}
 							</SelectItem>

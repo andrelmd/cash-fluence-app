@@ -1,3 +1,3 @@
-import { IDeleteOptions } from "../interfaces/delete-options.interface"
+import { DeleteOptions } from "../interfaces/delete-options.interface"
 
-export type TDeleteOptionsWithoutTable<TEntity> = Omit<IDeleteOptions<TEntity>, "table">
+export type DeleteOptionsWithoutTable<TEntity> = Omit<DeleteOptions<TEntity>, "table">

@@ -12,12 +12,12 @@ import {
 	useSidebar,
 } from "./sidebar.component"
 
-interface IAppSidebarProps {
+interface AppSidebarProps {
 	onSelect: (page: AppPage) => void
 	selectedPage: AppPage
 }
 
-export const AppSidebar = ({ onSelect, selectedPage }: IAppSidebarProps) => {
+export const AppSidebar = ({ onSelect, selectedPage }: AppSidebarProps) => {
 	const { setOpen, setOpenMobile } = useSidebar()
 
 	const handleOnClick = (page: AppPage) => {

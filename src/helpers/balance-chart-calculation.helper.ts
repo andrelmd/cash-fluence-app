@@ -3,19 +3,19 @@ import { TransactionType } from "../transactions/constants/transaction-type.cons
 import { Transaction } from "../transactions/entities/transaction.model"
 import { sumTransactionsByType } from "./transaction-calculations.helper"
 
-export interface IChartData {
+export interface ChartData {
 	date: string
 	projectedBalance: number
 	realizedBalance: number
 }
 
-export const calculateDailyBalance = (transactions: Transaction[], month: Dayjs): IChartData[] => {
+export const calculateDailyBalance = (transactions: Transaction[], month: Dayjs): ChartData[] => {
 	if (!transactions || transactions.length === 0) {
 		return []
 	}
 
 	const daysInMonth = month.daysInMonth()
-	const chartData: IChartData[] = []
+	const chartData: ChartData[] = []
 
 	let cumulativeProjectedBalance = 0
 	let cumulativeRealizedBalance = 0

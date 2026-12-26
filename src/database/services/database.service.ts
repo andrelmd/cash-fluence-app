@@ -1,16 +1,16 @@
 import { QueryResult } from "@tauri-apps/plugin-sql"
-import { IDatabaseAdapter } from "../interfaces/database-adapter.interface"
-import { IDatabaseService } from "../interfaces/database-service.interface"
-import { IDeleteOptions } from "../interfaces/delete-options.interface"
-import { ISaveOptions } from "../interfaces/save-options.interface"
-import { ISelectOptions } from "../interfaces/select-options.interface"
-import { IUpdateOptions } from "../interfaces/update-options.interface"
-import { IUpsertOptions } from "../interfaces/upsert-options.interface"
+import { DatabaseAdapter } from "../interfaces/database-adapter.interface"
+import { DatabaseService } from "../interfaces/database-service.interface"
+import { DeleteOptions } from "../interfaces/delete-options.interface"
+import { SaveOptions } from "../interfaces/save-options.interface"
+import { SelectOptions } from "../interfaces/select-options.interface"
+import { UpdateOptions } from "../interfaces/update-options.interface"
+import { UpsertOptions } from "../interfaces/upsert-options.interface"
 
-export class DatabaseService implements IDatabaseService {
-	private databaseAdapter: IDatabaseAdapter
+export class DatabaseServiceImpl implements DatabaseService {
+	private databaseAdapter: DatabaseAdapter
 
-	constructor(databaseAdapter: IDatabaseAdapter) {
+	constructor(databaseAdapter: DatabaseAdapter) {
 		this.databaseAdapter = databaseAdapter
 	}
 
@@ -22,27 +22,27 @@ export class DatabaseService implements IDatabaseService {
 		await this.databaseAdapter.close()
 	}
 
-	async find<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity[]> {
+	async find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]> {
 		return await this.databaseAdapter.find<TEntity>(options)
 	}
 
-	async save<TEntity>(entity: ISaveOptions<TEntity>): Promise<QueryResult> {
+	async save<TEntity>(entity: SaveOptions<TEntity>): Promise<QueryResult> {
 		return await this.databaseAdapter.save<TEntity>(entity)
 	}
 
-	async findOne<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity | null> {
+	async findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
 		return await this.databaseAdapter.findOne<TEntity>(options)
 	}
 
-	async delete<TEntity>(options: IDeleteOptions<TEntity>): Promise<void> {
+	async delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void> {
 		return await this.databaseAdapter.delete<TEntity>(options)
 	}
 
-	async update<TEntity>(options: IUpdateOptions<TEntity>): Promise<QueryResult> {
+	async update<TEntity>(options: UpdateOptions<TEntity>): Promise<QueryResult> {
 		return await this.databaseAdapter.update<TEntity>(options)
 	}
 
-	async upsert<TEntity>(options: IUpsertOptions<TEntity>): Promise<QueryResult> {
+	async upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult> {
 		return await this.databaseAdapter.upsert<TEntity>(options)
 	}
 }

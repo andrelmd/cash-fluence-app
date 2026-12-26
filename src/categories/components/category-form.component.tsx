@@ -19,7 +19,7 @@ import { currencyMask } from "../../utils/currency-mask.util"
 import { currencyMaskToNumber } from "../../utils/currency-mask-to-number.util"
 import { Category } from "../entities/category.model"
 
-interface ICategoryFormProps {
+interface CategoryFormProps {
 	open: boolean
 	onOpenChange: (open: boolean) => void
 	category: Category | null
@@ -40,7 +40,7 @@ const formSchema = z.object({
 type SchemaInput = z.input<typeof formSchema>
 type SchemaOutput = z.output<typeof formSchema>
 
-export const CategoryForm = ({ category, onOpenChange, open, onClose }: ICategoryFormProps) => {
+export const CategoryForm = ({ category, onOpenChange, open, onClose }: CategoryFormProps) => {
 	const { mutateAsync: updateFn } = useUpdateCategory()
 
 	const methods = useForm<SchemaInput, any, SchemaOutput>({

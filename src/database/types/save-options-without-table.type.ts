@@ -1,3 +1,3 @@
-import { ISaveOptions } from "../interfaces/save-options.interface"
+import { SaveOptions } from "../interfaces/save-options.interface"
 
-export type TSaveOptionsWithoutTable<TEntity> = Omit<ISaveOptions<TEntity>, "table">
+export type SaveOptionsWithoutTable<TEntity> = Omit<SaveOptions<TEntity>, "table">

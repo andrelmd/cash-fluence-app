@@ -1,6 +1,6 @@
-import { TWhere } from "../types/where.type"
+import { Where } from "../types/where.type"
 
-export interface IDeleteOptions<TEntity> {
+export interface DeleteOptions<TEntity> {
 	table: string
-	where?: TWhere<TEntity>
+	where?: Where<TEntity>
 }

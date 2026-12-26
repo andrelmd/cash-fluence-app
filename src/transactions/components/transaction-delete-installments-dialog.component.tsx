@@ -5,17 +5,17 @@ import { useDeleteTransaction } from "../../hooks/use-delete-transaction.hook"
 import { useFetchTransactions } from "../../hooks/use-fetch-transactions.hook"
 import { Transaction } from "../entities/transaction.model"
 
-interface ITrnasactionDeleteInstallmentsDialogProps {
+interface TransactionDeleteInstallmentsDialogProps {
 	transaction: Transaction
 	open: boolean
 	onOpenChange: (open: boolean) => void
 }
 
-export const TrnasactionDeleteInstallmentsDialog = ({
+export const TransactionDeleteInstallmentsDialog = ({
 	transaction,
 	open,
 	onOpenChange,
-}: ITrnasactionDeleteInstallmentsDialogProps) => {
+}: TransactionDeleteInstallmentsDialogProps) => {
 	const { installmentCode } = transaction
 
 	if (!installmentCode) return null

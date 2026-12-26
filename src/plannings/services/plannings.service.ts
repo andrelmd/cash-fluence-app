@@ -1,19 +1,19 @@
-import { TSelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
-import { IEntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
-import { IEntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
-import { IEntityServiceGetMany } from "../../interfaces/entity-service-get-many.interface"
-import { IEntityServiceSave } from "../../interfaces/entity-service-save.interface"
-import { IEntityServiceUpdate } from "../../interfaces/entity-service-update.interface"
+import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { EntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
+import { EntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
+import { EntityServiceGetMany } from "../../interfaces/entity-service-get-many.interface"
+import { EntityServiceSave } from "../../interfaces/entity-service-save.interface"
+import { EntityServiceUpdate } from "../../interfaces/entity-service-update.interface"
 import { Planning } from "../entities/planning.model"
 import { PlanningRepository } from "../entities/planning-repository"
 
 export class PlanningsService
 	implements
-		IEntityServiceGetMany<Planning>,
-		IEntityServiceGetAll<Planning>,
-		IEntityServiceSave<Planning>,
-		IEntityServiceUpdate<Planning>,
-		IEntityServiceDelete<Planning>
+		EntityServiceGetMany<Planning>,
+		EntityServiceGetAll<Planning>,
+		EntityServiceSave<Planning>,
+		EntityServiceUpdate<Planning>,
+		EntityServiceDelete<Planning>
 {
 	constructor(private repository: PlanningRepository) {}
 
@@ -44,7 +44,7 @@ export class PlanningsService
 		return updatedPlanning
 	}
 
-	async getMany(options?: TSelectOptionsWithoutTable<Planning>): Promise<Planning[]> {
+	async getMany(options?: SelectOptionsWithoutTable<Planning>): Promise<Planning[]> {
 		return this.repository.getMany(options)
 	}
 

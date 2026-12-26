@@ -5,7 +5,7 @@ import { DateFilter } from "../../components/ui/date-filter.component"
 import { usePeriodFilterContext } from "../../contexts/period-filter.context"
 import { useFetchPlanningsByPeriod } from "../../hooks/use-fetch-plannings-by-period.hook"
 import { PlanningCard } from "../components/planning-card.component"
-import { CategoryForm } from "../components/planning-form.component"
+import { PlanningForm } from "../components/planning-form.component"
 import { Planning } from "../entities/planning.model"
 
 export const Plannings = () => {
@@ -46,7 +46,7 @@ export const Plannings = () => {
 					/>
 				</div>
 			</div>
-			<CategoryForm planning={planning} open={isFormOpen} onOpenChange={setIsFormOpen} onClose={handleOnClose} />
+			<PlanningForm planning={planning} open={isFormOpen} onOpenChange={setIsFormOpen} onClose={handleOnClose} />
 		</>
 	)
 }

@@ -1,25 +1,25 @@
 import dayjs from "dayjs"
 import { v4 as uuid } from "uuid"
 import { Between } from "../../database/operators/query-operators.helper"
-import { TSelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
-import { IEntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
-import { IEntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
-import { IEntityServiceGetMany } from "../../interfaces/entity-service-get-many.interface"
-import { IEntityServiceGetOne } from "../../interfaces/entity-service-get-one.interface"
-import { IEntityServiceSave } from "../../interfaces/entity-service-save.interface"
-import { IEntityServiceUpdate } from "../../interfaces/entity-service-update.interface"
+import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { EntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
+import { EntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
+import { EntityServiceGetMany } from "../../interfaces/entity-service-get-many.interface"
+import { EntityServiceGetOne } from "../../interfaces/entity-service-get-one.interface"
+import { EntityServiceSave } from "../../interfaces/entity-service-save.interface"
+import { EntityServiceUpdate } from "../../interfaces/entity-service-update.interface"
 import { TransactionType } from "../constants/transaction-type.constants"
 import { Transaction } from "../entities/transaction.model"
 import { TransactionRepository } from "../entities/transaction-repository"
 
 export class TransactionsService
 	implements
-		IEntityServiceDelete<Transaction>,
-		IEntityServiceSave<Transaction>,
-		IEntityServiceGetAll<Transaction>,
-		IEntityServiceGetOne<Transaction>,
-		IEntityServiceGetMany<Transaction>,
-		IEntityServiceUpdate<Transaction>
+		EntityServiceDelete<Transaction>,
+		EntityServiceSave<Transaction>,
+		EntityServiceGetAll<Transaction>,
+		EntityServiceGetOne<Transaction>,
+		EntityServiceGetMany<Transaction>,
+		EntityServiceUpdate<Transaction>
 {
 	private repository: TransactionRepository
 
@@ -86,11 +86,11 @@ export class TransactionsService
 		return Promise.all(transactionsToSave.map((t) => this.save(t)))
 	}
 
-	async getOne(options: TSelectOptionsWithoutTable<Transaction>): Promise<Transaction | null> {
+	async getOne(options: SelectOptionsWithoutTable<Transaction>): Promise<Transaction | null> {
 		return this.repository.getOne(options)
 	}
 
-	async getMany(options?: TSelectOptionsWithoutTable<Transaction>): Promise<Transaction[]> {
+	async getMany(options?: SelectOptionsWithoutTable<Transaction>): Promise<Transaction[]> {
 		return this.repository.getMany(options)
 	}
 

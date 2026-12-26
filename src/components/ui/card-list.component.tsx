@@ -4,7 +4,7 @@ import { useDelayedLoading } from "../../hooks/use-delayed-loading.hook"
 import { cn } from "../../utils/cn.util"
 import { Skeleton } from "./skeleton.component"
 
-interface ICardListProps<TData> extends React.ComponentProps<"div"> {
+interface CardListProps<TData> extends React.ComponentProps<"div"> {
 	data?: TData[] | null
 	noContentText: string
 	render: (item: TData) => React.ReactNode
@@ -18,7 +18,7 @@ export const CardList = <TData,>({
 	className,
 	isLoading,
 	...props
-}: ICardListProps<TData>) => {
+}: CardListProps<TData>) => {
 	const showDelayedSkeleton = useDelayedLoading(isLoading, 500)
 
 	if (showDelayedSkeleton) {

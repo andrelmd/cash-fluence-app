@@ -5,12 +5,12 @@ import { Field } from "./field.component"
 import { Label } from "./label.component"
 import { MultiSelect } from "./multi-select.component"
 
-interface IMultiSelectCategories extends React.ComponentProps<typeof Field> {
+interface MultiSelectCategoriesProps extends React.ComponentProps<typeof Field> {
 	name: string
 	label: string
 }
 
-export const MultiSelectCategories = ({ label, name, ...props }: IMultiSelectCategories) => {
+export const MultiSelectCategories = ({ label, name, ...props }: MultiSelectCategoriesProps) => {
 	const { control } = useFormContext()
 	const { data: categories } = useFetchCategories()
 

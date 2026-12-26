@@ -1,3 +1,3 @@
-export interface IEntityServiceUpdate<TEntity> {
+export interface EntityServiceUpdate<TEntity> {
 	update(entity: Partial<TEntity>): Promise<TEntity>
 }

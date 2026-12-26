@@ -1,4 +1,4 @@
-export interface ISelectFieldOptions {
+export interface SelectFieldOptions {
 	value: string
 	label: string
 }

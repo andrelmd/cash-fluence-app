@@ -2,12 +2,12 @@ import { formatCurrency } from "@/utils/format-currency.util"
 import { PolarAngleAxis, RadialBar, RadialBarChart } from "recharts"
 import { ChartConfig, ChartContainer, ChartTooltip, ChartTooltipContent } from "../../components/ui/chart.component"
 
-interface ICategoryProgressChartProps {
+interface CategoryProgressChartProps {
 	spent: number
 	limit: number
 }
 
-export const CategoryProgressChart = ({ spent, limit }: ICategoryProgressChartProps) => {
+export const CategoryProgressChart = ({ spent, limit }: CategoryProgressChartProps) => {
 	const percentage = limit > 0 ? spent / limit : 0
 	const remaining = limit - spent
 	const color = percentage > 1 ? "var(--destructive)" : "var(--color-green-500)"

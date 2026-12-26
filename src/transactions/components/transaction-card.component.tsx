@@ -14,9 +14,9 @@ import { useFetchCategories } from "../../hooks/use-fetch-categories.hook"
 import { TransactionFilterType } from "../constants/transaction-filter-type.constants"
 import { TransactionType } from "../constants/transaction-type.constants"
 import { Transaction } from "../entities/transaction.model"
-import { TrnasactionDeleteInstallmentsDialog } from "./transaction-delete-installments-dialog.component"
+import { TransactionDeleteInstallmentsDialog } from "./transaction-delete-installments-dialog.component"
 
-interface ITransactionCardProps {
+interface TransactionCardProps {
 	transaction: Transaction
 	onEdit?: (transaction: Transaction) => void
 	filterDate?: Dayjs
@@ -46,7 +46,7 @@ export const TransactionCard = ({
 	onEdit,
 	filterDate,
 	filterType = TransactionFilterType.ALL,
-}: ITransactionCardProps) => {
+}: TransactionCardProps) => {
 	const {
 		amount,
 		categoryIds,
@@ -196,7 +196,7 @@ export const TransactionCard = ({
 					</div>
 				</CardHeader>
 			</Card>
-			<TrnasactionDeleteInstallmentsDialog
+			<TransactionDeleteInstallmentsDialog
 				transaction={transaction}
 				open={openDeleteDialog}
 				onOpenChange={setOpenDeleteDialog}

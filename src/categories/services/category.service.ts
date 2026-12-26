@@ -1,16 +1,16 @@
-import { IEntityServiceGetAll } from "@/interfaces/entity-service-get-all.interface"
-import { IEntityServiceSave } from "@/interfaces/entity-service-save.interface"
-import { IEntityServiceUpdate } from "@/interfaces/entity-service-update.interface"
-import { IEntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
+import { EntityServiceGetAll } from "@/interfaces/entity-service-get-all.interface"
+import { EntityServiceSave } from "@/interfaces/entity-service-save.interface"
+import { EntityServiceUpdate } from "@/interfaces/entity-service-update.interface"
+import { EntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
 import { Category } from "../entities/category.model"
 import { CategoryRepository } from "../entities/category-repository"
 
 export class CategoryService
 	implements
-		IEntityServiceGetAll<Category>,
-		IEntityServiceSave<Category>,
-		IEntityServiceUpdate<Category>,
-		IEntityServiceDelete<Category>
+		EntityServiceGetAll<Category>,
+		EntityServiceSave<Category>,
+		EntityServiceUpdate<Category>,
+		EntityServiceDelete<Category>
 {
 	private repository: CategoryRepository
 

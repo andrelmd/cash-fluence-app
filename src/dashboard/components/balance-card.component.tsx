@@ -10,7 +10,7 @@ import { useDelayedLoading } from "../../hooks/use-delayed-loading.hook"
 import { TransactionType } from "../../transactions/constants/transaction-type.constants"
 import { Transaction } from "../../transactions/entities/transaction.model"
 
-interface ITransactionSummaryCardProps {
+interface BalanceCardProps {
 	type?: TransactionType | null
 	date: Dayjs
 	transactions?: Transaction[]
@@ -52,7 +52,7 @@ export const BalanceCard = ({
 	date,
 	transactions,
 	isLoading = false,
-}: ITransactionSummaryCardProps & { isLoading?: boolean }) => {
+}: BalanceCardProps & { isLoading?: boolean }) => {
 	const showDelayedSkeleton = useDelayedLoading(isLoading, 500)
 
 	const title = useMemo(() => {

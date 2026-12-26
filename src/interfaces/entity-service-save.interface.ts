@@ -1,3 +1,3 @@
-export interface IEntityServiceSave<TEntity> {
+export interface EntityServiceSave<TEntity> {
 	save(entity: TEntity): Promise<TEntity>
 }

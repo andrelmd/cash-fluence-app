@@ -1,4 +1,4 @@
-export type TColor =
+export type Color =
 	| "red"
 	| "orange"
 	| "amber"

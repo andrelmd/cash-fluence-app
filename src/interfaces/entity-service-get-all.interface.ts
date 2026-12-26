@@ -1,3 +1,3 @@
-export interface IEntityServiceGetAll<TEntity> {
+export interface EntityServiceGetAll<TEntity> {
 	getAll(): Promise<TEntity[]>
 }

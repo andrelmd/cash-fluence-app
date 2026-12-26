@@ -7,12 +7,12 @@ import { useDeletePlanning } from "../../hooks/use-delete-planning.hook"
 import { useFetchOneCategory } from "../../hooks/use-fetch-one-category.hook"
 import { Planning } from "../entities/planning.model"
 
-interface IPlanningCardProps {
+interface PlanningCardProps {
 	plan: Planning
 	onEdit?: (plan: Planning) => void
 }
 
-export const PlanningCard = ({ plan: plan, onEdit }: IPlanningCardProps) => {
+export const PlanningCard = ({ plan: plan, onEdit }: PlanningCardProps) => {
 	const { amount, categoryId } = plan
 
 	const { data: category } = useFetchOneCategory(categoryId)

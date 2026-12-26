@@ -2,9 +2,9 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { ChartContainer, ChartTooltip, ChartTooltipContent } from "@/components/ui/chart.component"
 import { Dayjs } from "dayjs"
 import { Bar, BarChart, CartesianGrid, XAxis } from "recharts"
-import { IProjectedVsRealizedData } from "../../helpers/projected-vs-realized-calculation.helper"
+import { ProjectedVsRealizedData } from "../../helpers/projected-vs-realized-calculation.helper"
 
-export function PlannedVsActualChart({ data, date }: { data: IProjectedVsRealizedData[]; date: Dayjs }) {
+export function PlannedVsActualChart({ data, date }: { data: ProjectedVsRealizedData[]; date: Dayjs }) {
 	const chartConfig = {
 		planned: {
 			label: "Planejado",

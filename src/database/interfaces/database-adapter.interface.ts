@@ -1,17 +1,17 @@
 import { QueryResult } from "@tauri-apps/plugin-sql"
-import { IUpsertOptions } from "./upsert-options.interface"
-import { IDeleteOptions } from "./delete-options.interface"
-import { ISaveOptions } from "./save-options.interface"
-import { ISelectOptions } from "./select-options.interface"
-import { IUpdateOptions } from "./update-options.interface"
+import { UpsertOptions } from "./upsert-options.interface"
+import { DeleteOptions } from "./delete-options.interface"
+import { SaveOptions } from "./save-options.interface"
+import { SelectOptions } from "./select-options.interface"
+import { UpdateOptions } from "./update-options.interface"
 
-export interface IDatabaseAdapter {
+export interface DatabaseAdapter {
 	init(): Promise<void>
 	close(): Promise<void>
-	find<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity[]>
-	findOne<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity | null>
-	save<TEntity>(entity: ISaveOptions<TEntity>): Promise<QueryResult>
-	update<TEntity>(options: IUpdateOptions<TEntity>): Promise<QueryResult>
-	delete<TEntity>(options: IDeleteOptions<TEntity>): Promise<void>
-	upsert<TEntity>(options: IUpsertOptions<TEntity>): Promise<QueryResult>
+	find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]>
+	findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null>
+	save<TEntity>(entity: SaveOptions<TEntity>): Promise<QueryResult>
+	update<TEntity>(options: UpdateOptions<TEntity>): Promise<QueryResult>
+	delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void>
+	upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult>
 }

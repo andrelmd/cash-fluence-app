@@ -1,3 +1,3 @@
-import { TEntityValue } from "./entity-value.type"
+import { EntityValue } from "./entity-value.type"
 
-export type TQueryWhere<TEntity> = { clause: string; values: TEntityValue<TEntity>[] }
+export type QueryWhere<TEntity> = { clause: string; values: EntityValue<TEntity>[] }

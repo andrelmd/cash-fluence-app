@@ -1,6 +1,6 @@
-import { TColor } from "../types/color.type"
+import { Color } from "../types/color.type"
 
-export const colors: TColor[] = [
+export const colors: Color[] = [
 	"red",
 	"orange",
 	"amber",

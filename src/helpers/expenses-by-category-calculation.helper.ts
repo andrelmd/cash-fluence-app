@@ -2,7 +2,7 @@ import { Category } from "../categories/entities/category.model"
 import { TransactionType } from "../transactions/constants/transaction-type.constants"
 import { Transaction } from "../transactions/entities/transaction.model"
 
-export interface IExpenseRealizedByCategoryChartData {
+export interface ExpenseRealizedByCategoryChartData {
 	category: string
 	projected: number
 	realized: number
@@ -37,5 +37,5 @@ export function calculateExpenseRealizedByCategory(transactions?: Transaction[],
 		})
 		.filter(
 			(item) => item !== null && (item.projected > 0 || item.realized > 0)
-		) as IExpenseRealizedByCategoryChartData[]
+		) as ExpenseRealizedByCategoryChartData[]
 }

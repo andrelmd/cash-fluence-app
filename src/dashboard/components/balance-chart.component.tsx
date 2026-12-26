@@ -10,7 +10,7 @@ import {
 	ChartTooltipContent,
 } from "../../components/ui/chart.component"
 import { Skeleton } from "../../components/ui/skeleton.component"
-import { IChartData } from "../../helpers/balance-chart-calculation.helper"
+import { ChartData } from "../../helpers/balance-chart-calculation.helper"
 import { useDelayedLoading } from "../../hooks/use-delayed-loading.hook"
 
 const chartConfig = {
@@ -24,13 +24,13 @@ const chartConfig = {
 	},
 } satisfies ChartConfig
 
-interface IBalanceChartProps {
-	data: IChartData[]
+interface BalanceChartProps {
+	data: ChartData[]
 	date: Dayjs
 	isLoading?: boolean
 }
 
-export const BalanceChart = ({ data, date, isLoading = false }: IBalanceChartProps) => {
+export const BalanceChart = ({ data, date, isLoading = false }: BalanceChartProps) => {
 	const showDelayedSkeleton = useDelayedLoading(isLoading, 500)
 
 	if (showDelayedSkeleton) {

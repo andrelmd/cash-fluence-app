@@ -1,3 +1,3 @@
-import { IUpsertOptions } from "../interfaces/upsert-options.interface"
+import { UpsertOptions } from "../interfaces/upsert-options.interface"
 
-export type TUpsertOptionsWithoutTable<TEntity> = Omit<IUpsertOptions<TEntity>, "table">
+export type UpsertOptionsWithoutTable<TEntity> = Omit<UpsertOptions<TEntity>, "table">

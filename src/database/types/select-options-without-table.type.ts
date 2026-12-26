@@ -1,3 +1,3 @@
-import { ISelectOptions } from "../interfaces/select-options.interface"
+import { SelectOptions } from "../interfaces/select-options.interface"
 
-export type TSelectOptionsWithoutTable<TEntity> = Omit<ISelectOptions<TEntity>, "table">
+export type SelectOptionsWithoutTable<TEntity> = Omit<SelectOptions<TEntity>, "table">

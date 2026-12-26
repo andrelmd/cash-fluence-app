@@ -1,23 +1,23 @@
 import dayjs from "dayjs"
-import { TSelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
-import { IEntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
-import { IEntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
-import { IEntityServiceGetMany } from "../../interfaces/entity-service-get-many.interface"
-import { IEntityServiceGetOne } from "../../interfaces/entity-service-get-one.interface"
-import { IEntityServiceSave } from "../../interfaces/entity-service-save.interface"
-import { IEntityServiceUpdate } from "../../interfaces/entity-service-update.interface"
+import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { EntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
+import { EntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
+import { EntityServiceGetMany } from "../../interfaces/entity-service-get-many.interface"
+import { EntityServiceGetOne } from "../../interfaces/entity-service-get-one.interface"
+import { EntityServiceSave } from "../../interfaces/entity-service-save.interface"
+import { EntityServiceUpdate } from "../../interfaces/entity-service-update.interface"
 import { TransactionType } from "../../transactions/constants/transaction-type.constants"
 import { Recurrence } from "../entities/recurrence.model"
 import { RecurrenceRepository } from "../entities/recurrence-repository"
 
 export class RecurrencesService
 	implements
-		IEntityServiceDelete<Recurrence>,
-		IEntityServiceSave<Recurrence>,
-		IEntityServiceGetAll<Recurrence>,
-		IEntityServiceGetOne<Recurrence>,
-		IEntityServiceGetMany<Recurrence>,
-		IEntityServiceUpdate<Recurrence>
+		EntityServiceDelete<Recurrence>,
+		EntityServiceSave<Recurrence>,
+		EntityServiceGetAll<Recurrence>,
+		EntityServiceGetOne<Recurrence>,
+		EntityServiceGetMany<Recurrence>,
+		EntityServiceUpdate<Recurrence>
 {
 	private repository: RecurrenceRepository
 
@@ -47,11 +47,11 @@ export class RecurrencesService
 		return this.getMany({ where: { type } })
 	}
 
-	async getOne(options: TSelectOptionsWithoutTable<Recurrence>): Promise<Recurrence | null> {
+	async getOne(options: SelectOptionsWithoutTable<Recurrence>): Promise<Recurrence | null> {
 		return this.repository.getOne(options)
 	}
 
-	async getMany(options?: TSelectOptionsWithoutTable<Recurrence>): Promise<Recurrence[]> {
+	async getMany(options?: SelectOptionsWithoutTable<Recurrence>): Promise<Recurrence[]> {
 		return this.repository.getMany(options)
 	}
 

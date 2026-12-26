@@ -8,12 +8,12 @@ import { Field, FieldContent, FieldError } from "./field.component"
 import { Label } from "./label.component"
 import { Popover, PopoverContent, PopoverTrigger } from "./popover.component"
 
-interface IControlledDatePickerProps {
+interface ControlledDatePickerProps {
 	name: string
 	label: string
 }
 
-export const ControlledDatePicker = ({ name, label }: IControlledDatePickerProps) => {
+export const ControlledDatePicker = ({ name, label }: ControlledDatePickerProps) => {
 	const { control } = useFormContext()
 	const [isOpen, setIsOpen] = useState(false)
 

@@ -4,11 +4,11 @@ import { Dayjs } from "dayjs"
 import { useMemo } from "react"
 import { Bar, BarChart, XAxis, YAxis } from "recharts"
 import { Skeleton } from "../../components/ui/skeleton.component"
-import { IExpenseRealizedByCategoryChartData } from "../../helpers/expenses-by-category-calculation.helper"
+import { ExpenseRealizedByCategoryChartData } from "../../helpers/expenses-by-category-calculation.helper"
 import { useDelayedLoading } from "../../hooks/use-delayed-loading.hook"
 
-interface IExpenseRealizedByCategoryChartProps {
-	data: IExpenseRealizedByCategoryChartData[]
+interface ExpenseByCategoryChartProps {
+	data: ExpenseRealizedByCategoryChartData[]
 	date: Dayjs
 	isLoading?: boolean
 }
@@ -24,7 +24,7 @@ const chartConfig = {
 	},
 } satisfies ChartConfig
 
-export const ExpenseByCategoryChart = ({ data, date, isLoading = false }: IExpenseRealizedByCategoryChartProps) => {
+export const ExpenseByCategoryChart = ({ data, date, isLoading = false }: ExpenseByCategoryChartProps) => {
 	const showDelayedSkeleton = useDelayedLoading(isLoading, 500)
 
 	const allValues = useMemo(() => data.flatMap((item) => [item.realized, item.projected]), [data])

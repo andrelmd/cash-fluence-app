@@ -1,3 +1,3 @@
-export interface IEntityServiceDelete<TEntity> {
+export interface EntityServiceDelete<TEntity> {
 	delete(entity: TEntity): Promise<void>
 }

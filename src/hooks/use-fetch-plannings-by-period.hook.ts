@@ -3,12 +3,12 @@ import { useCallback, useMemo } from "react"
 import { UseQueryKeys } from "../constants/use-query-keys.constants"
 import { planningsService } from "../plannings/services/plannings-service-impl"
 
-interface IuseFetchPlanningsByPeriodProps {
+interface UseFetchPlanningsByPeriodOptions {
 	month: number
 	year: number
 }
 
-export const useFetchPlanningsByPeriod = (options: IuseFetchPlanningsByPeriodProps) => {
+export const useFetchPlanningsByPeriod = (options: UseFetchPlanningsByPeriodOptions) => {
 	const { month, year } = options
 
 	const queryKey = useMemo(() => [UseQueryKeys.PLANNINGS, options], [options])

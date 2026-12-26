@@ -1,17 +1,17 @@
 import { Dayjs } from "dayjs"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../components/ui/card.component"
 import { Skeleton } from "../../components/ui/skeleton.component"
-import { IProjectedVsRealizedData } from "../../helpers/projected-vs-realized-calculation.helper"
+import { ProjectedVsRealizedData } from "../../helpers/projected-vs-realized-calculation.helper"
 import { useDelayedLoading } from "../../hooks/use-delayed-loading.hook"
 import { CategoryExpenseProgress } from "./category-expense-progress.component"
 
-interface ICategoryExpenseCardProps {
-	data: IProjectedVsRealizedData[]
+interface CategoryExpenseCardProps {
+	data: ProjectedVsRealizedData[]
 	date: Dayjs
 	isLoading?: boolean
 }
 
-export const CategoryExpenseCard = ({ data, date, isLoading = false }: ICategoryExpenseCardProps) => {
+export const CategoryExpenseCard = ({ data, date, isLoading = false }: CategoryExpenseCardProps) => {
 	const showDelayedSkeleton = useDelayedLoading(isLoading, 500)
 
 	if (showDelayedSkeleton) {

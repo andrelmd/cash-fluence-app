@@ -1,13 +1,13 @@
 import * as SelectPrimitive from "@radix-ui/react-select"
 import { FieldError as FieldFormError } from "react-hook-form"
-import { ISelectFieldOptions } from "../../interfaces/select-field-options.interface"
+import { SelectFieldOptions } from "../../interfaces/select-field-options.interface"
 import { camelCaseToKebabCase } from "../../utils/camel-case-to-kebab-case.util"
 import { Field, FieldError, FieldLabel } from "./field.component"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "./select.component"
 
-interface ISelectFieldProps extends React.ComponentProps<typeof Field> {
+interface SelectFieldProps extends React.ComponentProps<typeof Field> {
 	label: string
-	options: ISelectFieldOptions[]
+	options: SelectFieldOptions[]
 	name?: string
 	placeholder?: string
 	invalid?: boolean
@@ -26,7 +26,7 @@ export const SelectField = ({
 	placeholder,
 	slotProps,
 	...props
-}: ISelectFieldProps) => {
+}: SelectFieldProps) => {
 	const { select } = slotProps
 	const selectId = `select-${camelCaseToKebabCase(name ?? label)}`
 	return (

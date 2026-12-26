@@ -1,16 +1,16 @@
-import { IDeleteOptions } from "../interfaces/delete-options.interface"
-import { ISaveOptions } from "../interfaces/save-options.interface"
-import { ISelectOptions } from "../interfaces/select-options.interface"
-import { IUpdateOptions } from "../interfaces/update-options.interface"
-import { IUpsertOptions } from "../interfaces/upsert-options.interface"
-import { TEntityValue } from "../types/entity-value.type"
-import { TOrderBy } from "../types/order-by.type"
-import { TQueryWhere } from "../types/query-where.type"
-import { TWhere } from "../types/where.type"
-import { TWhereOperator } from "../types/where-operator.type"
+import { DeleteOptions } from "../interfaces/delete-options.interface"
+import { SaveOptions } from "../interfaces/save-options.interface"
+import { SelectOptions } from "../interfaces/select-options.interface"
+import { UpdateOptions } from "../interfaces/update-options.interface"
+import { UpsertOptions } from "../interfaces/upsert-options.interface"
+import { EntityValue } from "../types/entity-value.type"
+import { OrderBy } from "../types/order-by.type"
+import { QueryWhere } from "../types/query-where.type"
+import { Where } from "../types/where.type"
+import { WhereOperator } from "../types/where-operator.type"
 
 export class QueryBuilder {
-	buildSelectQuery<TEntity>(options: ISelectOptions<TEntity>): { query: string; values: any[] } {
+	buildSelectQuery<TEntity>(options: SelectOptions<TEntity>): { query: string; values: any[] } {
 		const { table, where = null, limit, offset, groupBy, orderBy } = options
 
 		const { clause: whereClause, values } = this.buildClauseWhere<TEntity>(where)
@@ -29,7 +29,7 @@ export class QueryBuilder {
 		return { query: `${query};`, values: values.flat() }
 	}
 
-	buildInsertQuery<TEntity>(options: ISaveOptions<TEntity>): { query: string; values: any[] } {
+	buildInsertQuery<TEntity>(options: SaveOptions<TEntity>): { query: string; values: any[] } {
 		const { data, table } = options
 
 		if (!data) {
@@ -43,7 +43,7 @@ export class QueryBuilder {
 		return { query, values }
 	}
 
-	buildUpdateQuery<TEntity>(options: IUpdateOptions<TEntity>): { query: string; values: any[] } {
+	buildUpdateQuery<TEntity>(options: UpdateOptions<TEntity>): { query: string; values: any[] } {
 		const { table, data, where = {} } = options
 		const dataKeys = this.getDefinedKeys(data)
 
@@ -59,7 +59,7 @@ export class QueryBuilder {
 		return { query, values: [...setValues, ...whereValues.flat()] }
 	}
 
-	buildDeleteQuery<TEntity>(options: IDeleteOptions<TEntity>): { query: string; values: any[] } {
+	buildDeleteQuery<TEntity>(options: DeleteOptions<TEntity>): { query: string; values: any[] } {
 		const { table, where = {} } = options
 		const { clause, values } = this.buildClauseWhere(where)
 
@@ -68,11 +68,11 @@ export class QueryBuilder {
 		return { query: `${query};`, values: values.flat() }
 	}
 
-	buildUpsertQuery<TEntity>(options: IUpsertOptions<TEntity>): { query: string; values: any[] } {
+	buildUpsertQuery<TEntity>(options: UpsertOptions<TEntity>): { query: string; values: any[] } {
 		const { table, data, where, conflictTarget } = options
 
 		let conflictColumns: Array<keyof TEntity> = []
-		let whereCondition: TWhere<TEntity> | undefined
+		let whereCondition: Where<TEntity> | undefined
 
 		if (conflictTarget && conflictTarget.length > 0) {
 			conflictColumns = conflictTarget
@@ -159,7 +159,7 @@ export class QueryBuilder {
 		return groupBy ? `GROUP BY ${groupBy}` : ""
 	}
 
-	private buildClauseOrderBy<TEntity>(orderBy?: TOrderBy<TEntity>) {
+	private buildClauseOrderBy<TEntity>(orderBy?: OrderBy<TEntity>) {
 		if (!orderBy) {
 			return ""
 		}
@@ -170,23 +170,23 @@ export class QueryBuilder {
 			return ""
 		}
 
-		return `ORDER BY ${keys.map((key) => `${key} ${orderBy[key as keyof TOrderBy<TEntity>]?.toUpperCase()}`).join(", ")}`
+		return `ORDER BY ${keys.map((key) => `${key} ${orderBy[key as keyof OrderBy<TEntity>]?.toUpperCase()}`).join(", ")}`
 	}
 
 	private isIWhereOperator<TEntity>(
-		value: TEntityValue<TEntity> | TEntityValue<TEntity>[]
-	): value is TWhereOperator<TEntity> {
+		value: EntityValue<TEntity> | EntityValue<TEntity>[]
+	): value is WhereOperator<TEntity> {
 		return typeof value === "object" && value !== null && "operator" in value && "value" in value
 	}
 
-	private operatorFactory<TEntity>(operator: TWhereOperator<TEntity>["operator"]) {
+	private operatorFactory<TEntity>(operator: WhereOperator<TEntity>["operator"]) {
 		const operatorHandlers: Partial<
 			Record<
-				TWhereOperator<TEntity>["operator"],
+				WhereOperator<TEntity>["operator"],
 				(
 					key: string,
 					paramIndex: { value: number },
-					value: TEntityValue<TEntity> | TEntityValue<TEntity>[]
+					value: EntityValue<TEntity> | EntityValue<TEntity>[]
 				) => string
 			>
 		> = {
@@ -207,8 +207,8 @@ export class QueryBuilder {
 	}
 
 	private buildWhereCondition<TEntity>(
-		key: keyof TWhere<TEntity>,
-		value: TEntityValue<TEntity>,
+		key: keyof Where<TEntity>,
+		value: EntityValue<TEntity>,
 		paramIndex: { value: number }
 	): string {
 		if (Array.isArray(value)) {
@@ -224,18 +224,18 @@ export class QueryBuilder {
 		return `${String(key)} = $${paramIndex.value++}`
 	}
 
-	private buildClauseWhere<TEntity>(where: TWhere<TEntity> | null, startIndex: number = 1): TQueryWhere<TEntity> {
+	private buildClauseWhere<TEntity>(where: Where<TEntity> | null, startIndex: number = 1): QueryWhere<TEntity> {
 		if (!where || Object.keys(where).length === 0) {
 			return { clause: "", values: [] }
 		}
 
 		const paramIndex = { value: startIndex }
 		const allConditions: string[] = []
-		const allValues: TEntityValue<TEntity>[] = []
+		const allValues: EntityValue<TEntity>[] = []
 
 		const andEntries = Object.entries(where).filter(([key, value]) => key !== "$or" && value !== undefined) as [
-			keyof TWhere<TEntity>,
-			TEntityValue<TEntity>,
+			keyof Where<TEntity>,
+			EntityValue<TEntity>,
 		][]
 
 		if (andEntries.length > 0) {
@@ -263,8 +263,8 @@ export class QueryBuilder {
 
 			orConditions.forEach((orCondition) => {
 				const orEntries = Object.entries(orCondition).filter(([, value]) => value !== undefined) as [
-					keyof TWhere<TEntity>,
-					TEntityValue<TEntity>,
+					keyof Where<TEntity>,
+					EntityValue<TEntity>,
 				][]
 
 				if (orEntries.length > 0) {

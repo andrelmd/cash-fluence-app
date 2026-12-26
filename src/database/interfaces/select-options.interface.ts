@@ -1,11 +1,11 @@
-import { TOrderBy } from "../types/order-by.type"
-import { TWhere } from "../types/where.type"
+import { OrderBy } from "../types/order-by.type"
+import { Where } from "../types/where.type"
 
-export interface ISelectOptions<TEntity> {
+export interface SelectOptions<TEntity> {
 	table: string
-	where?: TWhere<TEntity>
+	where?: Where<TEntity>
 	limit?: number
 	offset?: number
-	orderBy?: TOrderBy<TEntity>
+	orderBy?: OrderBy<TEntity>
 	groupBy?: string
 }

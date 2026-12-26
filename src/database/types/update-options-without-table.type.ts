@@ -1,3 +1,3 @@
-import { IUpdateOptions } from "../interfaces/update-options.interface"
+import { UpdateOptions } from "../interfaces/update-options.interface"
 
-export type TUpdateOptionsWithoutTable<TEntity> = Omit<IUpdateOptions<TEntity>, "table">
+export type UpdateOptionsWithoutTable<TEntity> = Omit<UpdateOptions<TEntity>, "table">
