@@ -18,6 +18,10 @@ export class DatabaseService implements IDatabaseService {
 		await this.databaseAdapter.init()
 	}
 
+	async close() {
+		await this.databaseAdapter.close()
+	}
+
 	async find<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity[]> {
 		return await this.databaseAdapter.find<TEntity>(options)
 	}

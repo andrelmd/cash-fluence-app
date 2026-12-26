@@ -4,6 +4,7 @@ import relativeTime from "dayjs/plugin/relativeTime"
 import { AppLayout } from "./components/layouts/app-layout/app-layout"
 import { UpdateChecker } from "./components/update-checker"
 import { UpdaterProvider } from "./contexts/updater-context"
+import { DatabaseGate } from "./database/components/database-gate.component"
 import "./index.css"
 import { RecurrenceProcessor } from "./recurrences/components/recurrence-processor"
 import("dayjs/locale/pt-br")
@@ -22,11 +23,13 @@ function App() {
 
 	return (
 		<UpdaterProvider>
-			<RecurrenceProcessor />
-			<QueryClientProvider client={queryClient}>
-				<AppLayout />
-				<UpdateChecker />
-			</QueryClientProvider>
+			<DatabaseGate>
+				<RecurrenceProcessor />
+				<QueryClientProvider client={queryClient}>
+					<AppLayout />
+					<UpdateChecker />
+				</QueryClientProvider>
+			</DatabaseGate>
 		</UpdaterProvider>
 	)
 }

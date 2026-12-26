@@ -7,6 +7,7 @@ import { IUpsertOptions } from "./upsert-options"
 
 export interface IDatabaseService {
 	init(): Promise<void>
+	close(): Promise<void>
 	find<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity[]>
 	findOne<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity | null>
 	save<TEntity>(entity: ISaveOptions<TEntity>): Promise<QueryResult>

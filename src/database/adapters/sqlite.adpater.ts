@@ -1,9 +1,11 @@
+import { invoke } from "@tauri-apps/api/core"
 import Database, { QueryResult } from "@tauri-apps/plugin-sql"
 import { Logger } from "../../logger/logger.class"
 import { DataMapper } from "../helpers/data-mapper"
 import { QueryBuilder } from "../helpers/query-builder"
 import { IDatabaseAdapter } from "../interfaces/database-adapter"
 import { IDeleteOptions } from "../interfaces/delete-options"
+import { DatabaseInfo } from "../interfaces/database-info.interface"
 import { ISaveOptions } from "../interfaces/save-options"
 import { ISelectOptions } from "../interfaces/select-options"
 import { IUpdateOptions } from "../interfaces/update-options"
@@ -11,15 +13,47 @@ import { IUpsertOptions } from "../interfaces/upsert-options"
 
 export class SqliteAdapter implements IDatabaseAdapter {
 	private database: Database | null = null
+	private databaseUrl: string | null = null
+	private initPromise: Promise<void> | null = null
 	private readonly queryBuilder = new QueryBuilder()
 	private readonly dataMapper = new DataMapper()
 
 	async init(): Promise<void> {
+		if (this.database) return
+		if (this.initPromise) return this.initPromise
+
+		this.initPromise = this.initialize().catch((error) => {
+			this.initPromise = null
+			throw error
+		})
+
+		return this.initPromise
+	}
+
+	private async initialize(): Promise<void> {
 		const startTime = Date.now()
-		const database_path = import.meta.env.VITE_DB_HOST || "cash_fluence"
-		Logger.info(`Initializing sqlite connection to ${database_path}`)
-		this.database = await Database.load(`sqlite:${database_path}.db`)
+		const databaseInfo = await invoke<DatabaseInfo>("get_database_info")
+		await invoke("ensure_database_directory")
+
+		Logger.info(`Initializing sqlite connection to ${databaseInfo.path}`)
+		const database = await Database.load(databaseInfo.url)
+
+		this.database = database
+		this.databaseUrl = databaseInfo.url
 		Logger.info(`Sqlite connection initialized in ${Date.now() - startTime}ms`)
+	}
+
+	async close(): Promise<void> {
+		const database = this.database
+		const databaseUrl = this.databaseUrl
+
+		this.database = null
+		this.databaseUrl = null
+		this.initPromise = null
+
+		if (database && databaseUrl) {
+			await database.close(databaseUrl)
+		}
 	}
 
 	async find<TEntity>(options: ISelectOptions<TEntity>): Promise<TEntity[]> {
