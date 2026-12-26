@@ -3,7 +3,7 @@
 Tauri v2 desktop app: React 19 + Vite 7 + Tailwind 4 frontend in `src/`, Rust backend in `src-tauri/`. shadcn/ui (`components.json`, `new-york` style); `@/*` -> `src/*`. UI text and dayjs locale (`pt-br`) are Portuguese.
 
 ## Folder architecture
-Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`). Existing symbols keep their legacy `I`/`T` prefixes until a separate cleanup.
+Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`).
 
 ```text
 src/                          # React frontend
@@ -59,7 +59,7 @@ Apply to all new or modified code.
 - **SOLID**: one reason to change per file/component; new feature slices follow the existing `*Repository*` / `*Service*` interface + impl pattern; extend generic contracts in `src/database/interfaces` and `src/interfaces` rather than special-casing them; depend on interfaces/contracts and pass dependencies in (`databaseService`, `sqliteAdapter`) instead of constructing I/O inside features; keep interfaces small and focused.
 
 ## Naming & folder conventions (Angular-style)
-Applied to **all files**; the legacy tree was migrated to these conventions (typo `sqlite.adpater.ts` fixed to `sqlite.adapter.ts`, `Category.ts` -> `category.model.ts`, etc.). Legacy symbol prefixes (`I`/`T`) are excluded from this rule until a separate rename.
+Applied to **all files and symbols**; the legacy tree was migrated to these conventions (typos fixed: `sqlite.adpater.ts` -> `sqlite.adapter.ts`, `Trnasaction...` -> `Transaction...`; `Category.ts` -> `category.model.ts`; `I`/`T` symbol prefixes removed).
 - **Folders**: kebab-case, as flat as possible. Each feature slice lives in `src/<feature>/` with type folders: `components/`, `pages/`, `services/`, `entities/` (models + repositories), `helpers/`, `constants/`. Shared code only in top-level `src/{components/ui,hooks,helpers,utils,interfaces,types,constants,contexts}`; a feature slice must not import from another feature slice. No `src/lib/` folder (`cn` lives in `src/utils/cn.util.ts`).
 - **File names**: kebab-case with an Angular-style type suffix, one primary export per file:
   - `foo.component.tsx` — React component (symbol `Foo`)
@@ -71,7 +71,7 @@ Applied to **all files**; the legacy tree was migrated to these conventions (typ
   - `foo.model.ts` — domain model/class; `foo.interface.ts` / `foo.type.ts` — contracts and types
   - `foo.adapter.ts` — adapter implementations (`sqlite.adapter.ts`)
   - `foo.spec.ts(x)` — colocated test mirroring the file it tests (`foo.component.spec.tsx`, `foo.helper.spec.ts`, `foo.adapter.spec.ts`, `foo.constants.spec.ts`)
-- **Symbols**: PascalCase for components, classes, types, interfaces, enums; camelCase for functions, variables, hooks (`useXxx`); SCREAMING_SNAKE_CASE only for true constants; no `I` prefix on new interfaces (existing `I*` symbols are legacy, pending cleanup); component props named `XxxProps`; booleans read as predicates (`isXxx`, `hasXxx`, `canXxx`).
+- **Symbols**: PascalCase for components, classes, interfaces, types, enums; **no `I` prefix on interfaces and no `T` prefix on declared types/aliases** (use `DatabaseService`, `Color`, `Where`, `SaveOptions`) — the `T` prefix is reserved for generic type parameters (`TEntity`, `TData`, `TValue`); camelCase for functions, variables, hooks (`useXxx`); SCREAMING_SNAKE_CASE only for true constants; component props named `<ComponentName>Props` (e.g. `BalanceCardProps`); booleans read as predicates (`isXxx`, `hasXxx`, `canXxx`); no spelling errors or copy-pasted names.
 
 ## Commands & verification
 - `npm run tauri dev` is the real dev loop: Tauri runs `beforeDevCommand: npm run dev` and loads `http://localhost:1420` (strict port; Vite watch ignores `src-tauri/**`).
