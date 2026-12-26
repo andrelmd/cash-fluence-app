@@ -1,9 +1,9 @@
 import { QueryResult } from "@tauri-apps/plugin-sql"
-import { Tables } from "../../database/constants/tables"
-import { IDatabaseService } from "../../database/interfaces/database-service"
-import { IRepositoryUpsert } from "../../database/interfaces/repository-upsert"
-import { TUpsertOptionsWithoutTable } from "../../database/types/upsert-options-without-table"
-import { Lock } from "./lock"
+import { Tables } from "../../database/constants/tables.constants"
+import { IDatabaseService } from "../../database/interfaces/database-service.interface"
+import { IRepositoryUpsert } from "../../database/interfaces/repository-upsert.interface"
+import { TUpsertOptionsWithoutTable } from "../../database/types/upsert-options-without-table.type"
+import { Lock } from "./lock.model"
 
 export class LockRepository implements IRepositoryUpsert<Lock> {
 	constructor(

@@ -1,8 +1,8 @@
 import { FolderOpenIcon } from "lucide-react"
 import { useEffect, useState } from "react"
 import { toast } from "sonner"
-import { Button } from "../../components/ui/button"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../components/ui/card"
+import { Button } from "../../components/ui/button.component"
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../components/ui/card.component"
 import {
 	Dialog,
 	DialogContent,
@@ -10,9 +10,9 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "../../components/ui/dialog"
-import { Separator } from "../../components/ui/separator"
-import { Tooltip, TooltipContent, TooltipTrigger } from "../../components/ui/tooltip"
+} from "../../components/ui/dialog.component"
+import { Separator } from "../../components/ui/separator.component"
+import { Tooltip, TooltipContent, TooltipTrigger } from "../../components/ui/tooltip.component"
 import { DatabaseInfo } from "../../database/interfaces/database-info.interface"
 import { databaseSettingsService } from "../services/database-settings-service-impl"
 
