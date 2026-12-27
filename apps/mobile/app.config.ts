@@ -38,7 +38,12 @@ const config: ExpoConfig = {
 		output: "static",
 		favicon: "./assets/favicon.png",
 	},
-	plugins: ["expo-router", "expo-sqlite", "@react-native-community/datetimepicker"],
+	plugins: [
+		"expo-router",
+		"expo-sqlite",
+		"@react-native-community/datetimepicker",
+		"./plugins/with-release-signing.plugin.js",
+	],
 	experiments: {
 		typedRoutes: true,
 	},

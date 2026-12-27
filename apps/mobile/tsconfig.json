@@ -11,6 +11,7 @@
 		"app/**/*.tsx",
 		"src/**/*.ts",
 		"src/**/*.tsx",
+		"plugins/**/*.ts",
 		"app.config.ts",
 		"global.d.ts",
 		"nativewind-env.d.ts",

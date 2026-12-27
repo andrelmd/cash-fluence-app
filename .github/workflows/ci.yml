@@ -1,0 +1,75 @@
+name: "ci"
+
+on:
+    pull_request:
+    push:
+        branches:
+            - main
+
+jobs:
+    verify:
+        runs-on: ubuntu-24.04
+        steps:
+            - uses: actions/checkout@v7
+
+            - name: setup toolchain
+              uses: jdx/mise-action@v2
+
+            - name: cache npm
+              uses: actions/cache@v4
+              with:
+                  path: ~/.npm
+                  key: ${{ runner.os }}-npm-${{ hashFiles('**/package-lock.json') }}
+                  restore-keys: |
+                      ${{ runner.os }}-npm-
+
+            # WebKitGTK 2.46+ causes EGL_BAD_PARAMETER / blank window in AppImages;
+            # 2.44.0-2 is the last working version available in Ubuntu 24.04.
+            - name: install dependencies (ubuntu only)
+              run: |
+                  sudo apt-get update
+                  sudo apt-get install -y \
+                  libwebkit2gtk-4.1-0=2.44.0-2 \
+                  libwebkit2gtk-4.1-dev=2.44.0-2 \
+                  libjavascriptcoregtk-4.1-0=2.44.0-2 \
+                  libjavascriptcoregtk-4.1-dev=2.44.0-2 \
+                  gir1.2-javascriptcoregtk-4.1=2.44.0-2 \
+                  gir1.2-webkit2-4.1=2.44.0-2 \
+                  libappindicator3-dev \
+                  librsvg2-dev \
+                  patchelf
+
+            - name: install workspace dependencies
+              run: npm ci
+
+            - name: lint
+              run: npm run lint
+
+            - name: format check
+              run: npm run format:check
+
+            - name: check migrations sync
+              run: npm run check:migrations
+
+            - name: check release readiness
+              run: node scripts/check-release-readiness.mjs
+
+            - name: run core and desktop tests
+              run: npm test
+
+            - name: build desktop frontend
+              run: npm --workspace @cash-fluence/desktop run build
+
+            - name: run Rust tests
+              run: cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml
+
+            - name: typecheck mobile
+              run: npm --workspace @cash-fluence/mobile run typecheck
+
+            - name: run mobile tests
+              run: npm --workspace @cash-fluence/mobile test
+
+            - name: run expo-doctor
+              env:
+                  EXPO_NO_TELEMETRY: "1"
+              run: npm --workspace @cash-fluence/mobile exec -- expo-doctor

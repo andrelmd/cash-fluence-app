@@ -1,0 +1,221 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_docs_obtainium_md",
+			"label": "obtainium.md",
+			"file_type": "document",
+			"node_kind": "page",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_installing_updating_cash_fluence_on_android_via_obtainium",
+			"label": "Installing & Updating Cash Fluence on Android via Obtainium",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_obtainium_configuration",
+			"label": "Obtainium Configuration",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L5"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_package_identity_signing_certificate_continuity",
+			"label": "Package Identity & Signing Certificate Continuity",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L23"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_verifying_the_apk_signing_certificate_locally",
+			"label": "Verifying the APK Signing Certificate Locally",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L29"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_from_a_downloaded_apk_apksigner",
+			"label": "From a downloaded APK (`apksigner`)",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L33"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_from_the_release_keystore_keytool_maintainers",
+			"label": "From the release keystore (`keytool`, maintainers)",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L43"
+		},
+		{
+			"id": "$graphify-root$_docs_obtainium_unified_releases_cross_platform_backup_portability",
+			"label": "Unified Releases & Cross-Platform Backup Portability",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L51"
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_docs_obtainium_md",
+			"target": "$graphify-root$_docs_obtainium_installing_updating_cash_fluence_on_android_via_obtainium",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L1",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_docs_obtainium_installing_updating_cash_fluence_on_android_via_obtainium",
+			"target": "$graphify-root$_docs_obtainium_obtainium_configuration",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L5",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_docs_obtainium_installing_updating_cash_fluence_on_android_via_obtainium",
+			"target": "$graphify-root$_docs_obtainium_package_identity_signing_certificate_continuity",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L23",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_docs_obtainium_installing_updating_cash_fluence_on_android_via_obtainium",
+			"target": "$graphify-root$_docs_obtainium_verifying_the_apk_signing_certificate_locally",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L29",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_docs_obtainium_verifying_the_apk_signing_certificate_locally",
+			"target": "$graphify-root$_docs_obtainium_from_a_downloaded_apk_apksigner",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L33",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_docs_obtainium_verifying_the_apk_signing_certificate_locally",
+			"target": "$graphify-root$_docs_obtainium_from_the_release_keystore_keytool_maintainers",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L43",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_docs_obtainium_installing_updating_cash_fluence_on_android_via_obtainium",
+			"target": "$graphify-root$_docs_obtainium_unified_releases_cross_platform_backup_portability",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L51",
+			"weight": 1.0
+		}
+	],
+	"raw_calls": [
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_obtainium_configuration",
+			"callee": "applicationId",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "applicationId",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L14"
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_obtainium_configuration",
+			"callee": "cashfluence",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "com.andrelmd.cashfluence",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L14",
+			"qualifiers": ["com", "andrelmd"]
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_package_identity_signing_certificate_continuity",
+			"callee": "applicationId",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "applicationId",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L25"
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_package_identity_signing_certificate_continuity",
+			"callee": "cashfluence",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "com.andrelmd.cashfluence",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L25",
+			"qualifiers": ["com", "andrelmd"]
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_from_a_downloaded_apk_apksigner",
+			"callee": "apksigner",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "apksigner",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L33"
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_from_the_release_keystore_keytool_maintainers",
+			"callee": "keytool",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "keytool",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L43"
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_unified_releases_cross_platform_backup_portability",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "latest.json",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L53",
+			"path": "latest.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_unified_releases_cross_platform_backup_portability",
+			"callee": "v1",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "v1",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L54"
+		},
+		{
+			"caller_nid": "$graphify-root$_docs_obtainium_unified_releases_cross_platform_backup_portability",
+			"callee": "v4",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "v4",
+			"source_file": "docs/obtainium.md",
+			"source_location": "L54"
+		}
+	],
+	"input_tokens": 0,
+	"output_tokens": 0
+}

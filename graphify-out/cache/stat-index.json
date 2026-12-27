@@ -1,12 +1,12 @@
 {
 	".github/workflows/publish.yml": {
-		"size": 2344,
-		"mtime_ns": 1798384461657519892,
-		"indexed_at_ns": 1798384463731698536,
+		"size": 10094,
+		"mtime_ns": 1798406112808436622,
+		"indexed_at_ns": 1798406212184399213,
 		"hashes": {
-			".github/workflows/publish.yml": "0ceeb2772684df681439d9ef74732b773f0249f4f933bf76d8d99e0aaadec38b"
+			".github/workflows/publish.yml": "03ac172f6f96402933d8dd3f5d8de19cba292d3131250d25aa6cf1f21ccb7f68"
 		},
-		"word_count": 164
+		"word_count": 726
 	},
 	".vscode/extensions.json": {
 		"size": 83,
@@ -16,25 +16,25 @@
 		"word_count": 5
 	},
 	"README.md": {
-		"size": 8448,
-		"mtime_ns": 1798384461741536658,
-		"indexed_at_ns": 1798386432184144771,
-		"hashes": { "README.md": "e1a5397a2542d1efc29325e65110df3fea9bc2cccbb59207726216305cb4846f" },
-		"word_count": 1007
+		"size": 13269,
+		"mtime_ns": 1798406113554457151,
+		"indexed_at_ns": 1798406212187718236,
+		"hashes": { "README.md": "1423f8ea514241c5f3b174cf5448f04992b44431145a0fe45dfc083b75d308c7" },
+		"word_count": 1475
 	},
 	"package.json": {
-		"size": 2049,
-		"mtime_ns": 1798388246981756616,
-		"indexed_at_ns": 1798388325540752576,
-		"hashes": { "package.json": "ccc372bd02fa96e51f5ad7d62188dce811df77e99530b3295f5d3ee9c12a7b15" },
-		"word_count": 155
+		"size": 2193,
+		"mtime_ns": 1798406113549457013,
+		"indexed_at_ns": 1798406212223833479,
+		"hashes": { "package.json": "320e17009e4f81625e8f0c5a2afe974952f7931ce084a046345746c3e5c99fdf" },
+		"word_count": 165
 	},
 	"AGENTS.md": {
-		"size": 16340,
-		"mtime_ns": 1798388140116912496,
-		"indexed_at_ns": 1798388325518944217,
-		"hashes": { "AGENTS.md": "937a59ffd27e37b6b771ef7cb38f0234b4b8bf4ff7cbe78a8fd2d62dd7cfabe0" },
-		"word_count": 1876
+		"size": 19764,
+		"mtime_ns": 1798405862880513201,
+		"indexed_at_ns": 1798406212186881767,
+		"hashes": { "AGENTS.md": "f1b0a5ac70ec32268222d4bd035d460e09b7753a04e14574cb3ad1cd4c7291fc" },
+		"word_count": 2110
 	},
 	".agents/skills/unslop/SKILL.md": {
 		"size": 33522,
@@ -213,14 +213,14 @@
 		"word_count": 2697
 	},
 	"README.pt-BR.md": {
-		"size": 9018,
-		"mtime_ns": 1798384461741633782,
-		"indexed_at_ns": 1798384463806837322,
+		"size": 14325,
+		"mtime_ns": 1798405862851512392,
+		"indexed_at_ns": 1798406212346670159,
 		"hashes": {
-			"README.pt-BR.md": "4d7b32261e0d2eccfe1a14cf536ead9f5b35b24393347dd5daedecaa8db88ff7",
-			"ast-md\u0000README.pt-BR.md": "4d7b32261e0d2eccfe1a14cf536ead9f5b35b24393347dd5daedecaa8db88ff7"
+			"README.pt-BR.md": "6835285dc44b9b83a671150795ea3d75bc051746da5c2284fc366df9c416a558",
+			"ast-md\u0000README.pt-BR.md": "6835285dc44b9b83a671150795ea3d75bc051746da5c2284fc366df9c416a558"
 		},
-		"word_count": 1099
+		"word_count": 1640
 	},
 	"apps/desktop/components.json": {
 		"size": 422,
@@ -429,11 +429,11 @@
 		"word_count": 6
 	},
 	"eslint.config.mjs": {
-		"size": 3952,
-		"mtime_ns": 1798388123591473315,
-		"indexed_at_ns": 1798388325540502651,
-		"hashes": { "eslint.config.mjs": "ae1683255961901b463f3f5f5e060736dd8e79605d0eabb0eb64d6141b969f7b" },
-		"word_count": 310
+		"size": 3980,
+		"mtime_ns": 1798405783627294046,
+		"indexed_at_ns": 1798406212223549290,
+		"hashes": { "eslint.config.mjs": "cc0c3856c671b57f1aeb7af440a0f8fc0516ac06dbbe687886564df626e31c9e" },
+		"word_count": 311
 	},
 	"packages/core/package.json": {
 		"size": 643,
@@ -2724,11 +2724,11 @@
 		"word_count": 317
 	},
 	"apps/mobile/app.config.ts": {
-		"size": 1170,
-		"mtime_ns": 1798388035446134021,
-		"indexed_at_ns": 1798388325538024657,
-		"hashes": { "apps/mobile/app.config.ts": "e51a96efcdb4bc0e009ed98d24598da6b9bbc6f11b689207eb8e5c0edbd120c4" },
-		"word_count": 121
+		"size": 1226,
+		"mtime_ns": 1798405809629023636,
+		"indexed_at_ns": 1798406212206630601,
+		"hashes": { "apps/mobile/app.config.ts": "2cb04ec0d8c808a676537a43af2753f4b8c0dcbc29838149baa9c9f7f5b72f0e" },
+		"word_count": 124
 	},
 	"apps/mobile/app/_layout.tsx": {
 		"size": 2369,
@@ -2800,11 +2800,11 @@
 		"word_count": 3
 	},
 	"apps/mobile/tsconfig.json": {
-		"size": 353,
-		"mtime_ns": 1798388035436133756,
-		"indexed_at_ns": 1798388325540275780,
-		"hashes": { "apps/mobile/tsconfig.json": "7c046352be9e47e1b22ff0b6c12c6685d1a955ffa181c2f02bc1727325896da9" },
-		"word_count": 28
+		"size": 374,
+		"mtime_ns": 1798406114318478175,
+		"indexed_at_ns": 1798406212222592022,
+		"hashes": { "apps/mobile/tsconfig.json": "9f84ada30a3b59a7738ffc6587c054cab8ab8f162b5ee11285081f590910706f" },
+		"word_count": 29
 	},
 	"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": {
 		"size": 21527,
@@ -3777,5 +3777,90 @@
 			"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": "a10816364d55e6b35889675177c652f09ee9b0abc1e83da8a1976662d649434b"
 		},
 		"word_count": 319
+	},
+	".github/workflows/ci.yml": {
+		"size": 2370,
+		"mtime_ns": 1798405756887542091,
+		"indexed_at_ns": 1798406212184094915,
+		"hashes": { ".github/workflows/ci.yml": "de55ad29ce980d4339a3ec6449a44baf34f6155aceb816831f5e2fd82da2c787" },
+		"word_count": 201
+	},
+	".github/workflows/verify-published-release.yml": {
+		"size": 2549,
+		"mtime_ns": 1798405756895542316,
+		"indexed_at_ns": 1798406212184662303,
+		"hashes": {
+			".github/workflows/verify-published-release.yml": "3ba741de193bb8688fae05d0130209aae83908ff5da2df9a1e8725a9a1f8ac60"
+		},
+		"word_count": 179
+	},
+	".husky/pre-push": {
+		"size": 1350,
+		"mtime_ns": 1798405776870104188,
+		"indexed_at_ns": 1798406212186052473,
+		"hashes": { ".husky/pre-push": "2c7e5409db6ac17aa31f827099d7862aacf974de866127b0f84cc4bf64be879f" },
+		"word_count": 153
+	},
+	"apps/mobile/plugins/with-release-signing.plugin.js": {
+		"size": 7999,
+		"mtime_ns": 1798405827430522257,
+		"indexed_at_ns": 1798406212208803497,
+		"hashes": {
+			"apps/mobile/plugins/with-release-signing.plugin.js": "a33ceec15375296adacd3480b61f1f02c50232fbeffb8975a21655534adf0d28"
+		},
+		"word_count": 750
+	},
+	"apps/mobile/plugins/with-release-signing.plugin.spec.ts": {
+		"size": 8054,
+		"mtime_ns": 1798406125214777935,
+		"indexed_at_ns": 1798406212209079010,
+		"hashes": {
+			"apps/mobile/plugins/with-release-signing.plugin.spec.ts": "07fa0e0ac47077f02ee234390884b3557808b0b3e933055b19b809db88a851a5"
+		},
+		"word_count": 585
+	},
+	"docs/obtainium.md": {
+		"size": 3792,
+		"mtime_ns": 1798405862798510912,
+		"indexed_at_ns": 1798406212346832387,
+		"hashes": {
+			"docs/obtainium.md": "6d881be577961119a81dd81927adb392ea948e22b3d1f10a49a2e580a7312f8d",
+			"ast-md\u0000docs/obtainium.md": "6d881be577961119a81dd81927adb392ea948e22b3d1f10a49a2e580a7312f8d"
+		},
+		"word_count": 451
+	},
+	"scripts/bump-version.mjs": {
+		"size": 9079,
+		"mtime_ns": 1798405809633023748,
+		"indexed_at_ns": 1798406212243375921,
+		"hashes": { "scripts/bump-version.mjs": "5a79a1ac5777a1e828441f465358cf92bb65fb7252f6e921740acbdc52d354bb" },
+		"word_count": 985
+	},
+	"scripts/bump-version.spec.mjs": {
+		"size": 7259,
+		"mtime_ns": 1798405780425204090,
+		"indexed_at_ns": 1798406212243677514,
+		"hashes": {
+			"scripts/bump-version.spec.mjs": "e3bff9957a82065bee2773c29545cd4d1ad7cdd92301d871d60d8a533eff0dd2"
+		},
+		"word_count": 632
+	},
+	"scripts/check-release-readiness.mjs": {
+		"size": 11217,
+		"mtime_ns": 1798405790815495898,
+		"indexed_at_ns": 1798406212243928891,
+		"hashes": {
+			"scripts/check-release-readiness.mjs": "48034b6123680f99fd882c6d96ea81c6ba8df63e9faf28163fe111a3166c1db2"
+		},
+		"word_count": 1132
+	},
+	"scripts/check-release-readiness.spec.mjs": {
+		"size": 9154,
+		"mtime_ns": 1798405783633294215,
+		"indexed_at_ns": 1798406212244221577,
+		"hashes": {
+			"scripts/check-release-readiness.spec.mjs": "714cc460accc47eb4e87cbf38555b84532580e905b3f1f2a646f587f3ae4b45e"
+		},
+		"word_count": 824
 	}
 }

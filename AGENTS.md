@@ -4,15 +4,16 @@ Monorepo (`packages/*`, `apps/*`) with shared domain/React logic in `packages/co
 
 ## Folder architecture
 
-Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`) and framework-required files (`apps/mobile/app/*` for `expo-router` routes, `apps/mobile/global.css`, `apps/mobile/app.config.ts`).
+Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`) and framework/tooling-required files (`apps/mobile/app/*` for `expo-router` routes, `apps/mobile/global.css`, `apps/mobile/app.config.ts`, `apps/mobile/postcss.config.mjs`, `apps/mobile/plugins/*.plugin.js`).
 
 ```text
 packages/core/                # @cash-fluence/core (platform-agnostic domain, SQL & React hooks)
 ├── package.json, tsconfig.json, vitest.config.ts
 └── src/
     ├── index.ts              # pure TS entrypoint
+    ├── backup/               # JSON backup Zod schema & BackupService
     ├── categories/, transactions/, plannings/, recurrences/, lock/
-    ├── database/             # generic DatabaseService, QueryBuilder, DataMapper, sql/
+    ├── database/             # DatabaseService, QueryBuilder, DataMapper, migrations/, sql/
     ├── logger/               # Logger interfaces, LoggerService, ConsoleLoggerAdapter
     ├── constants/, helpers/, interfaces/, services/, types/, utils/
     └── react/                # @cash-fluence/core/react (CoreServicesProvider, PeriodFilterContext, hooks/)
@@ -28,8 +29,8 @@ apps/desktop/                 # @cash-fluence/desktop (Tauri v2 desktop app)
 │   │   ├── ui/                   # shadcn/ui primitives (*.component.tsx)
 │   │   └── update-checker.component.tsx, update-notification.component.tsx
 │   ├── categories/, dashboard/, transactions/, plannings/, recurrences/, settings/
-│   ├── database/             # sqlite.adapter.ts, database-gate.component.tsx
-│   ├── logger/               # tauri-logger.adapter.ts
+│   ├── database/             # adapters/sqlite.adapter.ts, components/database-gate.component.tsx
+│   ├── logger/               # adapters/tauri-logger.adapter.ts
 │   ├── contexts/             # updater.context.tsx, theme.context.tsx
 │   ├── helpers/, hooks/, services/, utils/
 │   └── test/setup.ts
@@ -41,15 +42,23 @@ apps/desktop/                 # @cash-fluence/desktop (Tauri v2 desktop app)
     └── src/
         ├── main.rs
         ├── lib.rs            # app setup, add_migrations, commands
-        ├── database.rs       # database path config, move/delete commands
+        ├── database.rs       # database path config, move/delete/backup commands
+        ├── sql_transaction.rs # single-connection SQLite transaction session commands
         ├── logger/           # backend logging
         └── migrations/v1..v4/ # each mod.rs pointing to packages/core/src/database/sql/
 
 apps/mobile/                  # @cash-fluence/mobile (Expo SDK 58 + NativeWind v5 app)
-├── package.json, app.config.ts, metro.config.js, jest.config.js, tsconfig.json, global.css
+├── package.json, app.config.ts, metro.config.js, jest.config.js, tsconfig.json, postcss.config.mjs, global.css
 ├── assets/                   # app icons & splash images
-├── app/                      # expo-router file-based routes (_layout.tsx, index.tsx)
+├── app/                      # expo-router file-based routes (_layout.tsx, (tabs)/, settings.tsx)
+├── plugins/               # Expo config plugins (*.plugin.js, e.g. with-release-signing.plugin.js)
 └── src/                      # mobile application modules, components & Jest specs
+    ├── categories/, components/, constants/, contexts/, dashboard/, database/
+    ├── plannings/, recurrences/, settings/, services/, transactions/
+    └── test/                 # Jest setup, mocks & integration specs
+
+scripts/                      # monorepo automation (sync-migrations.mjs, check-release-readiness.mjs, bump-version.mjs)
+docs/                         # project documentation (obtainium.md)
 ```
 
 ## Engineering principles
@@ -82,7 +91,7 @@ Applied to **all files and symbols**; the legacy tree was migrated to these conv
 
 - Never work directly on `main` or `release`. Before starting any change, create a dedicated branch from an up-to-date `main` using Conventional Commit prefixes: `feat/<slug>` (new feature), `fix/<slug>` (bug fix), `refactor/<slug>` (refactor), `ci/<slug>` (CI/workflows), `chore/<slug>` (tooling/version bumps), `docs/<slug>` (documentation), `style/<slug>` (formatting only), `test/<slug>` (tests only).
 - Keep commits semantic and scoped (Conventional Commits, e.g. `feat(transactions): ...`), commit on the change branch, and integrate/release through the repository workflow (`release` branch triggers publish).
-- Version bumps update `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` (`cash-fluence` package entry), and `src-tauri/tauri.conf.json` together, and use the `cash-fluence-vX.Y.Z` tag.
+- Version bumps update root `package.json`, `packages/core/package.json`, `apps/desktop/package.json`, `apps/mobile/package.json`, `package-lock.json`, `apps/desktop/src-tauri/Cargo.toml`, `apps/desktop/src-tauri/Cargo.lock` (`cash-fluence` package entry), and `apps/desktop/src-tauri/tauri.conf.json` together (via `npm run bump:version -- <X.Y.Z>`), and use the `cash-fluence-vX.Y.Z` tag.
 
 ## Commands & verification
 
@@ -91,28 +100,33 @@ Applied to **all files and symbols**; the legacy tree was migrated to these conv
 - `npm run lint` runs ESLint (`eslint .`) using root `eslint.config.mjs` (ESLint 9+ flat config with `@eslint/js`, `typescript-eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`, `eslint-config-expo/flat.js` scoped to `apps/mobile`, `eslint-config-prettier`).
 - `npm --workspace @cash-fluence/mobile test` runs the Jest + `@testing-library/react-native` (`jest-expo`) suite, `npm --workspace @cash-fluence/mobile run typecheck` runs `tsc --noEmit`, and `npm --workspace @cash-fluence/mobile exec expo-doctor` validates Expo SDK 58 project health.
 - `npm run prettier` / `npm run format` formats workspace sources and root configs, and `npm run format:check` checks formatting against root `.prettierrc` (tabs of width 4, no semicolons, double quotes, printWidth 120).
-- Git hooks managed by `husky` (`prepare` script in root `package.json`): `.husky/pre-commit` runs `npx lint-staged` (`eslint --fix` + `prettier --write` on `*.{ts,tsx,js,mjs}`, `prettier --write` on `*.{json,css,md}`), and `.husky/commit-msg` validates Conventional Commits via `commitlint` (`commitlint.config.mjs`).
+- `npm run sync:migrations` regenerates `packages/core/src/database/migrations/migrations.generated.ts` from `packages/core/src/database/sql/v*.sql`; `npm run check:migrations` validates sync via `--check`.
+- `npm run check:release` runs `scripts/check-release-readiness.mjs` (enforcing monorepo version parity, `apps/mobile/app.config.ts` metadata, migration sync, Tauri updater endpoint, and Husky hook wiring); `npm run bump:version -- <X.Y.Z>` updates all versioned manifests atomically.
+- Git hooks managed by `husky` (`prepare` script in root `package.json`): `.husky/pre-commit` runs `npx lint-staged` (`eslint --fix` + `prettier --write` on `*.{ts,tsx,js,mjs}`, `prettier --write` on `*.{json,css,md}`), `.husky/commit-msg` validates Conventional Commits via `commitlint` (`commitlint.config.mjs`), and `.husky/pre-push` blocks pushes to `release`, `main`, or `cash-fluence-v*` tags on dirty working trees, tag/version mismatches, or `npm run check:release` failures.
 - Toolchain pinned in `mise.toml` via [mise](https://mise.jdx.dev/): `node = "26.15.1"`, `rust = "1.101.0"`, `java = "temurin-21"`, with tasks `desktop:dev`, `mobile:start`, `mobile:android`, and `test`. Linux desktop builds need the webkit2gtk 4.1 / javascriptcoregtk 4.1 system packages listed in `.github/workflows/publish.yml`.
 
-## Database (Rust owns the schema)
+## Database (Shared SQL & Platform Adapters)
 
-- `src-tauri/src/database.rs` owns the database file path: the default is `${VITE_DB_HOST || "cash_fluence"}.db` in `app_config_dir` (read from `dotenv()` in Rust; `.env*` is gitignored and CI injects `VITE_DB_HOST` from repo vars), and a user-selected location is persisted in `database-config.json` in `app_config_dir`. Rust resolves the path, registers migrations for its `sqlite:<path>` URL and exposes `get_database_info`, `ensure_database_directory`, `check_move_destination`, `move_database`, `delete_database`, `reset_database_location`. The frontend (`SqliteAdapter.init()`) loads the URL returned by Rust; never hardcode the DB path in the frontend.
-- `DatabaseGate` (`src/database/components/database-gate.component.tsx`) initializes the database before mounting `RecurrenceProcessor` and `AppLayout`. If the configured directory is unavailable, it blocks the app with a retry screen instead of falling back to another location.
-- Migrations live in `src-tauri/src/migrations/v1..v4/{mod.rs,query.sql}` and are registered explicitly, in order, in `src-tauri/src/lib.rs` `add_migrations`. A new schema change needs both a new module and a `lib.rs` entry; mirror new table names in `src/database/constants/tables.constants.ts` (`Tables` enum).
-- `src/database/` is a generic adapter/service layer: `DataMapper` converts camelCase TS fields <-> snake_case SQL columns and ISO date strings -> dayjs objects, so entities are camelCase while columns are snake_case. `QueryBuilder` handles `where` (arrays = `IN`, `$or`, helper operators from `src/database/operators/query-operators.helper.ts`), `orderBy`, and `upsert` (`conflictTarget`). Every query is logged through Tauri `invoke("log")` -> Rust `println!`.
-- `databaseService` (`src/database/services/database-service-impl.ts`) is a module-level singleton; initialization is explicit via `databaseService.init()` (with `close()` for move/delete flows), not started at import time.
+- `packages/core/src/database/sql/v1.sql..v4.sql` is the single source of truth for the SQLite schema:
+    - Desktop Rust (`apps/desktop/src-tauri/src/migrations/v1..v4/mod.rs`) embeds those SQL files via `include_str!` and registers them in `apps/desktop/src-tauri/src/lib.rs` `add_migrations` so existing `_sqlx_migrations` checksums stay intact.
+    - Mobile (`apps/mobile`) consumes `packages/core/src/database/migrations/migrations.generated.ts` (kept in sync by `scripts/sync-migrations.mjs`) through `SqlMigrationRunner` (`PRAGMA user_version` + `PRAGMA foreign_key_check`). A new schema change needs a new SQL file, Rust module + `lib.rs` entry, `npm run sync:migrations`, and a `Tables` enum entry (`packages/core/src/database/constants/tables.constants.ts`).
+- `apps/desktop/src-tauri/src/database.rs` owns the Desktop database file path: the default is `${VITE_DB_HOST || "cash_fluence"}.db` in `app_config_dir` (read from `dotenv()` in Rust; `.env*` is gitignored and CI injects `VITE_DB_HOST` from repo vars), and a user-selected location is persisted in `database-config.json` in `app_config_dir`. Rust exposes `get_database_info`, `ensure_database_directory`, `check_move_destination`, `move_database`, `delete_database`, `reset_database_location`, `write_backup_file`, and `read_backup_file`, plus single-connection transaction commands in `sql_transaction.rs`. The Desktop frontend (`SqliteAdapter.init()`) loads the URL returned by Rust; never hardcode the DB path in the frontend.
+- `DatabaseGate` (`apps/desktop/src/database/components/database-gate.component.tsx` and `apps/mobile/src/database/components/database-gate.component.tsx`) initializes the database before mounting recurrence processing and the app shell. On Desktop, if the configured directory is unavailable, it blocks the app with a retry screen instead of falling back to another location.
+- `packages/core/src/database/` is a generic adapter/service layer: `DataMapper` converts camelCase TS fields <-> snake_case SQL columns and ISO date strings -> dayjs objects, so entities are camelCase while columns are snake_case. `QueryBuilder` handles `where` (arrays = `IN`, `$or`, helper operators from `packages/core/src/database/operators/query-operators.helper.ts`), `orderBy`, and `upsert` (`conflictTarget`) with `$1, $2...` placeholders and `RETURNING *;`.
+- `createCoreServices` (`packages/core/src/services/create-core-services.helper.ts`) wires `DatabaseService`, repositories, domain services, `DatabaseUnitOfWork`, `BackupService`, `RecurrenceProcessor`, and `LockService` cleanly from injected `DatabaseAdapter`, `Logger`, and `IdGenerator` (`apps/desktop/src/services/core-services-impl.ts` and `apps/mobile/src/services/core-services-impl.ts`).
 
 ## App structure & runtime behavior
 
-- Feature slices under `src/<feature>/{components,entities,pages,services}` follow a `*Repository*` / `*Service*` interface + impl pattern (`categories`, `transactions`, `plannings`, `recurrences`, `lock`).
-- Query state uses TanStack Query with the `UseQueryKeys` enum (`src/constants/use-query-keys.constants.ts`) and `useInvalidateAll(key)` (`src/utils/query-invalidation.util.ts`) for cache invalidation.
-- `App.tsx` mounts `<RecurrenceProcessor />` outside `QueryClientProvider` but inside `<DatabaseGate>`: on every app start it tries `lockService.acquireLock("recurrence_processor")` before processing due recurrences; a held lock is expected when another instance or the same day's run already processed them.
-- Settings (`src/settings/`) has the `DatabaseCard` for moving the database file to another folder (closing the connection, moving `.db`/`-wal`/`-shm`, updating config and relaunching) and deleting it (recreated empty at the same location after relaunch), using `tauri-plugin-dialog` for folder selection.
+- Domain slices under `packages/core/src/{categories,transactions,plannings,recurrences,lock,backup}/` follow the `*Repository*` / `*Service*` interface + `DatabaseExecutor` pattern; UI slices live in `apps/desktop/src/<feature>/` and `apps/mobile/src/<feature>/`.
+- Query state uses `@cash-fluence/core/react` (`CoreServicesProvider`, `PeriodFilterProvider`, TanStack Query hooks, `useInvalidateAll`) with the `UseQueryKeys` enum (`packages/core/src/constants/use-query-keys.constants.ts`).
+- Desktop (`apps/desktop/src/App.tsx`) mounts `<RecurrenceProcessor />` outside `QueryClientProvider` inside `<DatabaseGate>`, and Mobile (`apps/mobile/app/_layout.tsx`) mounts `<RecurrenceLifecycle />` inside `QueryClientProvider`: both acquire `lockService.acquireLock("recurrence_processor")` before processing due recurrences (on startup and on Mobile `AppState` foreground resume); a held lock is expected when the same day's run already processed them.
+- Settings (`apps/desktop/src/settings/` and `apps/mobile/src/settings/`) provide cross-platform JSON backup Export/Import via `BackupService`, plus Desktop database move/delete flows (`tauri-plugin-dialog` + relaunch).
 
 ## Release
 
-- Pushing to branch `release` triggers `.github/workflows/publish.yml` (Ubuntu 24.04 + Windows) to build and upload a **draft** release tagged `cash-fluence-v__VERSION__`, signed with `TAURI_SIGNING_PRIVATE_KEY` / `_PASSWORD` secrets; the updater fetches `latest.json` from that release.
-- Bump the version in all places together: `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` (`cash-fluence` package entry), and `src-tauri/tauri.conf.json` (currently `0.7.0`).
+- Pushing to branch `release` triggers `.github/workflows/publish.yml` to run a `preflight` readiness check (`scripts/check-release-readiness.mjs`), build Linux/Windows Desktop installers (`latest.json` + `.sig` signed with `TAURI_SIGNING_PRIVATE_KEY` / `_PASSWORD`) and a signed Android release APK (`cash-fluence-android-v__VERSION__.apk` built via `apps/mobile/plugins/with-release-signing.plugin.js` and `ANDROID_KEYSTORE_*` secrets), attach everything to a unified **draft** release tagged `cash-fluence-v__VERSION__`, and run `verify-draft-assets` to ensure all Desktop and Android artifacts are present.
+- `.github/workflows/verify-published-release.yml` validates published releases on `release: [published]`, and `docs/obtainium.md` documents Android installation/auto-updates via Obtainium (`com.andrelmd.cashfluence`, APK regex `cash-fluence-android-v.*\.apk$`, version regex `cash-fluence-v([\d.]+)`).
+- Bump the version across all manifests together using `npm run bump:version -- <X.Y.Z>`: root `package.json`, `packages/core/package.json`, `apps/desktop/package.json`, `apps/mobile/package.json`, `package-lock.json`, `apps/desktop/src-tauri/Cargo.toml`, `apps/desktop/src-tauri/Cargo.lock` (`cash-fluence` package entry), and `apps/desktop/src-tauri/tauri.conf.json`.
 
 ## graphify
 

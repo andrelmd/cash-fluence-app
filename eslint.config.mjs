@@ -129,7 +129,7 @@ export default defineConfig(
 	},
 	...mobileExpoConfigs,
 	{
-		files: ["apps/mobile/*.config.js", "apps/mobile/src/test/*.js"],
+		files: ["apps/mobile/*.config.js", "apps/mobile/plugins/*.js", "apps/mobile/src/test/*.js"],
 		languageOptions: {
 			globals: {
 				__dirname: "readonly",
