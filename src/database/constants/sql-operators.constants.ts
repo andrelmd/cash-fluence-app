@@ -5,4 +5,5 @@ export enum SqlOperators {
 	GREATER_THAN = ">",
 	LESS_THAN = "<",
 	LIKE = "LIKE",
+	IS_NULL = "IS NULL",
 }

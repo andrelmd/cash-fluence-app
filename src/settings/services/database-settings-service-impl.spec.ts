@@ -27,6 +27,7 @@ describe("DatabaseSettingsServiceImpl", () => {
 			close: mocks.close,
 			find: vi.fn(),
 			findOne: vi.fn(),
+			sum: vi.fn(),
 			save: vi.fn(),
 			update: vi.fn(),
 			delete: vi.fn(),

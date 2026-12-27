@@ -1,6 +1,9 @@
+import { camelCaseToSnakeCase } from "../../utils/camel-case-to-snake-case.util"
+import { SqlOperators } from "../constants/sql-operators.constants"
 import { DeleteOptions } from "../interfaces/delete-options.interface"
 import { SaveOptions } from "../interfaces/save-options.interface"
 import { SelectOptions } from "../interfaces/select-options.interface"
+import { SumOptions } from "../interfaces/sum-options.interface"
 import { UpdateOptions } from "../interfaces/update-options.interface"
 import { UpsertOptions } from "../interfaces/upsert-options.interface"
 import { EntityValue } from "../types/entity-value.type"
@@ -23,6 +26,18 @@ export class QueryBuilder {
 			this.buildClauseLimit(limit),
 			this.buildClauseOffset(offset),
 		]
+			.filter(Boolean)
+			.join(" ")
+
+		return { query: `${query};`, values: values.flat() }
+	}
+
+	buildSumQuery<TEntity>(options: SumOptions<TEntity>): { query: string; values: any[] } {
+		const { table, column, where } = options
+		const columnName = camelCaseToSnakeCase(column)
+		const { clause: whereClause, values } = this.buildClauseWhere(where ?? null)
+
+		const query = [`SELECT COALESCE(SUM(${columnName}), 0) AS total FROM ${table}`, whereClause]
 			.filter(Boolean)
 			.join(" ")
 
@@ -203,7 +218,15 @@ export class QueryBuilder {
 		const handler = operatorHandlers[operator]
 		if (handler) return handler
 
+		if (operator === SqlOperators.IS_NULL) {
+			return (key: string) => `${key} IS NULL`
+		}
+
 		return (key: string, paramIndex: { value: number }) => `${key} ${operator} $${paramIndex.value++}`
+	}
+
+	private usesOperatorValue<TEntity>(value: EntityValue<TEntity>): boolean {
+		return this.isIWhereOperator(value) && value.operator !== SqlOperators.IS_NULL
 	}
 
 	private buildWhereCondition<TEntity>(
@@ -244,6 +267,7 @@ export class QueryBuilder {
 
 			andEntries.forEach(([, value]) => {
 				if (this.isIWhereOperator(value)) {
+					if (!this.usesOperatorValue(value)) return
 					if (Array.isArray(value.value)) {
 						allValues.push(...value.value)
 					} else {
@@ -273,6 +297,7 @@ export class QueryBuilder {
 
 					orEntries.forEach(([, value]) => {
 						if (this.isIWhereOperator(value)) {
+							if (!this.usesOperatorValue(value)) return
 							if (Array.isArray(value.value)) {
 								allValues.push(...value.value)
 							} else {

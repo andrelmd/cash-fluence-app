@@ -4,6 +4,7 @@ import { DatabaseService } from "../interfaces/database-service.interface"
 import { DeleteOptions } from "../interfaces/delete-options.interface"
 import { SaveOptions } from "../interfaces/save-options.interface"
 import { SelectOptions } from "../interfaces/select-options.interface"
+import { SumOptions } from "../interfaces/sum-options.interface"
 import { UpdateOptions } from "../interfaces/update-options.interface"
 import { UpsertOptions } from "../interfaces/upsert-options.interface"
 
@@ -32,6 +33,10 @@ export class DatabaseServiceImpl implements DatabaseService {
 
 	async findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
 		return await this.databaseAdapter.findOne<TEntity>(options)
+	}
+
+	async sum<TEntity>(options: SumOptions<TEntity>): Promise<number> {
+		return await this.databaseAdapter.sum<TEntity>(options)
 	}
 
 	async delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void> {

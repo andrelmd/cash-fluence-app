@@ -8,8 +8,10 @@ import { DeleteOptions } from "../interfaces/delete-options.interface"
 import { DatabaseInfo } from "../interfaces/database-info.interface"
 import { SaveOptions } from "../interfaces/save-options.interface"
 import { SelectOptions } from "../interfaces/select-options.interface"
+import { SumOptions } from "../interfaces/sum-options.interface"
 import { UpdateOptions } from "../interfaces/update-options.interface"
 import { UpsertOptions } from "../interfaces/upsert-options.interface"
+import { Where } from "../types/where.type"
 
 export class SqliteAdapter implements DatabaseAdapter {
 	private database: Database | null = null
@@ -70,6 +72,20 @@ export class SqliteAdapter implements DatabaseAdapter {
 		const rawEntities: any[] = await this.executeLoggedQuery(db, query, values)
 
 		return rawEntities.map((entity) => this.dataMapper.transformToEntity<TEntity>(entity))
+	}
+
+	async sum<TEntity>(options: SumOptions<TEntity>): Promise<number> {
+		const db = this.getDB()
+
+		const rawWhere = this.dataMapper.transformToRaw(options.where)
+		const { query, values } = this.queryBuilder.buildSumQuery({
+			...options,
+			where: rawWhere as Where<TEntity>,
+		})
+
+		const rawResult = await this.executeLoggedQuery<{ total: number | null }[]>(db, query, values)
+
+		return Number(rawResult[0]?.total ?? 0)
 	}
 
 	async save<TEntity>(options: SaveOptions<TEntity>): Promise<QueryResult> {

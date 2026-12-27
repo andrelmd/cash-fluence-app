@@ -42,3 +42,11 @@ export function GreaterThanOrEqual<TEntity>(value: EntityValue<TEntity>): WhereO
 export function Between<TEntity>(start: EntityValue<TEntity>, end: EntityValue<TEntity>): WhereOperator<TEntity> {
 	return { operator: SqlOperators.BETWEEN, value: [start, end] }
 }
+
+/**
+ * Creates an "is null" condition for a query.
+ * @example where: { paymentDate: IsNull() }
+ */
+export function IsNull<TEntity>(): WhereOperator<TEntity> {
+	return { operator: SqlOperators.IS_NULL, value: undefined }
+}
