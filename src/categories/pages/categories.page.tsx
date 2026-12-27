@@ -4,10 +4,11 @@ import { Button } from "../../components/ui/button.component"
 import { CardList } from "../../components/ui/card-list.component"
 import { Input } from "../../components/ui/input.component"
 import { usePeriodFilterContext } from "../../contexts/period-filter.context"
-import { calculateProjectedVsRealized } from "../../helpers/projected-vs-realized-calculation.helper"
+import { calculateCategoryExpenses } from "../../helpers/category-expense-calculation.helper"
 import { useFetchCategories } from "../../hooks/use-fetch-categories.hook"
 import { useFetchPlanningsByPeriod } from "../../hooks/use-fetch-plannings-by-period.hook"
 import { useFetchTransactions } from "../../hooks/use-fetch-transactions.hook"
+import { TransactionFilterType } from "../../transactions/constants/transaction-filter-type.constants"
 import { CategoryCard } from "../components/category-card.component"
 import { CategoryForm } from "../components/category-form.component"
 import { Category } from "../entities/category.model"
@@ -16,7 +17,11 @@ import { filterCategories } from "../helpers/filter-categories.helper"
 
 export const Categories = () => {
 	const { month, year, startDate, endDate } = usePeriodFilterContext()
-	const { data: transactions } = useFetchTransactions({ endDate, startDate })
+	const { data: transactions } = useFetchTransactions({
+		startDate,
+		endDate,
+		filterType: TransactionFilterType.DUE_DATE,
+	})
 	const { data: plannings } = useFetchPlanningsByPeriod({ month, year })
 	const { data, isLoading } = useFetchCategories()
 
@@ -29,7 +34,7 @@ export const Categories = () => {
 	const [category, setCategory] = useState<Category | null>(null)
 
 	const spentByCategory = useMemo(
-		() => buildSpentByCategoryMap(calculateProjectedVsRealized(transactions, data, plannings)),
+		() => buildSpentByCategoryMap(calculateCategoryExpenses(transactions, data, plannings)),
 		[transactions, data, plannings]
 	)
 
@@ -71,7 +76,7 @@ export const Categories = () => {
 						render={(item) => (
 							<CategoryCard
 								category={item}
-								spent={spentByCategory.get(item.name) || 0}
+								spent={item.id !== undefined ? (spentByCategory.get(item.id) ?? 0) : 0}
 								key={item.id}
 								onEdit={handleOnEdit}
 							/>

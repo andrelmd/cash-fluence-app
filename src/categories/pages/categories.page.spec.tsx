@@ -11,7 +11,7 @@ import { Categories } from "./categories.page"
 
 const mocks = vi.hoisted(() => ({
 	getAll: vi.fn(),
-	getTransactionsByDueDateOrCreationDate: vi.fn(),
+	getTransactionsByDueDate: vi.fn(),
 	getByDate: vi.fn(),
 }))
 
@@ -32,7 +32,7 @@ vi.mock("../services/category-service-impl", () => ({
 }))
 
 vi.mock("../../transactions/services/transactions-service-impl", () => ({
-	transactionsService: { getTransactionsByDueDateOrCreationDate: mocks.getTransactionsByDueDateOrCreationDate },
+	transactionsService: { getTransactionsByDueDate: mocks.getTransactionsByDueDate },
 }))
 
 vi.mock("../../plannings/services/plannings-service-impl", () => ({
@@ -69,7 +69,7 @@ function renderCategories() {
 describe("Categories", () => {
 	beforeEach(() => {
 		mocks.getAll.mockReset().mockResolvedValue(categories)
-		mocks.getTransactionsByDueDateOrCreationDate.mockReset().mockResolvedValue([])
+		mocks.getTransactionsByDueDate.mockReset().mockResolvedValue([])
 		mocks.getByDate.mockReset().mockResolvedValue([])
 	})
 
@@ -113,7 +113,7 @@ describe("Categories", () => {
 	})
 
 	it("passes the projected spent amount computed once to the category card", async () => {
-		mocks.getTransactionsByDueDateOrCreationDate.mockResolvedValue([
+		mocks.getTransactionsByDueDate.mockResolvedValue([
 			new Transaction({
 				amount: 42.5,
 				dueDate: dayjs(),

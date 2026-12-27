@@ -1,5 +1,13 @@
-import { ProjectedVsRealizedData } from "../../helpers/projected-vs-realized-calculation.helper"
+import { CategoryExpenseSummary } from "../../helpers/category-expense-calculation.helper"
 
-export function buildSpentByCategoryMap(data: ProjectedVsRealizedData[]): Map<string, number> {
-	return new Map(data.map((item) => [item.category, item.projected || 0]))
+export function buildSpentByCategoryMap(data: CategoryExpenseSummary[]): Map<number, number> {
+	const map = new Map<number, number>()
+
+	for (const item of data) {
+		if (item.categoryId !== null) {
+			map.set(item.categoryId, item.projected)
+		}
+	}
+
+	return map
 }

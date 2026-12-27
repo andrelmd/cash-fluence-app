@@ -1,8 +1,16 @@
 import { TransactionType } from "../transactions/constants/transaction-type.constants"
 import { Transaction } from "../transactions/entities/transaction.model"
 
-export function sumTransactionsByType(transactions: Transaction[], type: TransactionType): number {
-	if (!transactions || !transactions.length) return 0
+export const getTransactionNetAmount = (transaction: Transaction): number => {
+	return transaction.type === TransactionType.INCOME ? transaction.amount : -transaction.amount
+}
 
-	return transactions.filter((item) => item.type === type).reduce((acc, curr) => acc + curr.amount, 0)
+export const sumTransactions = (transactions: Transaction[] = []): number => {
+	return transactions.reduce((total, transaction) => total + transaction.amount, 0)
+}
+
+export const sumPaidTransactions = (transactions: Transaction[] = []): number => {
+	return transactions
+		.filter((transaction) => transaction.paymentDate)
+		.reduce((total, transaction) => total + transaction.amount, 0)
 }

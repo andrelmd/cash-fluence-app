@@ -14,3 +14,12 @@ export const formatCurrency = (amount: number | string | null | undefined): stri
 		minimumFractionDigits: 2,
 	})
 }
+
+export const formatCompactCurrency = (amount: number): string => {
+	return new Intl.NumberFormat("pt-BR", {
+		style: "currency",
+		currency: "BRL",
+		notation: "compact",
+		maximumFractionDigits: 1,
+	}).format(amount)
+}
