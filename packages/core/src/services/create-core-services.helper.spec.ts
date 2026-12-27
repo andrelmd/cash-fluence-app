@@ -53,6 +53,7 @@ describe("createCoreServices", () => {
 		expect(services.recurrencesService).toBeDefined()
 		expect(services.recurrenceProcessor).toBeDefined()
 		expect(services.lockService).toBeDefined()
+		expect(services.backupService).toBeDefined()
 
 		await services.databaseService.init()
 		expect(databaseAdapter.init).toHaveBeenCalledTimes(1)

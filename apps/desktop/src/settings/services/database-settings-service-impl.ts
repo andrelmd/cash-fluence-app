@@ -1,11 +1,12 @@
-import { DatabaseService, Logger } from "@cash-fluence/core"
+import { BackupService, DatabaseService, Logger } from "@cash-fluence/core"
 import { invoke } from "@tauri-apps/api/core"
-import { open } from "@tauri-apps/plugin-dialog"
+import { open, save } from "@tauri-apps/plugin-dialog"
 import { relaunch } from "@tauri-apps/plugin-process"
+import dayjs from "dayjs"
 import { DatabaseInfo } from "../../database/interfaces/database-info.interface"
 import { coreServices } from "../../services/core-services-impl"
 import { DatabaseMoveDestination } from "../entities/database-move-destination.interface"
-import { DatabaseSettingsService } from "./database-settings.service"
+import { BackupExportResult, BackupImportResult, DatabaseSettingsService } from "./database-settings.service"
 
 const pickDatabaseFolder = async (): Promise<string | null> => {
 	const selected = await open({
@@ -17,13 +18,36 @@ const pickDatabaseFolder = async (): Promise<string | null> => {
 	return typeof selected === "string" ? selected : null
 }
 
+const saveBackupFilePath = async (defaultPath: string): Promise<string | null> => {
+	const selected = await save({
+		title: "Exportar backup",
+		defaultPath,
+		filters: [{ name: "JSON", extensions: ["json"] }],
+	})
+
+	return typeof selected === "string" ? selected : null
+}
+
+const pickBackupFilePath = async (): Promise<string | null> => {
+	const selected = await open({
+		title: "Importar backup",
+		multiple: false,
+		filters: [{ name: "JSON", extensions: ["json"] }],
+	})
+
+	return typeof selected === "string" ? selected : null
+}
+
 export class DatabaseSettingsServiceImpl implements DatabaseSettingsService {
 	constructor(
 		private readonly database: DatabaseService,
 		private readonly logger: Logger,
 		private readonly invokeCommand: typeof invoke = invoke,
 		private readonly pickDirectory: () => Promise<string | null> = pickDatabaseFolder,
-		private readonly relaunchApp: () => Promise<void> = relaunch
+		private readonly relaunchApp: () => Promise<void> = relaunch,
+		private readonly backupService: BackupService = coreServices.backupService,
+		private readonly saveBackupPath: (defaultPath: string) => Promise<string | null> = saveBackupFilePath,
+		private readonly pickBackupPath: () => Promise<string | null> = pickBackupFilePath
 	) {}
 
 	async getInfo(): Promise<DatabaseInfo> {
@@ -69,6 +93,33 @@ export class DatabaseSettingsServiceImpl implements DatabaseSettingsService {
 		await this.relaunchApp()
 	}
 
+	async exportBackup(): Promise<BackupExportResult> {
+		const defaultPath = `cash-fluence-backup-${dayjs().format("YYYY-MM-DD")}.json`
+		const filePath = await this.saveBackupPath(defaultPath)
+		if (!filePath) {
+			return { canceled: true }
+		}
+
+		const content = await this.backupService.exportJson()
+		await this.invokeCommand("write_backup_file", { path: filePath, content })
+		this.logger.info("Backup JSON exportado com sucesso:", filePath)
+
+		return { canceled: false, filePath }
+	}
+
+	async importBackup(): Promise<BackupImportResult> {
+		const filePath = await this.pickBackupPath()
+		if (!filePath) {
+			return { canceled: true }
+		}
+
+		const rawJson = await this.invokeCommand<string>("read_backup_file", { path: filePath })
+		const summary = await this.backupService.importJson(rawJson)
+		this.logger.info("Backup JSON importado com sucesso:", filePath, summary)
+
+		return { canceled: false, summary }
+	}
+
 	private async reopenAfterError(): Promise<void> {
 		try {
 			await this.database.init()
@@ -80,5 +131,9 @@ export class DatabaseSettingsServiceImpl implements DatabaseSettingsService {
 
 export const databaseSettingsService = new DatabaseSettingsServiceImpl(
 	coreServices.databaseService,
-	coreServices.logger
+	coreServices.logger,
+	invoke,
+	pickDatabaseFolder,
+	relaunch,
+	coreServices.backupService
 )

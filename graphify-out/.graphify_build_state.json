@@ -4,14 +4,14 @@
 	"epoch": "v0.9.130-s67-g65ae2ecd6b46",
 	"excludes": [],
 	"follow_symlinks": false,
-	"full_clean": true,
+	"full_clean": false,
 	"gitignore": true,
-	"graph_mtime_ns": 1798386899594272320,
-	"graph_size": 2378177,
+	"graph_mtime_ns": 1798387479419580482,
+	"graph_size": 2422348,
 	"html_present": true,
 	"no_cluster": false,
 	"rcfile": "",
-	"scan_digest": "679d26349e50f48cdfb9f9dcbe72d8b4",
+	"scan_digest": "bb850c594ecc8438984a5d6b134c3ff0",
 	"scan_root": "/home/andre/Documentos/projetos/cash-fluence-app",
 	"viz_node_limit": ""
 }

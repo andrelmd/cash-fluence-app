@@ -1,4 +1,5 @@
 import dayjs from "dayjs"
+import { BackupService } from "../backup/services/backup.service"
 import { CategoryRepository } from "../categories/entities/category-repository"
 import { CategoryService } from "../categories/services/category.service"
 import { Tables } from "../database/constants/tables.constants"
@@ -13,7 +14,12 @@ import { RecurrenceProcessor } from "../recurrences/services/recurrence-processo
 import { RecurrencesService } from "../recurrences/services/recurrences.service"
 import { TransactionRepository } from "../transactions/entities/transaction-repository"
 import { TransactionsService } from "../transactions/services/transactions.service"
-import { CoreServices, CreateCoreServicesOptions, RecurrenceTransactionalScope } from "./core-services.interface"
+import {
+	BackupTransactionalScope,
+	CoreServices,
+	CreateCoreServicesOptions,
+	RecurrenceTransactionalScope,
+} from "./core-services.interface"
 
 export function createCoreServices(options: CreateCoreServicesOptions): CoreServices {
 	const { databaseAdapter, logger, generateId = () => globalThis.crypto.randomUUID(), now = dayjs } = options
@@ -39,6 +45,9 @@ export function createCoreServices(options: CreateCoreServicesOptions): CoreServ
 
 	const recurrenceProcessor = new RecurrenceProcessor(recurrencesService, recurrenceUnitOfWork, logger, now)
 
+	const backupUnitOfWork = new DatabaseUnitOfWork<BackupTransactionalScope>(databaseService, (tx) => ({ tx }))
+	const backupService = new BackupService(databaseService, backupUnitOfWork, () => now().toDate())
+
 	return {
 		databaseService,
 		logger,
@@ -48,5 +57,6 @@ export function createCoreServices(options: CreateCoreServicesOptions): CoreServ
 		recurrencesService,
 		recurrenceProcessor,
 		lockService,
+		backupService,
 	}
 }

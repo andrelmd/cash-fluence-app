@@ -1,3 +1,7 @@
+// Backup
+export * from "./backup/schemas/backup-payload.schema"
+export * from "./backup/services/backup.service"
+
 // Categories
 export * from "./categories/entities/category.model"
 export * from "./categories/entities/category-repository"

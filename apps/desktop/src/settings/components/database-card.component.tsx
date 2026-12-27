@@ -1,5 +1,6 @@
 import { getErrorMessage } from "@cash-fluence/core"
-import { FolderOpenIcon } from "lucide-react"
+import { useQueryClient } from "@tanstack/react-query"
+import { DownloadIcon, FolderOpenIcon, UploadIcon } from "lucide-react"
 import { useEffect, useState } from "react"
 import { toast } from "sonner"
 import { Button } from "../../components/ui/button.component"
@@ -23,9 +24,11 @@ interface PendingOverwrite {
 }
 
 export const DatabaseCard = () => {
+	const queryClient = useQueryClient()
 	const [databaseInfo, setDatabaseInfo] = useState<DatabaseInfo | null>(null)
 	const [loadError, setLoadError] = useState<string | null>(null)
 	const [pendingOverwrite, setPendingOverwrite] = useState<PendingOverwrite | null>(null)
+	const [isImportDialogOpen, setIsImportDialogOpen] = useState(false)
 	const [isDeleteDialogOpen, setIsDeleteDialogOpen] = useState(false)
 	const [isProcessing, setIsProcessing] = useState(false)
 
@@ -100,6 +103,36 @@ export const DatabaseCard = () => {
 		})
 	}
 
+	const handleExportBackup = async () => {
+		setIsProcessing(true)
+		try {
+			const result = await databaseSettingsService.exportBackup()
+			if (result.canceled) return
+
+			toast.success("Backup exportado com sucesso")
+		} catch (error) {
+			toast.error(getErrorMessage(error) || "Não foi possível exportar o backup")
+		} finally {
+			setIsProcessing(false)
+		}
+	}
+
+	const handleConfirmImport = async () => {
+		setIsImportDialogOpen(false)
+		setIsProcessing(true)
+		try {
+			const result = await databaseSettingsService.importBackup()
+			if (result.canceled) return
+
+			await queryClient.invalidateQueries()
+			toast.success("Backup importado com sucesso")
+		} catch (error) {
+			toast.error(getErrorMessage(error) || "Não foi possível importar o backup")
+		} finally {
+			setIsProcessing(false)
+		}
+	}
+
 	return (
 		<>
 			<Card>
@@ -145,6 +178,33 @@ export const DatabaseCard = () => {
 									aplicativo será reiniciado após a movimentação.
 								</TooltipContent>
 							</Tooltip>
+						</div>
+					</div>
+
+					<div className="flex flex-col gap-3 rounded-lg border p-4">
+						<div className="flex flex-col gap-1">
+							<span className="font-medium">Backup em JSON</span>
+							<p className="text-sm text-muted-foreground">
+								Exporte seus dados para um arquivo JSON ou restaure um backup existente.
+							</p>
+						</div>
+						<div className="flex flex-wrap gap-2">
+							<Button
+								variant="outline"
+								onClick={handleExportBackup}
+								disabled={isProcessing || !databaseInfo}
+							>
+								<DownloadIcon />
+								Exportar backup
+							</Button>
+							<Button
+								variant="outline"
+								onClick={() => setIsImportDialogOpen(true)}
+								disabled={isProcessing || !databaseInfo}
+							>
+								<UploadIcon />
+								Importar backup
+							</Button>
 						</div>
 					</div>
 
@@ -195,6 +255,26 @@ export const DatabaseCard = () => {
 							}}
 						>
 							Sobrescrever
+						</Button>
+					</DialogFooter>
+				</DialogContent>
+			</Dialog>
+
+			<Dialog open={isImportDialogOpen} onOpenChange={setIsImportDialogOpen}>
+				<DialogContent>
+					<DialogHeader>
+						<DialogTitle>Importar backup?</DialogTitle>
+						<DialogDescription>
+							A importação substituirá todos os dados atuais (categorias, transações, planejamentos e
+							recorrências) pelo conteúdo do arquivo selecionado. Esta ação não pode ser desfeita.
+						</DialogDescription>
+					</DialogHeader>
+					<DialogFooter>
+						<Button variant="outline" onClick={() => setIsImportDialogOpen(false)}>
+							Cancelar
+						</Button>
+						<Button variant="destructive" onClick={handleConfirmImport}>
+							Importar backup
 						</Button>
 					</DialogFooter>
 				</DialogContent>

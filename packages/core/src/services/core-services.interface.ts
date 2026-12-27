@@ -1,4 +1,5 @@
 import { Dayjs } from "dayjs"
+import { BackupService } from "../backup/services/backup.service"
 import { CategoryService } from "../categories/services/category.service"
 import { DatabaseAdapter } from "../database/interfaces/database-adapter.interface"
 import { DatabaseExecutor } from "../database/interfaces/database-executor.interface"
@@ -29,6 +30,7 @@ export interface CoreServices {
 	recurrencesService: RecurrencesService
 	recurrenceProcessor: RecurrenceProcessor
 	lockService: LockService
+	backupService: BackupService
 }
 
 export interface CreateCoreServicesOptions {

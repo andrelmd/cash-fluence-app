@@ -338,6 +338,26 @@ pub fn reset_database_location(app: AppHandle) -> Result<DatabaseInfo, String> {
     Ok(database_info(&path, false))
 }
 
+#[tauri::command]
+pub fn write_backup_file(path: String, content: String) -> Result<(), String> {
+    if path.trim().is_empty() {
+        return Err("Caminho do arquivo de backup inválido.".to_string());
+    }
+
+    fs::write(&path, content)
+        .map_err(|err| format!("Não foi possível salvar o arquivo de backup '{path}': {err}"))
+}
+
+#[tauri::command]
+pub fn read_backup_file(path: String) -> Result<String, String> {
+    if path.trim().is_empty() {
+        return Err("Caminho do arquivo de backup inválido.".to_string());
+    }
+
+    fs::read_to_string(&path)
+        .map_err(|err| format!("Não foi possível ler o arquivo de backup '{path}': {err}"))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -464,6 +484,56 @@ mod tests {
         assert!(!PathBuf::from(format!("{}-wal", path.display())).exists());
 
         remove_database_files(&path).expect("missing files should be ignored");
+
+        fs::remove_dir_all(root).ok();
+    }
+
+    #[test]
+    fn writes_and_reads_utf8_json_backup_file_round_trip() {
+        let root = create_temp_dir();
+        let backup_path = root.join("backup-cash-fluence.json");
+        let path_str = backup_path.to_string_lossy().to_string();
+        let payload = r#"{
+  "format": "cash-fluence-backup",
+  "version": 1,
+  "data": {
+    "categories": [
+      { "id": 1, "name": "Alimentação & Café" }
+    ]
+  }
+}"#;
+
+        write_backup_file(path_str.clone(), payload.to_string())
+            .expect("backup file should be created and written");
+        let read_back = read_backup_file(path_str.clone()).expect("backup file should be readable");
+        assert_eq!(read_back, payload);
+
+        let updated_payload = r#"{"format":"cash-fluence-backup","version":1,"data":{}}"#;
+        write_backup_file(path_str.clone(), updated_payload.to_string())
+            .expect("existing backup file should be overwritten");
+        let read_updated = read_backup_file(path_str).expect("updated backup file should be readable");
+        assert_eq!(read_updated, updated_payload);
+
+        fs::remove_dir_all(root).ok();
+    }
+
+    #[test]
+    fn returns_contextual_error_when_reading_missing_or_writing_invalid_backup_file() {
+        let root = create_temp_dir();
+        let missing_path = root.join("nao-existe.json").to_string_lossy().to_string();
+
+        let read_err = read_backup_file(missing_path)
+            .expect_err("reading missing backup file should fail");
+        assert!(read_err.contains("Não foi possível ler o arquivo de backup"));
+
+        let missing_parent_path = root
+            .join("pasta-inexistente")
+            .join("backup.json")
+            .to_string_lossy()
+            .to_string();
+        let write_err = write_backup_file(missing_parent_path, "{}".to_string())
+            .expect_err("writing to missing directory should fail");
+        assert!(write_err.contains("Não foi possível salvar o arquivo de backup"));
 
         fs::remove_dir_all(root).ok();
     }

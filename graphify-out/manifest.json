@@ -19,9 +19,9 @@
 		"semantic_hash": ""
 	},
 	"AGENTS.md": {
-		"mtime": 1798386125.4820647,
-		"seen": 1798386435.610173,
-		"ast_hash": "348e85cc876bd530d89a09c7f87c526c",
+		"mtime": 1798386900.577299,
+		"seen": 1798386964.8603547,
+		"ast_hash": "0fd758a55e17d8f79f39b2354c124714",
 		"semantic_hash": ""
 	},
 	"README.md": {
@@ -199,27 +199,27 @@
 		"semantic_hash": ""
 	},
 	"apps/desktop/src-tauri/capabilities/default.json": {
-		"mtime": 1798284273.1384425,
-		"seen": 1798386435.6040237,
-		"ast_hash": "3fa6d1e6cece50af4abc6a2eedd76035",
+		"mtime": 1798386900.6163,
+		"seen": 1798386964.8525243,
+		"ast_hash": "b671bb7e865d8d7d295df07c26b76f06",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src-tauri/capabilities/desktop.json": {
-		"mtime": 1798281553.3931684,
-		"seen": 1798386435.604025,
-		"ast_hash": "ff3e99c1166089cfb886c6926a5392fe",
+		"mtime": 1798386900.6193004,
+		"seen": 1798386964.8525264,
+		"ast_hash": "f4e062cd23d4fb9c8c884aa754b2d3d5",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src-tauri/src/database.rs": {
-		"mtime": 1798386237.6361566,
-		"seen": 1798386435.6040258,
-		"ast_hash": "2fa6139186e398f4f2861c3e30519aa3",
+		"mtime": 1798386949.983646,
+		"seen": 1798386964.8525283,
+		"ast_hash": "66cf0a41d5e02e46bf2879511b1c40bd",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src-tauri/src/lib.rs": {
-		"mtime": 1798386314.8062785,
-		"seen": 1798386435.6040266,
-		"ast_hash": "3ff42c3e331cccec80cb32a4c5e85c72",
+		"mtime": 1798386949.987646,
+		"seen": 1798386964.8525302,
+		"ast_hash": "bf97d4477e67d323c9e88270ea44345d",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src-tauri/src/logger/mod.rs": {
@@ -679,9 +679,9 @@
 		"semantic_hash": ""
 	},
 	"packages/core/src/index.ts": {
-		"mtime": 1798386362.416586,
-		"seen": 1798386435.6041186,
-		"ast_hash": "4fd0f1bef0789045ae025d07698b5622",
+		"mtime": 1798387049.3153524,
+		"seen": 1798387108.39705,
+		"ast_hash": "7c4b0bd18da54d1d47aa97fe3212dc36",
 		"semantic_hash": ""
 	},
 	"packages/core/src/interfaces/entity-service-delete.interface.ts": {
@@ -1015,21 +1015,21 @@
 		"semantic_hash": ""
 	},
 	"packages/core/src/services/core-services.interface.ts": {
-		"mtime": 1798386334.0168061,
-		"seen": 1798386435.6041617,
-		"ast_hash": "28a78d169d57349423c769f82298c8f7",
+		"mtime": 1798387049.2913518,
+		"seen": 1798387108.3985448,
+		"ast_hash": "7d28e5c47d9ad01c2d2d2410bf19cd7b",
 		"semantic_hash": ""
 	},
 	"packages/core/src/services/create-core-services.helper.spec.ts": {
-		"mtime": 1798386334.0718076,
-		"seen": 1798386435.6041625,
-		"ast_hash": "051231781ae478d888c2350f19defee9",
+		"mtime": 1798387020.1195571,
+		"seen": 1798387108.3985462,
+		"ast_hash": "ad96ae2199a0190af9fc7b2d6fd2539c",
 		"semantic_hash": ""
 	},
 	"packages/core/src/services/create-core-services.helper.ts": {
-		"mtime": 1798386418.7541313,
-		"seen": 1798386435.6041634,
-		"ast_hash": "652228c2a4a39aa736643733a47b23d8",
+		"mtime": 1798387049.3073523,
+		"seen": 1798387108.3985472,
+		"ast_hash": "7e6e812724e9ce650e735d6902c6a5b4",
 		"semantic_hash": ""
 	},
 	"packages/core/src/transactions/constants/transaction-filter-type.constants.ts": {
@@ -1777,15 +1777,15 @@
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/settings/components/database-card.component.spec.tsx": {
-		"mtime": 1798386482.9866264,
-		"seen": 1798386684.750556,
-		"ast_hash": "5561cfa317d81f3cd640766dacd6fb6e",
+		"mtime": 1798387258.9349813,
+		"seen": 1798387275.5027921,
+		"ast_hash": "b7985082fb4ae8bcf38082a55459ad49",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/settings/components/database-card.component.tsx": {
-		"mtime": 1798386617.9685848,
-		"seen": 1798386684.7505567,
-		"ast_hash": "c76e7b4b2f9b03dc0d14cdfb9a53a447",
+		"mtime": 1798387235.1813874,
+		"seen": 1798387275.5027938,
+		"ast_hash": "5953c47dd3966fb32770afce2c04351d",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/settings/entities/database-move-destination.interface.ts": {
@@ -1801,21 +1801,21 @@
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/settings/services/database-settings-service-impl.spec.ts": {
-		"mtime": 1798386617.9685848,
-		"seen": 1798386684.7505593,
-		"ast_hash": "48c7095fbed26b22ec23f947f0c0354b",
+		"mtime": 1798387216.7219107,
+		"seen": 1798387275.5028515,
+		"ast_hash": "72453a7c8fb40c92e68515f6d873f876",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/settings/services/database-settings-service-impl.ts": {
-		"mtime": 1798386617.9695847,
-		"seen": 1798386684.75056,
-		"ast_hash": "2747a56345cfe87e01d589844f207218",
+		"mtime": 1798387235.1773872,
+		"seen": 1798387275.5028527,
+		"ast_hash": "8553254baa9870f89a0cc5c270b1e1e4",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/settings/services/database-settings.service.ts": {
-		"mtime": 1798386482.9872594,
-		"seen": 1798386684.750561,
-		"ast_hash": "f3b5b115fc0fecee3e55ba0cf4012e35",
+		"mtime": 1798387235.1723871,
+		"seen": 1798387275.5028536,
+		"ast_hash": "42c0cc2f264801ec45d3568365228298",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src/test/setup.ts": {
@@ -1870,6 +1870,30 @@
 		"mtime": 1798386482.968891,
 		"seen": 1798386684.761743,
 		"ast_hash": "f0402b67b6ce880f65666bb49e841696",
+		"semantic_hash": ""
+	},
+	"packages/core/src/backup/schemas/backup-payload.schema.spec.ts": {
+		"mtime": 1798387393.3233771,
+		"seen": 1798387479.5585043,
+		"ast_hash": "e5baf7e6f94955c870d7fe5a2f41ac74",
+		"semantic_hash": ""
+	},
+	"packages/core/src/backup/schemas/backup-payload.schema.ts": {
+		"mtime": 1798387049.2743514,
+		"seen": 1798387108.3954055,
+		"ast_hash": "badacbfa7162d43fb7d2e5e265ff7a3d",
+		"semantic_hash": ""
+	},
+	"packages/core/src/backup/services/backup.service.spec.ts": {
+		"mtime": 1798387437.3995028,
+		"seen": 1798387479.5585346,
+		"ast_hash": "2e15a4b84c077a796c65d1e7bae09240",
+		"semantic_hash": ""
+	},
+	"packages/core/src/backup/services/backup.service.ts": {
+		"mtime": 1798387088.0434072,
+		"seen": 1798387108.3954077,
+		"ast_hash": "e445bd54f0863d350826322d9671f1f3",
 		"semantic_hash": ""
 	},
 	"package-lock.json": {

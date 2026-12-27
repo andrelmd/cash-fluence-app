@@ -62,6 +62,8 @@ pub fn run() {
             database::move_database,
             database::delete_database,
             database::reset_database_location,
+            database::write_backup_file,
+            database::read_backup_file,
             sql_transaction::begin_sql_transaction,
             sql_transaction::tx_select,
             sql_transaction::tx_execute,
