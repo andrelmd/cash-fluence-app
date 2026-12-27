@@ -1,25 +1,18 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useState } from "react"
 
-export const useDelayedLoading = (isLoading: boolean, delayMs: number = 500): boolean => {
-	const [showDelayedSkeleton, setShowDelayedSkeleton] = useState(isLoading)
-	const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+export const useDelayedLoading = (isLoading: boolean, delayMs: number = 300): boolean => {
+	const [showSkeleton, setShowSkeleton] = useState(false)
 
 	useEffect(() => {
-		if (timeoutRef.current) {
-			clearTimeout(timeoutRef.current)
-			timeoutRef.current = null
+		if (!isLoading) {
+			setShowSkeleton(false)
+			return
 		}
 
-		if (isLoading) {
-			setShowDelayedSkeleton(true)
-		} else {
-			timeoutRef.current = setTimeout(() => setShowDelayedSkeleton(false), delayMs)
-		}
+		const timeout = setTimeout(() => setShowSkeleton(true), delayMs)
 
-		return () => {
-			if (timeoutRef.current) clearTimeout(timeoutRef.current)
-		}
+		return () => clearTimeout(timeout)
 	}, [isLoading, delayMs])
 
-	return showDelayedSkeleton
+	return showSkeleton
 }

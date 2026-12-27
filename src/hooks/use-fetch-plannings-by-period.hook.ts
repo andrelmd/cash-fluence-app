@@ -11,11 +11,11 @@ interface UseFetchPlanningsByPeriodOptions {
 export const useFetchPlanningsByPeriod = (options: UseFetchPlanningsByPeriodOptions) => {
 	const { month, year } = options
 
-	const queryKey = useMemo(() => [UseQueryKeys.PLANNINGS, options], [options])
+	const queryKey = useMemo(() => [UseQueryKeys.PLANNINGS, month, year], [month, year])
 
 	const getFetchFn = useCallback(() => {
 		return async () => planningsService.getByDate(month, year)
-	}, [options])
+	}, [month, year])
 
 	return useQuery({
 		queryKey,

@@ -1,5 +1,5 @@
 import dayjs, { Dayjs } from "dayjs"
-import React, { createContext, useContext, useMemo, useState } from "react"
+import React, { createContext, useCallback, useContext, useMemo, useState } from "react"
 
 interface PeriodFilterContextData {
 	month: number
@@ -23,29 +23,32 @@ export const PeriodFilterProvider: React.FC<{ children: React.ReactNode }> = ({ 
 	const startDate = useMemo(() => date.startOf("month"), [date])
 	const endDate = useMemo(() => date.endOf("month"), [date])
 
-	const navigateToPreviousMonth = () => {
+	const navigateToPreviousMonth = useCallback(() => {
 		const previousDate = date.subtract(1, "month")
 		setMonth(previousDate.month())
 		setYear(previousDate.year())
-	}
+	}, [date])
 
-	const navigateToNextMonth = () => {
+	const navigateToNextMonth = useCallback(() => {
 		const nextDate = date.add(1, "month")
 		setMonth(nextDate.month())
 		setYear(nextDate.year())
-	}
+	}, [date])
 
-	const value = {
-		month,
-		setMonth,
-		year,
-		setYear,
-		date,
-		startDate,
-		endDate,
-		navigateToPreviousMonth,
-		navigateToNextMonth,
-	}
+	const value = useMemo(
+		() => ({
+			month,
+			setMonth,
+			year,
+			setYear,
+			date,
+			startDate,
+			endDate,
+			navigateToPreviousMonth,
+			navigateToNextMonth,
+		}),
+		[month, year, date, startDate, endDate, navigateToPreviousMonth, navigateToNextMonth]
+	)
 
 	return <PeriodFilterContext.Provider value={value}>{children}</PeriodFilterContext.Provider>
 }
