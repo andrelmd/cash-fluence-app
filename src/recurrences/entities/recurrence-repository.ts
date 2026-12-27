@@ -1,31 +1,31 @@
 import { QueryResult } from "@tauri-apps/plugin-sql"
-import { Tables } from "../../database/constants/tables"
-import { IDatabaseService } from "../../database/interfaces/database-service"
-import { IRepositoryDelete } from "../../database/interfaces/repository-delete"
-import { IRepositoryGetMany } from "../../database/interfaces/repository-get-many"
-import { IRepositoryGetOne } from "../../database/interfaces/repository-get-one"
-import { IRepositorySave } from "../../database/interfaces/repository-save"
-import { IRepositoryUpdate } from "../../database/interfaces/repository-update"
-import { TDeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table"
-import { TSaveOptionsWithoutTable } from "../../database/types/save-options-without-table"
-import { TSelectOptionsWithoutTable } from "../../database/types/select-options-without-table"
-import { TUpdateOptionsWithoutTable } from "../../database/types/update-options-without-table"
-import { Recurrence } from "./recurrence"
+import { Tables } from "../../database/constants/tables.constants"
+import { DatabaseService } from "../../database/interfaces/database-service.interface"
+import { RepositoryDelete } from "../../database/interfaces/repository-delete.interface"
+import { RepositoryGetMany } from "../../database/interfaces/repository-get-many.interface"
+import { RepositoryGetOne } from "../../database/interfaces/repository-get-one.interface"
+import { RepositorySave } from "../../database/interfaces/repository-save.interface"
+import { RepositoryUpdate } from "../../database/interfaces/repository-update.interface"
+import { DeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table.type"
+import { SaveOptionsWithoutTable } from "../../database/types/save-options-without-table.type"
+import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { UpdateOptionsWithoutTable } from "../../database/types/update-options-without-table.type"
+import { Recurrence } from "./recurrence.model"
 
 export class RecurrenceRepository
 	implements
-		IRepositoryDelete<Recurrence>,
-		IRepositoryGetMany<Recurrence>,
-		IRepositoryGetOne<Recurrence>,
-		IRepositorySave<Recurrence>,
-		IRepositoryUpdate<Recurrence>
+		RepositoryDelete<Recurrence>,
+		RepositoryGetMany<Recurrence>,
+		RepositoryGetOne<Recurrence>,
+		RepositorySave<Recurrence>,
+		RepositoryUpdate<Recurrence>
 {
 	constructor(
-		private readonly source: IDatabaseService,
+		private readonly source: DatabaseService,
 		private readonly table: Tables
 	) {}
 
-	async save(entity: TSaveOptionsWithoutTable<Recurrence>): Promise<QueryResult> {
+	async save(entity: SaveOptionsWithoutTable<Recurrence>): Promise<QueryResult> {
 		const { categoryIds, ...recurrenceData } = entity.data
 		const result = await this.source.save({ table: this.table, data: recurrenceData as Recurrence })
 
@@ -43,7 +43,7 @@ export class RecurrenceRepository
 		return result
 	}
 
-	async update(options: TUpdateOptionsWithoutTable<Recurrence>): Promise<QueryResult> {
+	async update(options: UpdateOptionsWithoutTable<Recurrence>): Promise<QueryResult> {
 		const { categoryIds, ...recurrenceData } = options.data
 		const result = await this.source.update({
 			table: this.table,
@@ -71,11 +71,11 @@ export class RecurrenceRepository
 		return result
 	}
 
-	delete(options: TDeleteOptionsWithoutTable<Recurrence>): Promise<void> {
+	delete(options: DeleteOptionsWithoutTable<Recurrence>): Promise<void> {
 		return this.source.delete({ table: this.table, ...options })
 	}
 
-	async getMany(options?: TSelectOptionsWithoutTable<Recurrence>): Promise<Recurrence[]> {
+	async getMany(options?: SelectOptionsWithoutTable<Recurrence>): Promise<Recurrence[]> {
 		const recurrences = await this.source.find<Recurrence>({ table: this.table, ...options })
 		const categories = await this.source.find<{ recurrenceId: number; categoryId: number }>({
 			table: Tables.RECURRENCE_CATEGORIES,
@@ -92,7 +92,7 @@ export class RecurrenceRepository
 		})
 	}
 
-	async getOne(options: TSelectOptionsWithoutTable<Recurrence>): Promise<Recurrence | null> {
+	async getOne(options: SelectOptionsWithoutTable<Recurrence>): Promise<Recurrence | null> {
 		const recurrence = await this.source.findOne<Recurrence>({ table: this.table, ...options })
 
 		if (!recurrence) return null

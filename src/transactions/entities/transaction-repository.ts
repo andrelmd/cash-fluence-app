@@ -1,31 +1,32 @@
 import { QueryResult } from "@tauri-apps/plugin-sql"
-import { Tables } from "../../database/constants/tables"
-import { IDatabaseService } from "../../database/interfaces/database-service"
-import { IRepositoryDelete } from "../../database/interfaces/repository-delete"
-import { IRepositoryGetMany } from "../../database/interfaces/repository-get-many"
-import { IRepositoryGetOne } from "../../database/interfaces/repository-get-one"
-import { IRepositorySave } from "../../database/interfaces/repository-save"
-import { IRepositoryUpdate } from "../../database/interfaces/repository-update"
-import { TDeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table"
-import { TSaveOptionsWithoutTable } from "../../database/types/save-options-without-table"
-import { TSelectOptionsWithoutTable } from "../../database/types/select-options-without-table"
-import { TUpdateOptionsWithoutTable } from "../../database/types/update-options-without-table"
-import { Transaction } from "./transaction"
+import { Tables } from "../../database/constants/tables.constants"
+import { DatabaseService } from "../../database/interfaces/database-service.interface"
+import { RepositoryDelete } from "../../database/interfaces/repository-delete.interface"
+import { RepositoryGetMany } from "../../database/interfaces/repository-get-many.interface"
+import { RepositoryGetOne } from "../../database/interfaces/repository-get-one.interface"
+import { RepositorySave } from "../../database/interfaces/repository-save.interface"
+import { RepositoryUpdate } from "../../database/interfaces/repository-update.interface"
+import { DeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table.type"
+import { SaveOptionsWithoutTable } from "../../database/types/save-options-without-table.type"
+import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { SumOptionsWithoutTable } from "../../database/types/sum-options-without-table.type"
+import { UpdateOptionsWithoutTable } from "../../database/types/update-options-without-table.type"
+import { Transaction } from "./transaction.model"
 
 export class TransactionRepository
 	implements
-		IRepositoryDelete<Transaction>,
-		IRepositoryGetMany<Transaction>,
-		IRepositoryGetOne<Transaction>,
-		IRepositorySave<Transaction>,
-		IRepositoryUpdate<Transaction>
+		RepositoryDelete<Transaction>,
+		RepositoryGetMany<Transaction>,
+		RepositoryGetOne<Transaction>,
+		RepositorySave<Transaction>,
+		RepositoryUpdate<Transaction>
 {
 	constructor(
-		private readonly source: IDatabaseService,
+		private readonly source: DatabaseService,
 		private readonly table: Tables
 	) {}
 
-	async save(entity: TSaveOptionsWithoutTable<Transaction>): Promise<QueryResult> {
+	async save(entity: SaveOptionsWithoutTable<Transaction>): Promise<QueryResult> {
 		const { categoryIds, ...transactionData } = entity.data
 		const result = await this.source.save({ table: this.table, data: transactionData as Transaction })
 
@@ -43,7 +44,7 @@ export class TransactionRepository
 		return result
 	}
 
-	async update(options: TUpdateOptionsWithoutTable<Transaction>): Promise<QueryResult> {
+	async update(options: UpdateOptionsWithoutTable<Transaction>): Promise<QueryResult> {
 		const { categoryIds, ...transactionData } = options.data
 		const result = await this.source.update({
 			table: this.table,
@@ -71,11 +72,15 @@ export class TransactionRepository
 		return result
 	}
 
-	delete(options: TDeleteOptionsWithoutTable<Transaction>): Promise<void> {
+	delete(options: DeleteOptionsWithoutTable<Transaction>): Promise<void> {
 		return this.source.delete({ table: this.table, ...options })
 	}
 
-	async getMany(options?: TSelectOptionsWithoutTable<Transaction>): Promise<Transaction[]> {
+	async sum(options: SumOptionsWithoutTable<Transaction>): Promise<number> {
+		return this.source.sum<Transaction>({ table: this.table, ...options })
+	}
+
+	async getMany(options?: SelectOptionsWithoutTable<Transaction>): Promise<Transaction[]> {
 		const transactions = await this.source.find<Transaction>({ table: this.table, ...options })
 		const categories = await this.source.find<{ categoryId: number; transactionId: number }>({
 			table: Tables.TRANSACTION_CATEGORIES,
@@ -92,7 +97,7 @@ export class TransactionRepository
 		})
 	}
 
-	async getOne(options: TSelectOptionsWithoutTable<Transaction>): Promise<Transaction | null> {
+	async getOne(options: SelectOptionsWithoutTable<Transaction>): Promise<Transaction | null> {
 		const transaction = await this.source.findOne<Transaction>({ table: this.table, ...options })
 
 		if (!transaction) return null

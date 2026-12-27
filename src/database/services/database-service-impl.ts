@@ -1,7 +1,6 @@
-import { SqliteAdapter } from "../adapters/sqlite.adpater"
-import { DatabaseService } from "./database-service"
+import { SqliteAdapter } from "../adapters/sqlite.adapter"
+import { DatabaseServiceImpl } from "./database.service"
 
 const sqliteAdapter = new SqliteAdapter()
-sqliteAdapter.init()
 
-export const databaseService = new DatabaseService(sqliteAdapter)
+export const databaseService = new DatabaseServiceImpl(sqliteAdapter)

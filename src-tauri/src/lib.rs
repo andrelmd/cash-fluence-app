@@ -1,5 +1,6 @@
 use dotenv::dotenv;
 
+pub mod database;
 pub mod migrations {
     pub mod v1;
     pub mod v2;
@@ -18,16 +19,29 @@ use crate::migrations::v4::execute_migration as execute_migration_v4;
 pub fn run() {
     dotenv().ok();
 
-	let default_db_host = "cash_fluence";
-    let db_host = dotenv::var("VITE_DB_HOST").unwrap_or(default_db_host.to_string());
+    let context = tauri::generate_context!();
+    let app_identifier = context.config().identifier.clone();
+    let config_dir = database::app_config_dir(&app_identifier)
+        .expect("No App config path was found!");
+    let default_db_host = database::default_db_host();
+    let (database_path, _) = database::resolve_database_path(&config_dir, &default_db_host)
+        .unwrap_or_else(|err| {
+            eprintln!("Failed to load database configuration: {err}");
+            (
+                database::default_database_path(&config_dir, &default_db_host),
+                false,
+            )
+        });
+    let database_url = database::database_url(&database_path);
 
     tauri::Builder::default()
         .plugin(tauri_plugin_process::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
+        .plugin(tauri_plugin_dialog::init())
         .plugin(
             tauri_plugin_sql::Builder::new()
                 .add_migrations(
-                    &format!("sqlite:{}.db", db_host),
+                    &database_url,
                     vec![
                         execute_migration_v1(),
                         execute_migration_v2(),
@@ -38,7 +52,15 @@ pub fn run() {
                 .build(),
         )
         .plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![logger::log])
-        .run(tauri::generate_context!())
+        .invoke_handler(tauri::generate_handler![
+            logger::log,
+            database::get_database_info,
+            database::ensure_database_directory,
+            database::check_move_destination,
+            database::move_database,
+            database::delete_database,
+            database::reset_database_location
+        ])
+        .run(context)
         .expect("error while running tauri application");
 }
