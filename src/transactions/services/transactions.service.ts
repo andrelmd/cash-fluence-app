@@ -155,8 +155,8 @@ export class TransactionsService
 	async getUnpaidTransactionsUntil(endDate: dayjs.Dayjs): Promise<Transaction[]> {
 		return this.getMany({
 			where: {
-				paymentDate: IsNull<Transaction>(),
-				dueDate: LessThanOrEqual<Transaction>(endDate.endOf("day")),
+				paymentDate: IsNull(),
+				dueDate: LessThanOrEqual(endDate.endOf("day")),
 			},
 			orderBy: {
 				dueDate: "asc",
@@ -165,7 +165,7 @@ export class TransactionsService
 	}
 
 	async getPaidBalanceBefore(date: dayjs.Dayjs): Promise<number> {
-		const beforeStartOfDay = LessThan<Transaction>(date.startOf("day"))
+		const beforeStartOfDay = LessThan(date.startOf("day"))
 		const [income, expense] = await Promise.all([
 			this.repository.sum({
 				column: "amount",

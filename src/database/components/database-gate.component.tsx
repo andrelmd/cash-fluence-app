@@ -1,23 +1,16 @@
-import { AlertTriangleIcon } from "lucide-react"
 import { ReactNode, useEffect, useState } from "react"
-import { Button } from "../../components/ui/button.component"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../components/ui/card.component"
 import { Spinner } from "../../components/ui/spinner.component"
 import { databaseSettingsService } from "../../settings/services/database-settings-service-impl"
+import { getErrorMessage } from "../../utils/error-message.util"
 import { DatabaseInfo } from "../interfaces/database-info.interface"
 import { databaseService } from "../services/database-service-impl"
+import { DatabaseGateError } from "./database-gate-error.component"
 
 interface DatabaseGateProps {
 	children: ReactNode
 }
 
 type DatabaseGateStatus = "loading" | "ready" | "error"
-
-const getErrorMessage = (error: unknown): string => {
-	if (typeof error === "string") return error
-	if (error instanceof Error) return error.message
-	return String(error)
-}
 
 export const DatabaseGate = ({ children }: DatabaseGateProps) => {
 	const [status, setStatus] = useState<DatabaseGateStatus>("loading")
@@ -85,39 +78,12 @@ export const DatabaseGate = ({ children }: DatabaseGateProps) => {
 
 	if (status === "error") {
 		return (
-			<div className="flex min-h-dvh w-full items-center justify-center bg-background p-6">
-				<Card className="w-full max-w-lg">
-					<CardHeader>
-						<CardTitle className="flex items-center gap-2">
-							<AlertTriangleIcon className="size-5 text-destructive" />
-							Banco de dados indisponível
-						</CardTitle>
-						<CardDescription>
-							Não foi possível abrir o banco de dados. Verifique se o local abaixo está disponível e tente
-							novamente.
-						</CardDescription>
-					</CardHeader>
-					<CardContent className="flex flex-col gap-4">
-						{databaseInfo && (
-							<div className="flex flex-col gap-1">
-								<span className="text-sm font-medium">Local configurado</span>
-								<code className="rounded-md bg-muted px-3 py-2 text-sm break-all">
-									{databaseInfo.path}
-								</code>
-							</div>
-						)}
-						{errorMessage && <p className="text-sm text-destructive">{errorMessage}</p>}
-						<div className="flex flex-wrap gap-2">
-							<Button onClick={handleRetry}>Tentar novamente</Button>
-							{databaseInfo?.isCustom && (
-								<Button variant="outline" onClick={handleResetToDefault}>
-									Usar local padrão
-								</Button>
-							)}
-						</div>
-					</CardContent>
-				</Card>
-			</div>
+			<DatabaseGateError
+				databaseInfo={databaseInfo}
+				errorMessage={errorMessage}
+				onRetry={handleRetry}
+				onResetToDefault={handleResetToDefault}
+			/>
 		)
 	}
 

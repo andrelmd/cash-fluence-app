@@ -14,17 +14,12 @@ import {
 import { Separator } from "../../components/ui/separator.component"
 import { Tooltip, TooltipContent, TooltipTrigger } from "../../components/ui/tooltip.component"
 import { DatabaseInfo } from "../../database/interfaces/database-info.interface"
+import { getErrorMessage } from "../../utils/error-message.util"
 import { databaseSettingsService } from "../services/database-settings-service-impl"
 
 interface PendingOverwrite {
 	folder: string
 	targetPath: string
-}
-
-const getErrorMessage = (error: unknown): string => {
-	if (typeof error === "string") return error
-	if (error instanceof Error) return error.message
-	return String(error)
 }
 
 export const DatabaseCard = () => {

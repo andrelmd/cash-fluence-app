@@ -1,3 +1,6 @@
-import { EntityValue } from "./entity-value.type"
+import { QueryParameter } from "./query-parameter.type"
 
-export type QueryWhere<TEntity> = { clause: string; values: EntityValue<TEntity>[] }
+export type QueryWhere = {
+	clause: string
+	values: QueryParameter[]
+}

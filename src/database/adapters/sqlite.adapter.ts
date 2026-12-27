@@ -11,14 +11,14 @@ import { SelectOptions } from "../interfaces/select-options.interface"
 import { SumOptions } from "../interfaces/sum-options.interface"
 import { UpdateOptions } from "../interfaces/update-options.interface"
 import { UpsertOptions } from "../interfaces/upsert-options.interface"
-import { Where } from "../types/where.type"
+import { QueryParameter } from "../types/query-parameter.type"
 
 export class SqliteAdapter implements DatabaseAdapter {
 	private database: Database | null = null
 	private databaseUrl: string | null = null
 	private initPromise: Promise<void> | null = null
-	private readonly queryBuilder = new QueryBuilder()
 	private readonly dataMapper = new DataMapper()
+	private readonly queryBuilder = new QueryBuilder(this.dataMapper)
 
 	async init(): Promise<void> {
 		if (this.database) return
@@ -46,6 +46,15 @@ export class SqliteAdapter implements DatabaseAdapter {
 	}
 
 	async close(): Promise<void> {
+		const pendingInit = this.initPromise
+		if (pendingInit) {
+			try {
+				await pendingInit
+			} catch {
+				// A failed initialization leaves no connection to close.
+			}
+		}
+
 		const database = this.database
 		const databaseUrl = this.databaseUrl
 
@@ -59,30 +68,21 @@ export class SqliteAdapter implements DatabaseAdapter {
 	}
 
 	async find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]> {
-		const db = this.getDB()
-
-		const rawHere = this.dataMapper.transformToRaw(options.where)
-		const rawOrderBy = this.dataMapper.transformToRaw(options.orderBy)
-		const { query, values } = this.queryBuilder.buildSelectQuery({
-			...options,
-			where: rawHere,
-			orderBy: rawOrderBy,
-		})
-
-		const rawEntities: any[] = await this.executeLoggedQuery(db, query, values)
-
+		const rawEntities = await this.selectRaw(options)
 		return rawEntities.map((entity) => this.dataMapper.transformToEntity<TEntity>(entity))
+	}
+
+	async findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
+		const rawEntities = await this.selectRaw({ ...options, limit: 1 })
+
+		if (rawEntities.length === 0) return null
+
+		return this.dataMapper.transformToEntity<TEntity>(rawEntities[0])
 	}
 
 	async sum<TEntity>(options: SumOptions<TEntity>): Promise<number> {
 		const db = this.getDB()
-
-		const rawWhere = this.dataMapper.transformToRaw(options.where)
-		const { query, values } = this.queryBuilder.buildSumQuery({
-			...options,
-			where: rawWhere as Where<TEntity>,
-		})
-
+		const { query, values } = this.queryBuilder.buildSumQuery(options)
 		const rawResult = await this.executeLoggedQuery<{ total: number | null }[]>(db, query, values)
 
 		return Number(rawResult[0]?.total ?? 0)
@@ -90,113 +90,26 @@ export class SqliteAdapter implements DatabaseAdapter {
 
 	async save<TEntity>(options: SaveOptions<TEntity>): Promise<QueryResult> {
 		const db = this.getDB()
-
-		const rawData = this.dataMapper.transformToRaw(options.data)
-		const { query, values } = this.queryBuilder.buildInsertQuery({
-			...options,
-			data: rawData,
-		})
-
-		const result = await this.executeLoggedMutation(db, query, values)
-
-		return result
-	}
-
-	async findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
-		const db = this.getDB()
-
-		const rawWhere = this.dataMapper.transformToRaw(options.where)
-		const rawOrderBy = this.dataMapper.transformToRaw(options.orderBy)
-		const { query, values } = this.queryBuilder.buildSelectQuery({
-			...options,
-			where: rawWhere,
-			orderBy: rawOrderBy,
-			limit: 1,
-		})
-
-		const rawEntities: any[] = await this.executeLoggedQuery(db, query, values)
-
-		if (rawEntities.length === 0) return null
-
-		return rawEntities.map((entity) => this.dataMapper.transformToEntity<TEntity>(entity))[0]
+		const { query, values } = this.queryBuilder.buildInsertQuery(options)
+		return this.executeLoggedMutation(db, query, values)
 	}
 
 	async update<TEntity>(options: UpdateOptions<TEntity>): Promise<QueryResult> {
 		const db = this.getDB()
-
-		const rawData = this.dataMapper.transformToRaw(options.data)
-		const rawWhere = this.dataMapper.transformToRaw(options.where || {})
-		const { query, values } = this.queryBuilder.buildUpdateQuery({
-			...options,
-			data: rawData,
-			where: rawWhere,
-		})
-
-		return await this.executeLoggedMutation(db, query, values)
+		const { query, values } = this.queryBuilder.buildUpdateQuery(options)
+		return this.executeLoggedMutation(db, query, values)
 	}
 
 	async delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void> {
 		const db = this.getDB()
-		const rawWhere = this.dataMapper.transformToRaw(options.where || {})
-		const { query, values } = this.queryBuilder.buildDeleteQuery({
-			...options,
-			where: rawWhere,
-		})
-
+		const { query, values } = this.queryBuilder.buildDeleteQuery(options)
 		await this.executeLoggedMutation(db, query, values)
-	}
-
-	private getDB(): Database {
-		if (!this.database) {
-			throw new Error("Database not initialized. Call init() first.")
-		}
-		return this.database
-	}
-
-	private logQuery(query: string, values: any[]): void {
-		Logger.info(`Executing query: ${query}`)
-		Logger.info(`With values: ${JSON.stringify(values)}\n`)
-	}
-
-	private async executeLoggedQuery<T>(db: Database, query: string, values: any[]): Promise<T> {
-		try {
-			this.logQuery(query, values)
-			const result = await db.select<T>(query, values)
-			return result
-		} catch (error) {
-			Logger.error("SqlAdapter: Error executing query", error)
-			throw error
-		}
-	}
-
-	private async executeLoggedMutation(db: Database, query: string, values: any[]): Promise<QueryResult> {
-		try {
-			this.logQuery(query, values)
-			const result = await db.execute(query, values)
-			return result
-		} catch (error) {
-			Logger.error("SqlAdapter: Error executing mutation", error)
-			throw error
-		}
 	}
 
 	async upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult> {
 		const db = this.getDB()
-
-		const rawData = this.dataMapper.transformToRaw(options.data)
-		const rawWhere = this.dataMapper.transformToRaw(options.where)
-		const rawConflictTarget = this.dataMapper.transformToRaw(
-			options.conflictTarget.reduce((acc, key) => ({ ...acc, [key]: null }), {})
-		)
-
-		const { query, values } = this.queryBuilder.buildUpsertQuery({
-			...options,
-			data: rawData,
-			where: rawWhere,
-			conflictTarget: Object.keys(rawConflictTarget),
-		})
-
-		return await this.executeLoggedMutation(db, query, values)
+		const { query, values } = this.queryBuilder.buildUpsertQuery(options)
+		return this.executeLoggedMutation(db, query, values)
 	}
 
 	async runInTransaction<TResult>(callback: () => Promise<TResult>): Promise<TResult> {
@@ -214,6 +127,47 @@ export class SqliteAdapter implements DatabaseAdapter {
 			} catch (rollbackError) {
 				Logger.error("SqliteAdapter: Error rolling back transaction", rollbackError)
 			}
+			throw error
+		}
+	}
+
+	private async selectRaw<TEntity>(options: SelectOptions<TEntity>): Promise<Record<string, unknown>[]> {
+		const db = this.getDB()
+		const { query, values } = this.queryBuilder.buildSelectQuery(options)
+		return this.executeLoggedQuery<Record<string, unknown>[]>(db, query, values)
+	}
+
+	private getDB(): Database {
+		if (!this.database) {
+			throw new Error("Database not initialized. Call init() first.")
+		}
+		return this.database
+	}
+
+	private logQuery(query: string, values: QueryParameter[]): void {
+		Logger.info(`Executing query: ${query}`)
+		Logger.info(`With values: ${JSON.stringify(values)}\n`)
+	}
+
+	private async executeLoggedQuery<T>(db: Database, query: string, values: QueryParameter[]): Promise<T> {
+		return this.executeLogged(() => db.select<T>(query, values), "query", query, values)
+	}
+
+	private async executeLoggedMutation(db: Database, query: string, values: QueryParameter[]): Promise<QueryResult> {
+		return this.executeLogged(() => db.execute(query, values), "mutation", query, values)
+	}
+
+	private async executeLogged<T>(
+		operation: () => Promise<T>,
+		operationName: string,
+		query: string,
+		values: QueryParameter[]
+	): Promise<T> {
+		try {
+			this.logQuery(query, values)
+			return await operation()
+		} catch (error) {
+			Logger.error(`SqliteAdapter: Error executing ${operationName}`, error)
 			throw error
 		}
 	}

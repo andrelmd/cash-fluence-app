@@ -1,5 +1,6 @@
+import { Tables } from "../constants/tables.constants"
+
 export interface SaveOptions<TEntity> {
-	table: string
+	table: Tables
 	data: Partial<TEntity>
-	primaryKeys?: string[]
 }

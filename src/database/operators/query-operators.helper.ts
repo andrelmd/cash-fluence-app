@@ -1,12 +1,11 @@
 import { SqlOperators } from "../constants/sql-operators.constants"
-import { EntityValue } from "../types/entity-value.type"
 import { WhereOperator } from "../types/where-operator.type"
 
 /**
  * Creates a "greater than" condition for a query.
  * @example where: { amount: GreaterThan(100) }
  */
-export function GreaterThan<TEntity>(value: EntityValue<TEntity>): WhereOperator<TEntity> {
+export function GreaterThan<TValue>(value: TValue): WhereOperator<TValue> {
 	return { operator: SqlOperators.GREATER_THAN, value }
 }
 
@@ -14,7 +13,7 @@ export function GreaterThan<TEntity>(value: EntityValue<TEntity>): WhereOperator
  * Creates a "less than" condition for a query.
  * @example where: { amount: LessThan(100) }
  */
-export function LessThan<TEntity>(value: EntityValue<TEntity>): WhereOperator<TEntity> {
+export function LessThan<TValue>(value: TValue): WhereOperator<TValue> {
 	return { operator: SqlOperators.LESS_THAN, value }
 }
 
@@ -22,7 +21,7 @@ export function LessThan<TEntity>(value: EntityValue<TEntity>): WhereOperator<TE
  * Creates a "less than or equal" condition for a query
  * @example where: { amount: LessThanOrEqual(100) }
  */
-export function LessThanOrEqual<TEntity>(value: EntityValue<TEntity>): WhereOperator<TEntity> {
+export function LessThanOrEqual<TValue>(value: TValue): WhereOperator<TValue> {
 	return { operator: SqlOperators.LESS_THAN_OR_EQUAL, value }
 }
 
@@ -30,7 +29,7 @@ export function LessThanOrEqual<TEntity>(value: EntityValue<TEntity>): WhereOper
  * Creates a "greater than or equal" condition for a query.
  * @example where: { amount: GreaterThanOrEqual(100) }
  */
-export function GreaterThanOrEqual<TEntity>(value: EntityValue<TEntity>): WhereOperator<TEntity> {
+export function GreaterThanOrEqual<TValue>(value: TValue): WhereOperator<TValue> {
 	return { operator: SqlOperators.GREATER_THAN_OR_EQUAL, value }
 }
 
@@ -38,8 +37,7 @@ export function GreaterThanOrEqual<TEntity>(value: EntityValue<TEntity>): WhereO
  * Creates a "Between" condition for a query
  * @example where: {date: Between(yesterday, today)}
  */
-
-export function Between<TEntity>(start: EntityValue<TEntity>, end: EntityValue<TEntity>): WhereOperator<TEntity> {
+export function Between<TValue>(start: TValue, end: TValue): WhereOperator<TValue> {
 	return { operator: SqlOperators.BETWEEN, value: [start, end] }
 }
 
@@ -47,6 +45,6 @@ export function Between<TEntity>(start: EntityValue<TEntity>, end: EntityValue<T
  * Creates an "is null" condition for a query.
  * @example where: { paymentDate: IsNull() }
  */
-export function IsNull<TEntity>(): WhereOperator<TEntity> {
-	return { operator: SqlOperators.IS_NULL, value: undefined }
+export function IsNull(): WhereOperator<never> {
+	return { operator: SqlOperators.IS_NULL }
 }

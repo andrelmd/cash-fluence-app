@@ -9,46 +9,42 @@ import { UpdateOptions } from "../interfaces/update-options.interface"
 import { UpsertOptions } from "../interfaces/upsert-options.interface"
 
 export class DatabaseServiceImpl implements DatabaseService {
-	private databaseAdapter: DatabaseAdapter
+	constructor(private readonly databaseAdapter: DatabaseAdapter) {}
 
-	constructor(databaseAdapter: DatabaseAdapter) {
-		this.databaseAdapter = databaseAdapter
+	init(): Promise<void> {
+		return this.databaseAdapter.init()
 	}
 
-	async init() {
-		await this.databaseAdapter.init()
+	close(): Promise<void> {
+		return this.databaseAdapter.close()
 	}
 
-	async close() {
-		await this.databaseAdapter.close()
+	find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]> {
+		return this.databaseAdapter.find(options)
 	}
 
-	async find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]> {
-		return await this.databaseAdapter.find<TEntity>(options)
+	save<TEntity>(entity: SaveOptions<TEntity>): Promise<QueryResult> {
+		return this.databaseAdapter.save(entity)
 	}
 
-	async save<TEntity>(entity: SaveOptions<TEntity>): Promise<QueryResult> {
-		return await this.databaseAdapter.save<TEntity>(entity)
+	findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
+		return this.databaseAdapter.findOne(options)
 	}
 
-	async findOne<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity | null> {
-		return await this.databaseAdapter.findOne<TEntity>(options)
+	sum<TEntity>(options: SumOptions<TEntity>): Promise<number> {
+		return this.databaseAdapter.sum(options)
 	}
 
-	async sum<TEntity>(options: SumOptions<TEntity>): Promise<number> {
-		return await this.databaseAdapter.sum<TEntity>(options)
+	delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void> {
+		return this.databaseAdapter.delete(options)
 	}
 
-	async delete<TEntity>(options: DeleteOptions<TEntity>): Promise<void> {
-		return await this.databaseAdapter.delete<TEntity>(options)
+	update<TEntity>(options: UpdateOptions<TEntity>): Promise<QueryResult> {
+		return this.databaseAdapter.update(options)
 	}
 
-	async update<TEntity>(options: UpdateOptions<TEntity>): Promise<QueryResult> {
-		return await this.databaseAdapter.update<TEntity>(options)
-	}
-
-	async upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult> {
-		return await this.databaseAdapter.upsert<TEntity>(options)
+	upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult> {
+		return this.databaseAdapter.upsert(options)
 	}
 
 	runInTransaction<TResult>(callback: () => Promise<TResult>): Promise<TResult> {

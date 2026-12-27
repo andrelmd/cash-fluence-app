@@ -1,6 +1,7 @@
+import { Tables } from "../constants/tables.constants"
 import { Where } from "../types/where.type"
 
 export interface DeleteOptions<TEntity> {
-	table: string
+	table: Tables
 	where?: Where<TEntity>
 }

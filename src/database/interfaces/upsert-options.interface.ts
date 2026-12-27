@@ -1,8 +1,9 @@
+import { Tables } from "../constants/tables.constants"
 import { Where } from "../types/where.type"
 
 export interface UpsertOptions<TEntity> {
-	table: string
+	table: Tables
 	data: Partial<TEntity>
 	where?: Where<TEntity>
-	conflictTarget: Array<keyof TEntity>
+	conflictTarget: Array<keyof TEntity & string>
 }
