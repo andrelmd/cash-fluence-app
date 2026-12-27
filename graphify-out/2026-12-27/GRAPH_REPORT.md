@@ -11,7 +11,7 @@
 - Token cost: 26,137 input · 1,179 output
 
 ## Graph Freshness
-- Built from commit: `eccf423c`
+- Built from commit: `11243a01`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
