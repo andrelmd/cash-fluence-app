@@ -18,11 +18,10 @@ interface AppSidebarProps {
 }
 
 export const AppSidebar = ({ onSelect, selectedPage }: AppSidebarProps) => {
-	const { setOpen, setOpenMobile } = useSidebar()
+	const { isMobile, setOpenMobile } = useSidebar()
 
 	const handleOnClick = (page: AppPage) => {
-		setOpen(false)
-		setOpenMobile(false)
+		if (isMobile) setOpenMobile(false)
 		onSelect(page)
 	}
 
