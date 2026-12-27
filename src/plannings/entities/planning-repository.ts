@@ -1,46 +1,46 @@
 import { QueryResult } from "@tauri-apps/plugin-sql"
-import { Tables } from "../../database/constants/tables"
-import { IDatabaseService } from "../../database/interfaces/database-service"
-import { IRepositoryDelete } from "../../database/interfaces/repository-delete"
-import { IRepositoryGetMany } from "../../database/interfaces/repository-get-many"
-import { IRepositoryGetOne } from "../../database/interfaces/repository-get-one"
-import { IRepositorySave } from "../../database/interfaces/repository-save"
-import { IRepositoryUpdate } from "../../database/interfaces/repository-update"
-import { TDeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table"
-import { TSaveOptionsWithoutTable } from "../../database/types/save-options-without-table"
-import { TSelectOptionsWithoutTable } from "../../database/types/select-options-without-table"
-import { TUpdateOptionsWithoutTable } from "../../database/types/update-options-without-table"
-import { Planning } from "./planning"
+import { Tables } from "../../database/constants/tables.constants"
+import { DatabaseService } from "../../database/interfaces/database-service.interface"
+import { RepositoryDelete } from "../../database/interfaces/repository-delete.interface"
+import { RepositoryGetMany } from "../../database/interfaces/repository-get-many.interface"
+import { RepositoryGetOne } from "../../database/interfaces/repository-get-one.interface"
+import { RepositorySave } from "../../database/interfaces/repository-save.interface"
+import { RepositoryUpdate } from "../../database/interfaces/repository-update.interface"
+import { DeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table.type"
+import { SaveOptionsWithoutTable } from "../../database/types/save-options-without-table.type"
+import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { UpdateOptionsWithoutTable } from "../../database/types/update-options-without-table.type"
+import { Planning } from "./planning.model"
 
 export class PlanningRepository
 	implements
-		IRepositoryGetOne<Planning>,
-		IRepositoryGetMany<Planning>,
-		IRepositorySave<Planning>,
-		IRepositoryUpdate<Planning>,
-		IRepositoryDelete<Planning>
+		RepositoryGetOne<Planning>,
+		RepositoryGetMany<Planning>,
+		RepositorySave<Planning>,
+		RepositoryUpdate<Planning>,
+		RepositoryDelete<Planning>
 {
 	constructor(
-		private readonly source: IDatabaseService,
+		private readonly source: DatabaseService,
 		private readonly table: Tables
 	) {}
-	delete(options: TDeleteOptionsWithoutTable<Planning>): Promise<void> {
+	delete(options: DeleteOptionsWithoutTable<Planning>): Promise<void> {
 		return this.source.delete({ table: this.table, ...options })
 	}
 
-	getOne(options: TSelectOptionsWithoutTable<Planning>): Promise<Planning | null> {
+	getOne(options: SelectOptionsWithoutTable<Planning>): Promise<Planning | null> {
 		return this.source.findOne<Planning>({ table: this.table, ...options })
 	}
 
-	save(options: TSaveOptionsWithoutTable<Planning>): Promise<QueryResult> {
+	save(options: SaveOptionsWithoutTable<Planning>): Promise<QueryResult> {
 		return this.source.save({ table: this.table, ...options })
 	}
 
-	update(options: TUpdateOptionsWithoutTable<Planning>): Promise<QueryResult> {
+	update(options: UpdateOptionsWithoutTable<Planning>): Promise<QueryResult> {
 		return this.source.update({ table: this.table, ...options })
 	}
 
-	getMany(options?: TSelectOptionsWithoutTable<Planning>): Promise<Planning[]> {
+	getMany(options?: SelectOptionsWithoutTable<Planning>): Promise<Planning[]> {
 		return this.source.find<Planning>({ table: this.table, ...options })
 	}
 }
