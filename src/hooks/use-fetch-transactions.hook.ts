@@ -16,10 +16,16 @@ interface UseFetchTransactionsOptions {
 }
 
 export function useFetchTransactions(options: UseFetchTransactionsOptions = {}) {
-	const queryKey = useMemo(() => [UseQueryKeys.TRANSACTIONS, options], [options])
+	const { type, startDate, endDate, installmentCode, filterType = TransactionFilterType.ALL } = options
+	const startDateKey = startDate?.format("YYYY-MM-DD")
+	const endDateKey = endDate?.format("YYYY-MM-DD")
+
+	const queryKey = useMemo(
+		() => [UseQueryKeys.TRANSACTIONS, type, startDateKey, endDateKey, installmentCode, filterType],
+		[type, startDateKey, endDateKey, installmentCode, filterType]
+	)
 
 	const getFetchFn = useCallback(() => {
-		const { type, startDate, endDate, installmentCode, filterType = TransactionFilterType.ALL } = options
 		if (type !== undefined) {
 			return () => transactionsService.getByType(type)
 		}
@@ -30,6 +36,8 @@ export function useFetchTransactions(options: UseFetchTransactionsOptions = {}) 
 					return () => transactionsService.getTransactionsByDueDate(startDate, endDate)
 				case TransactionFilterType.CREATE_DATE:
 					return () => transactionsService.getTransactionByCreationDate(startDate, endDate)
+				case TransactionFilterType.PAYMENT_DATE:
+					return () => transactionsService.getTransactionsByPaymentDate(startDate, endDate)
 				default:
 					return () => transactionsService.getTransactionsByDueDateOrCreationDate(startDate, endDate)
 			}
@@ -57,12 +65,10 @@ export function useFetchTransactions(options: UseFetchTransactionsOptions = {}) 
 		}
 
 		return () => transactionsService.getAll()
-	}, [options])
+	}, [type, startDate, endDate, installmentCode, filterType])
 
-	const query = useQuery({
+	return useQuery({
 		queryKey,
 		queryFn: getFetchFn(),
 	})
-
-	return { ...query }
 }

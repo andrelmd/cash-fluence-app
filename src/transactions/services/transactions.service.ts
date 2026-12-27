@@ -1,6 +1,6 @@
 import dayjs from "dayjs"
 import { v4 as uuid } from "uuid"
-import { Between } from "../../database/operators/query-operators.helper"
+import { Between, IsNull, LessThan, LessThanOrEqual } from "../../database/operators/query-operators.helper"
 import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
 import { EntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
 import { EntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
@@ -152,7 +152,35 @@ export class TransactionsService
 		})
 	}
 
-	async getFirstYear() {
+	async getUnpaidTransactionsUntil(endDate: dayjs.Dayjs): Promise<Transaction[]> {
+		return this.getMany({
+			where: {
+				paymentDate: IsNull<Transaction>(),
+				dueDate: LessThanOrEqual<Transaction>(endDate.endOf("day")),
+			},
+			orderBy: {
+				dueDate: "asc",
+			},
+		})
+	}
+
+	async getPaidBalanceBefore(date: dayjs.Dayjs): Promise<number> {
+		const beforeStartOfDay = LessThan<Transaction>(date.startOf("day"))
+		const [income, expense] = await Promise.all([
+			this.repository.sum({
+				column: "amount",
+				where: { paymentDate: beforeStartOfDay, type: TransactionType.INCOME },
+			}),
+			this.repository.sum({
+				column: "amount",
+				where: { paymentDate: beforeStartOfDay, type: TransactionType.EXPENSE },
+			}),
+		])
+
+		return income - expense
+	}
+
+	async getFirstYear(): Promise<number | null> {
 		const firstTransaction = await this.getOne({
 			orderBy: {
 				dueDate: "asc",
@@ -160,14 +188,10 @@ export class TransactionsService
 			limit: 1,
 		})
 
-		if (!firstTransaction) {
-			throw new Error("No transactions found")
-		}
-
-		return dayjs(firstTransaction.dueDate).year()
+		return firstTransaction ? dayjs(firstTransaction.dueDate).year() : null
 	}
 
-	async getLastYear() {
+	async getLastYear(): Promise<number | null> {
 		const lastTransaction = await this.getOne({
 			orderBy: {
 				dueDate: "desc",
@@ -175,11 +199,7 @@ export class TransactionsService
 			limit: 1,
 		})
 
-		if (!lastTransaction) {
-			throw new Error("No transactions found")
-		}
-
-		return dayjs(lastTransaction.dueDate).year()
+		return lastTransaction ? dayjs(lastTransaction.dueDate).year() : null
 	}
 
 	async getByInstallmentCode(installmentCode: string) {

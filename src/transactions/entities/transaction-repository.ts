@@ -9,6 +9,7 @@ import { RepositoryUpdate } from "../../database/interfaces/repository-update.in
 import { DeleteOptionsWithoutTable } from "../../database/types/delete-options-without-table.type"
 import { SaveOptionsWithoutTable } from "../../database/types/save-options-without-table.type"
 import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
+import { SumOptionsWithoutTable } from "../../database/types/sum-options-without-table.type"
 import { UpdateOptionsWithoutTable } from "../../database/types/update-options-without-table.type"
 import { Transaction } from "./transaction.model"
 
@@ -73,6 +74,10 @@ export class TransactionRepository
 
 	delete(options: DeleteOptionsWithoutTable<Transaction>): Promise<void> {
 		return this.source.delete({ table: this.table, ...options })
+	}
+
+	async sum(options: SumOptionsWithoutTable<Transaction>): Promise<number> {
+		return this.source.sum<Transaction>({ table: this.table, ...options })
 	}
 
 	async getMany(options?: SelectOptionsWithoutTable<Transaction>): Promise<Transaction[]> {
