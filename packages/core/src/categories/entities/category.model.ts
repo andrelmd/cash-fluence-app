@@ -4,9 +4,19 @@ export class Category {
 	id?: number
 	name: string
 	color: Color
-	monthlyLimit?: number
+	monthlyLimit?: number | null
 
-	constructor({ id, name, color, monthlyLimit }: { id?: number; name: string; color: Color; monthlyLimit?: number }) {
+	constructor({
+		id,
+		name,
+		color,
+		monthlyLimit,
+	}: {
+		id?: number
+		name: string
+		color: Color
+		monthlyLimit?: number | null
+	}) {
 		this.id = id
 		this.name = name
 		this.color = color

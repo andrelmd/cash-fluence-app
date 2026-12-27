@@ -8,6 +8,15 @@ const transformAllowlist = [
 	"expo",
 	"@expo",
 	"@expo-google-fonts",
+	"expo-sqlite",
+	"expo-file-system",
+	"expo-document-picker",
+	"expo-sharing",
+	"expo-application",
+	"expo-linking",
+	"expo-router",
+	"expo-status-bar",
+	"expo-constants",
 	"react-navigation",
 	"@react-navigation",
 	"@sentry/react-native",
@@ -30,6 +39,7 @@ const transformAllowlist = [
 
 module.exports = {
 	preset: "jest-expo",
+	setupFilesAfterEnv: ["<rootDir>/src/test/setup.ts"],
 	transformIgnorePatterns: [
 		`node_modules/(?!(?:${transformAllowlist.join("|")}))`,
 		"/node_modules/react-native-reanimated/plugin/",

@@ -2,13 +2,13 @@
 
 ## Corpus Check
 
-- 322 files · ~91,868 words
+- 322 files · ~92,987 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: (none) 7, .icns 1, .ico 1)
 
 ## Summary
 
-- 2082 nodes · 5527 edges · 120 communities (89 shown, 31 thin omitted)
+- 2088 nodes · 5537 edges · 149 communities (99 shown, 50 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 107 edges (avg confidence: 0.85)
 - Token cost: 26,137 input · 1,179 output
 
@@ -21,9 +21,9 @@
 ## Community Hubs (Navigation)
 
 - Transaction
-- where-clause-builder.helper.ts
+- query-operators.helper.ts
 - transaction-form.component.tsx
-- mobile/package.json
+- dependencies
 - SqlTransactionState
 - steps
 - Button
@@ -35,13 +35,13 @@
 - ai-interface-reviewer/SKILL.md
 - flow-checker/SKILL.md
 - uxui-evaluator/SKILL.md
-- app-layout.component.tsx
+- AppPage
 - vibe-coding-advisor/SKILL.md
 - dependencies
-- ref_dayjs
+- Recurrence
 - story.mjs
 - Label
-- Button
+- controlled-color-select.component.tsx
 - devDependencies
 - create_temp_dir
 - interface-auditor/SKILL.md
@@ -50,12 +50,12 @@
 - backup.service.ts
 - migrationkind
 - SqlTransactionState
-- Button
+- pending-transactions-table.component.tsx
 - vite.config.ts
-- database.service.ts
+- DatabaseServiceImpl
 - scripts
 - transactions.service.ts
-- category.model.ts
+- Category
 - publish.yml
 - Unslop
 - Tokens
@@ -71,20 +71,21 @@
 - Evaluation Workflow
 - Generation Workflow
 - Audit Workflow
-- data-mapper.helper.ts
+- button.component.tsx
 - sql-migration-runner.helper.spec.ts
 - dropdown-menu.component.tsx
 - metro.config.js
 - createInMemoryRelationalHarness
+- cn
 - sql_transaction.rs
 - date-fns
 - recurrence-lifecycle.component.spec.tsx
 - SQLite Database
 - @radix-ui/react-progress
 - cash-fluence
-- @radix-ui/react-collapsible
+- lock-repository.ts
 - SKILL.md
-- \_layout.tsx
+- mobile/src/services/core-services-impl.ts
 - Effects
 - Visuals
 - interface
@@ -93,16 +94,17 @@
 - sync-migrations.mjs
 - scripts
 - database-settings-service-impl.ts
+- desktop/src/services/core-services-impl.ts
 - desktop/package.json
 - core/src/transactions/entities/transaction-repository.ts
 - src/index.ts
 - publish-tauri
 - snapshot.mjs
 - ref_react
-- @hookform/resolvers@^5.2.2
+- use-dashboard-data.hook.ts
 - @radix-ui/react-dropdown-menu
 - SidebarContextProps
-- @radix-ui/react-popover
+- expo-sqlite.adapter.spec.ts
 - database.rs
 - @radix-ui/react-tabs
 - Cash Fluence
@@ -111,27 +113,53 @@
 - SqliteAdapter
 - core/package.json
 - 🛠️ Desenvolvimento (Como Compilar da Fonte)
-- @radix-ui/react-switch
-- tailwindcss@^4.1.17
-- react-hook-form@^7.66.0
+- chart.component.tsx
+- ExpoSqliteAdapter
+- ref_dayjs
 - @tanstack/react-query@^5.90.5
 - ResizeObserverMock
 - @radix-ui/react-label
-- @tauri-apps/plugin-process
+- DatabaseSettingsServiceImpl
 - @tauri-apps/plugin-opener@^2
 - global.d.ts
 - zod@^4.1.12
+- sheet.component.tsx
+- toSqliteNamedParameters
 - desktop/src-tauri/tauri.conf.json
+- BackupService
 - devDependencies
 - App.tsx
+- DatabaseSettingsService
 - desktop/components.json
-- MutationResult
+- Planning
+- expo-linking@~58.0.18
+- calendar.component.tsx
+- .exportJson
+- clsx
 - eslint.config.mjs
+- next-themes
 - scripts
+- @radix-ui/react-dialog
 - desktop/src-tauri/capabilities/default.json
+- @radix-ui/react-toggle
 - lint-staged
 - cmdk
-- @radix-ui/react-separator
+- react@19.3.0
+- react-day-picker
+- dayjs@^1.11.18
+- expo-document-picker@~58.0.5
+- expo-file-system@~58.0.18
+- expo-sharing@~58.0.25
+- expo-status-bar
+- @hookform/resolvers@^5.2.2
+- lucide-react-native@^1.96.0
+- react-native-css@4.0.0-rc.1
+- react-native-gifted-charts@^1.4.83
+- react-native-reanimated@4.7.1
+- react-native-screens@~4.31.0
+- react-native-svg@15.16.0
+- @tanstack/react-query@^5.90.5
+- zod@^4.1.12
 
 ## God Nodes (most connected - your core abstractions)
 
@@ -148,43 +176,43 @@
 
 ## Surprising Connections (you probably didn't know these)
 
-- `RecurrenceCardProps` --references--> `Recurrence` [EXTRACTED]
-  apps/desktop/src/recurrences/components/recurrence-card.component.tsx → packages/core/src/recurrences/entities/recurrence.model.ts
-- `RecurrenceFormProps` --references--> `Recurrence` [EXTRACTED]
-  apps/desktop/src/recurrences/components/recurrence-form.component.tsx → packages/core/src/recurrences/entities/recurrence.model.ts
-- `PlanningCardProps` --references--> `Planning` [EXTRACTED]
-  apps/desktop/src/plannings/components/planning-card.component.tsx → packages/core/src/plannings/entities/planning.model.ts
-- `PlanningFormProps` --references--> `Planning` [EXTRACTED]
-  apps/desktop/src/plannings/components/planning-form.component.tsx → packages/core/src/plannings/entities/planning.model.ts
 - `CategoryCardProps` --references--> `Category` [EXTRACTED]
   apps/desktop/src/categories/components/category-card.component.tsx → packages/core/src/categories/entities/category.model.ts
+- `CategoryFormProps` --references--> `Category` [EXTRACTED]
+  apps/desktop/src/categories/components/category-form.component.tsx → packages/core/src/categories/entities/category.model.ts
+- `RecurrenceCardProps` --references--> `Recurrence` [EXTRACTED]
+  apps/desktop/src/recurrences/components/recurrence-card.component.tsx → packages/core/src/recurrences/entities/recurrence.model.ts
+- `handleOnsubmit()` --calls--> `Recurrence` [EXTRACTED]
+  apps/desktop/src/recurrences/components/recurrence-form.component.tsx → packages/core/src/recurrences/entities/recurrence.model.ts
+- `RecurrenceFormProps` --references--> `Recurrence` [EXTRACTED]
+  apps/desktop/src/recurrences/components/recurrence-form.component.tsx → packages/core/src/recurrences/entities/recurrence.model.ts
 
 ## Import Cycles
 
 - 2-file cycle: `packages/core/src/backup/services/backup.service.ts -> packages/core/src/services/core-services.interface.ts -> packages/core/src/backup/services/backup.service.ts`
 - 2-file cycle: `packages/core/src/recurrences/services/recurrence-processor.service.ts -> packages/core/src/services/core-services.interface.ts -> packages/core/src/recurrences/services/recurrence-processor.service.ts`
 
-## Communities (120 total, 31 thin omitted)
+## Communities (149 total, 50 thin omitted)
 
 ### Community 0 - "Transaction"
 
 Cohesion: 0.20
-Nodes (4): TransactionFormProps, Between(), Transaction, TransactionsService
+Nodes (6): TransactionFormProps, Between(), BalanceSeriesInput, transaction(), Transaction, TransactionsService
 
-### Community 1 - "where-clause-builder.helper.ts"
+### Community 1 - "query-operators.helper.ts"
 
-Cohesion: 0.11
-Nodes (19): SqlOperators, BETWEEN, GREATER_THAN, GREATER_THAN_OR_EQUAL, IS_NULL, LESS_THAN, LESS_THAN_OR_EQUAL, LIKE (+11 more)
+Cohesion: 0.12
+Nodes (17): SqlOperators, BETWEEN, GREATER_THAN, GREATER_THAN_OR_EQUAL, IS_NULL, LESS_THAN, LESS_THAN_OR_EQUAL, LIKE (+9 more)
 
 ### Community 2 - "transaction-form.component.tsx"
 
 Cohesion: 0.07
-Nodes (59): CategoryForm(), formSchema, SchemaInput, SchemaOutput, Collapsible(), CollapsibleContent(), ControlledSelect(), Dialog() (+51 more)
+Nodes (61): CategoryForm(), formSchema, SchemaInput, SchemaOutput, Button(), Collapsible(), CollapsibleContent(), CommandDialog() (+53 more)
 
-### Community 3 - "mobile/package.json"
+### Community 3 - "dependencies"
 
-Cohesion: 0.05
-Nodes (57): dependencies, @cash-fluence/core@\*, dayjs@^1.11.18, expo-application@~58.1.2, expo-constants@~58.0.16, expo-document-picker@~58.0.5, expo-file-system@~58.0.18, expo-font@~58.0.12 (+49 more)
+Cohesion: 0.08
+Nodes (25): dependencies, @cash-fluence/core@\*, expo-application@~58.1.2, expo-constants@~58.0.16, expo-crypto@~58.0.9, expo-font@~58.0.12, expo-router@~58.1.2, react@19.3.0 (+17 more)
 
 ### Community 4 - "SqlTransactionState"
 
@@ -198,33 +226,33 @@ Nodes (10): GITHUB_TOKEN, TAURI_SIGNING_PRIVATE_KEY, TAURI_SIGNING_PRIVATE_KEY_P
 
 ### Community 6 - "Button"
 
-Cohesion: 0.19
-Nodes (18): ControlledSelectProps, DateFilter(), Select(), SelectContent(), SelectItem(), SelectLabel(), SelectScrollDownButton(), SelectScrollUpButton() (+10 more)
+Cohesion: 0.23
+Nodes (16): ControlledSelectProps, DateFilter(), Select(), SelectContent(), SelectItem(), SelectScrollDownButton(), SelectScrollUpButton(), SelectTrigger() (+8 more)
 
 ### Community 7 - "expo-sqlite.adapter.ts"
 
-Cohesion: 0.05
-Nodes (7): expo-sqlite@~58.0.20, ExpoSqliteAdapter, mockOpenDatabaseAsync, MockSqliteHandle, SqliteQueryHandle, toSqliteNamedParameters(), expo-sqlite
+Cohesion: 0.11
+Nodes (3): expo-sqlite@~58.0.20, SqliteQueryHandle, expo-sqlite
 
 ### Community 8 - "use-dashboard-data.hook.ts"
 
-Cohesion: 0.11
-Nodes (28): Categories(), CardList(), CardListProps, Toggle(), toggleVariants, ToggleGroup(), ToggleGroupContext, ToggleGroupItem() (+20 more)
+Cohesion: 0.12
+Nodes (26): Categories(), categories, mockCoreServices, mocks, renderCategories(), AppLayout(), CardList(), CardListProps (+18 more)
 
 ### Community 9 - "cn"
 
-Cohesion: 0.10
-Nodes (42): AppSidebar(), FieldSeparator(), Input(), Separator(), Sheet(), SheetContent(), SheetDescription(), SheetFooter() (+34 more)
+Cohesion: 0.11
+Nodes (29): AppSidebar(), mocks, Input(), SidebarContent(), SidebarContext, SidebarFooter(), SidebarGroup(), SidebarGroupAction() (+21 more)
 
 ### Community 10 - "TransactionType"
 
-Cohesion: 0.08
-Nodes (27): buildSpentByCategoryMap(), ExampleEntity, BalanceSummary, calculateBalanceSummary(), emptyValues(), paid(), unpaid(), addToActivity() (+19 more)
+Cohesion: 0.11
+Nodes (17): BalanceSummary, calculateBalanceSummary(), emptyValues(), paid(), unpaid(), categories, expense(), accumulateBuckets() (+9 more)
 
 ### Community 11 - "DatabaseExecutor"
 
-Cohesion: 0.29
-Nodes (5): DatabaseExecutor, TransactionRunner, UnitOfWork, DatabaseUnitOfWork, BackupTransactionalScope
+Cohesion: 0.25
+Nodes (4): DatabaseExecutor, TransactionRunner, DatabaseUnitOfWork, SumOptionsWithoutTable
 
 ### Community 12 - "ai-interface-reviewer/SKILL.md"
 
@@ -241,10 +269,10 @@ Nodes (9): Checklist Structure, Completion Criteria, Edge Cases, Example 1: Onbo
 Cohesion: 0.22
 Nodes (8): Completion Criteria, Edge Cases, Example 1: Dashboard with Overload Issues, Example 2: Minimal Input, Examples, Framework Structure, Severity Guidelines, What This Skill Does
 
-### Community 15 - "app-layout.component.tsx"
+### Community 15 - "AppPage"
 
-Cohesion: 0.14
-Nodes (18): AppLayout(), AppPage, CATEGORIES, DASHBOARD, PLANNINGS, RECURRENCES, SETTINGS, TRANSACTIONS (+10 more)
+Cohesion: 0.23
+Nodes (10): AppPage, CATEGORIES, DASHBOARD, PLANNINGS, RECURRENCES, SETTINGS, TRANSACTIONS, appPages (+2 more)
 
 ### Community 16 - "vibe-coding-advisor/SKILL.md"
 
@@ -254,12 +282,12 @@ Nodes (8): Completion Criteria, Component Type Registry, Edge Cases, Example 1: 
 ### Community 17 - "dependencies"
 
 Cohesion: 0.07
-Nodes (27): dependencies, class-variance-authority@^0.7.1, clsx@^2.1.1, dayjs@^1.11.18, framer-motion@^12.23.26, lucide-react@^0.552.0, next-themes@^0.4.6, @radix-ui/react-select@^2.2.6 (+19 more)
+Nodes (28): dependencies, @cash-fluence/core@\*, class-variance-authority@^0.7.1, framer-motion@^12.23.26, lucide-react@^0.552.0, @radix-ui/react-collapsible@^1.1.12, @radix-ui/react-popover@^1.1.15, @radix-ui/react-select@^2.2.6 (+20 more)
 
-### Community 18 - "ref_dayjs"
+### Community 18 - "Recurrence"
 
-Cohesion: 0.12
-Nodes (10): EntityServiceGetOne, Recurrence, getDueOccurrences(), getNextExecutionDate(), getOccurrenceDueDate(), RecurrenceSchedule, createRecurrence(), today (+2 more)
+Cohesion: 0.17
+Nodes (5): RecurrenceCardProps, RecurrenceFormProps, Recurrence, createRecurrence(), RecurrencesService
 
 ### Community 19 - "story.mjs"
 
@@ -268,18 +296,18 @@ Nodes (25): args, chrome, file, frame, frames, [frameX, frameY, frameWidth], htm
 
 ### Community 20 - "Label"
 
-Cohesion: 0.39
-Nodes (5): Label(), LabelledSwitch(), LabelledSwitchProps, Switch(), UpdateNotification()
+Cohesion: 0.21
+Nodes (9): Label(), LabelledSwitch(), LabelledSwitchProps, MultiSelectCategoriesProps, Progress(), ProgressProps, Switch(), UpdateNotification() (+1 more)
 
-### Community 21 - "Button"
+### Community 21 - "controlled-color-select.component.tsx"
 
-Cohesion: 0.22
-Nodes (10): Button(), buttonVariants, Calendar(), CalendarDayButton(), ColorButton(), colorButtonVariants, colorHover, amountVariants (+2 more)
+Cohesion: 0.27
+Nodes (9): ColorButton(), colorButtonVariants, colorHover, ControlledColorSelect(), ControlledColorSelectProps, Field(), FieldError(), FieldLabel() (+1 more)
 
 ### Community 22 - "devDependencies"
 
-Cohesion: 0.11
-Nodes (19): devDependencies, eslint-config-expo@~58.0.4, expo-doctor@^1.21.9, jest@^30.0.0, jest-expo@~58.0.18, tailwindcss@^4.1.17, test-renderer@^1.0.0, @types/jest@^30.0.0 (+11 more)
+Cohesion: 0.12
+Nodes (23): devDependencies, eslint-config-expo@~58.0.4, expo-doctor@^1.21.9, jest@^30.0.0, jest-expo@~58.0.18, tailwindcss@^4.1.17, test-renderer@^1.0.0, @types/jest@^30.0.0 (+15 more)
 
 ### Community 23 - "create_temp_dir"
 
@@ -298,13 +326,13 @@ Nodes (32): devDependencies, @commitlint/cli@^21.3.0, @commitlint/config-convent
 
 ### Community 26 - "field.component.tsx"
 
-Cohesion: 0.09
-Nodes (34): Command(), CommandDialog(), CommandEmpty(), CommandGroup(), CommandInput(), CommandItem(), CommandList(), CommandSeparator() (+26 more)
+Cohesion: 0.16
+Nodes (20): Command(), CommandEmpty(), CommandGroup(), CommandInput(), CommandItem(), CommandList(), CommandSeparator(), CommandShortcut() (+12 more)
 
 ### Community 27 - "backup.service.ts"
 
-Cohesion: 0.10
-Nodes (21): ColorButtonProps, ColorCircleProps, BackupPayload, BackupPayloadSchema, CategoryBackupSchema, collectUniqueIds(), PlanningBackupSchema, RecurrenceBackupSchema (+13 more)
+Cohesion: 0.12
+Nodes (18): ColorButtonProps, ColorCircleProps, BackupPayloadSchema, CategoryBackupSchema, collectUniqueIds(), PlanningBackupSchema, RecurrenceBackupSchema, RecurrenceCategoryBackupSchema (+10 more)
 
 ### Community 28 - "migrationkind"
 
@@ -316,20 +344,15 @@ Nodes (4): execute_migration(), execute_migration(), execute_migration(), execut
 Cohesion: 0.19
 Nodes (11): bind_json_values(), commit_sql_transaction(), execute_in_transaction(), get_transaction_handle(), remove_transaction_handle(), rollback_sql_transaction(), select_in_transaction(), SqlTransactionState (+3 more)
 
-### Community 30 - "Button"
+### Community 30 - "pending-transactions-table.component.tsx"
 
-Cohesion: 0.06
-Nodes (75): CategoryCard, Badge(), badgeVariants, Card(), CardAction(), CardContent(), CardDescription(), CardFooter() (+67 more)
+Cohesion: 0.16
+Nodes (34): Card(), CardAction(), CardContent(), CardDescription(), CardHeader(), CardTitle(), Skeleton(), Table() (+26 more)
 
 ### Community 31 - "vite.config.ts"
 
 Cohesion: 0.25
 Nodes (6): @tailwindcss/vite@^4.1.17, vite@^7.0.4, @vitejs/plugin-react@^4.6.0, @tailwindcss/vite, vite, @vitejs/plugin-react
-
-### Community 32 - "database.service.ts"
-
-Cohesion: 0.17
-Nodes (4): DatabaseAdapter, DatabaseService, SelectOptions, DatabaseServiceImpl
 
 ### Community 33 - "scripts"
 
@@ -338,13 +361,13 @@ Nodes (15): scripts, build:desktop, bump:version, check:migrations, check:releas
 
 ### Community 34 - "transactions.service.ts"
 
-Cohesion: 0.13
-Nodes (10): LockEntity, ExampleEntity, OperatorEntity, IsNull(), LessThan(), LessThanOrEqual(), EntityServiceDelete, EntityServiceGetAll (+2 more)
+Cohesion: 0.19
+Nodes (7): EntityServiceDelete, EntityServiceGetAll, EntityServiceGetMany, EntityServiceGetOne, EntityServiceSave, EntityServiceUpdate, IdGenerator
 
-### Community 35 - "category.model.ts"
+### Community 35 - "Category"
 
-Cohesion: 0.53
-Nodes (3): filterCategories(), normalize(), categories
+Cohesion: 0.10
+Nodes (17): CategoryCardProps, CategoryFormProps, CategoryExpenseCardProps, CategoryExpenseRowProps, PendingTransactionsTableProps, Category, buildSpentByCategoryMap(), filterCategories() (+9 more)
 
 ### Community 36 - "publish.yml"
 
@@ -378,8 +401,8 @@ Nodes (7): Evaluation Workflow, Step 1: Classify the Interface, Step 2: Select R
 
 ### Community 42 - "database-gate.component.tsx"
 
-Cohesion: 0.14
-Nodes (14): Spinner(), DatabaseGate(), handleResetToDefault(), DatabaseGateProps, DatabaseGateStatus, customInfo, defaultInfo, mockCoreServices (+6 more)
+Cohesion: 0.21
+Nodes (9): Spinner(), DatabaseGate(), handleResetToDefault(), DatabaseGateProps, DatabaseGateStatus, handleConfirmImport(), handleExportBackup(), databaseSettingsService (+1 more)
 
 ### Community 43 - "Signs of slop"
 
@@ -388,8 +411,8 @@ Nodes (12): Components, Copy, Icons, Landing pages and heroes, Motion, Right to 
 
 ### Community 44 - "create-core-services.helper.ts"
 
-Cohesion: 0.13
-Nodes (13): CategoryRepository, CategoryService, RepositoryUpsert, UpsertOptionsWithoutTable, Lock, LockRepository, LockService, Logger (+5 more)
+Cohesion: 0.16
+Nodes (13): CategoryService, DatabaseAdapter, DatabaseService, LockService, Logger, PlanningsService, CoreServicesProviderProps, RecurrenceProcessor (+5 more)
 
 ### Community 45 - "Audit Workflow"
 
@@ -398,8 +421,8 @@ Nodes (7): Audit Workflow, Step 1: Extract Signals from Description, Step 2: Map
 
 ### Community 46 - "QueryBuilder"
 
-Cohesion: 0.16
-Nodes (5): DataMapper, QueryBuilder, assertSqlIdentifier(), WhereClauseBuilder, BuiltQuery
+Cohesion: 0.10
+Nodes (14): DataMapper, QueryBuilder, assertSqlIdentifier(), COMPARISON_OPERATORS, CompiledCondition, ParameterState, WhereClauseBuilder, BuiltQuery (+6 more)
 
 ### Community 47 - "Smell Taxonomy"
 
@@ -421,6 +444,11 @@ Nodes (7): Generation Workflow, Step 1: Identify Component Type, Step 2: Extract
 Cohesion: 0.33
 Nodes (6): Audit Workflow, Step 1: Identify the Flow Type, Step 2: Fetch Flow Data (if API key is set), Step 3: Run Preflight, Step 4: Run Postflight, Step 5: Output JSON
 
+### Community 51 - "button.component.tsx"
+
+Cohesion: 0.14
+Nodes (17): CategoryCard, Badge(), badgeVariants, ColorCircle(), colorCircleVariants, colorVariants, CategoryExpenseRow(), getProgressClassName() (+9 more)
+
 ### Community 52 - "sql-migration-runner.helper.spec.ts"
 
 Cohesion: 0.18
@@ -441,6 +469,11 @@ Nodes (10): config, { getDefaultConfig }, path, singletonPackages, { withNativew
 Cohesion: 0.19
 Nodes (5): createInMemoryRelationalHarness(), assertForeignKeysOnDelete(), assertForeignKeysOnInsert(), createExecutorFor(), toRawPersistenceRow()
 
+### Community 56 - "cn"
+
+Cohesion: 0.14
+Nodes (21): CardFooter(), FieldDescription(), FieldGroup(), FieldLegend(), FieldSeparator(), FieldSet(), FieldTitle(), fieldVariants (+13 more)
+
 ### Community 57 - "sql_transaction.rs"
 
 Cohesion: 0.09
@@ -448,13 +481,18 @@ Nodes (4): next_tx_id(), sqlite_value_to_json(), TEST_DIR_COUNTER, TX_COUNTER
 
 ### Community 59 - "recurrence-lifecycle.component.spec.tsx"
 
-Cohesion: 0.11
-Nodes (17): HomeScreen(), react-native@0.88.2, @testing-library/react-native@^14.1.1, mockClose, mockCoreServices, mockInit, mockLoggerError, renderGate() (+9 more)
+Cohesion: 0.08
+Nodes (23): HomeScreen(), queryClient, RootLayout(), react-native@0.88.2, @testing-library/react-native@^14.1.1, DatabaseGate(), DatabaseGateProps, DatabaseGateStatus (+15 more)
 
-### Community 65 - "\_layout.tsx"
+### Community 63 - "lock-repository.ts"
 
-Cohesion: 0.09
-Nodes (15): queryClient, RootLayout(), expo-crypto@~58.0.9, expo-router@~58.1.2, expo-status-bar@~58.0.6, DatabaseGate(), DatabaseGateProps, DatabaseGateStatus (+7 more)
+Cohesion: 0.17
+Nodes (5): RepositoryUpsert, DeleteOptionsWithoutTable, UpsertOptionsWithoutTable, Lock, LockRepository
+
+### Community 65 - "mobile/src/services/core-services-impl.ts"
+
+Cohesion: 0.29
+Nodes (3): coreServices, expoSqliteAdapter, mobileLogger
 
 ### Community 66 - "Effects"
 
@@ -479,7 +517,7 @@ Nodes (5): Copy, Fonts, Korean, Japanese and Chinese, Line breaking, Type
 ### Community 70 - "categories.page.spec.tsx"
 
 Cohesion: 0.10
-Nodes (17): @testing-library/user-event@^14.6.15, categories, mockCoreServices, mocks, renderCategories(), mockCoreServices, mocks, renderAppVersionCard() (+9 more)
+Nodes (17): @testing-library/user-event@^14.6.15, mockCoreServices, pending, renderDashboard(), customInfo, defaultInfo, mockCoreServices, mocks (+9 more)
 
 ### Community 71 - "sync-migrations.mjs"
 
@@ -491,25 +529,30 @@ Nodes (9): formatMigrationEntry(), generateFileContent(), main(), measureVisualW
 Cohesion: 0.40
 Nodes (5): scripts, android, start, test, typecheck
 
-### Community 74 - "database-settings-service-impl.ts"
+### Community 73 - "database-settings-service-impl.ts"
 
-Cohesion: 0.06
-Nodes (20): DatabaseGateErrorProps, DatabaseInfo, TauriLoggerAdapter, coreServices, sqliteAdapter, tauriLogger, DatabaseMoveDestination, BackupExportResult (+12 more)
+Cohesion: 0.17
+Nodes (7): DatabaseGateErrorProps, DatabaseInfo, DatabaseMoveDestination, BackupImportResult, databaseInfo, mocks, BackupImportSummary
+
+### Community 74 - "desktop/src/services/core-services-impl.ts"
+
+Cohesion: 0.16
+Nodes (10): @tauri-apps/api@^2, TauriLoggerAdapter, coreServices, sqliteAdapter, tauriLogger, ConsoleLoggerAdapter, LoggerAdapter, LogLevel (+2 more)
 
 ### Community 75 - "desktop/package.json"
 
 Cohesion: 0.11
-Nodes (18): @cash-fluence/core@\*, @radix-ui/react-dialog@^1.1.15, @radix-ui/react-toggle-group@^1.1.11, @radix-ui/react-tooltip@^1.2.8, react-day-picker@^9.11.1, tailwind-merge@^3.3.1, @tauri-apps/plugin-updater@^2.9.0, @cash-fluence/core (+10 more)
+Nodes (18): dayjs@^1.11.18, @hookform/resolvers@^5.2.2, @radix-ui/react-separator@^1.1.8, @radix-ui/react-tooltip@^1.2.8, tailwind-merge@^3.3.1, @tauri-apps/plugin-dialog@^2.9.0, @tauri-apps/plugin-sql@^2.3.0, dayjs (+10 more)
 
 ### Community 76 - "core/src/transactions/entities/transaction-repository.ts"
 
-Cohesion: 0.20
-Nodes (14): RepositoryDelete, RepositoryGetMany, RepositoryGetOne, RepositorySave, RepositoryUpdate, DeleteOptionsWithoutTable, SaveOptionsWithoutTable, SelectOptionsWithoutTable (+6 more)
+Cohesion: 0.16
+Nodes (15): CategoryRepository, MutationResult, RepositoryDelete, RepositoryGetMany, RepositoryGetOne, RepositorySave, RepositoryUpdate, SaveOptionsWithoutTable (+7 more)
 
 ### Community 77 - "src/index.ts"
 
-Cohesion: 0.10
-Nodes (17): RawRow, Tables, CATEGORIES, LOCKS, PLANNINGS, RECURRENCE_CATEGORIES, RECURRENCES, TRANSACTION_CATEGORIES (+9 more)
+Cohesion: 0.14
+Nodes (19): RawRow, Tables, CATEGORIES, LOCKS, PLANNINGS, RECURRENCE_CATEGORIES, RECURRENCES, TRANSACTION_CATEGORIES (+11 more)
 
 ### Community 78 - "publish-tauri"
 
@@ -523,8 +566,13 @@ Nodes (11): args, chrome, onDisk, positionals, config, [major = 0, minor = 0, pa
 
 ### Community 80 - "ref_react"
 
-Cohesion: 0.17
-Nodes (22): UseQueryKeys, CATEGORIES, FIRST_YEAR_TRANSACTION, LAST_YEAR_TRANSACTION, PLANNINGS, RECURRENCES, TRANSACTIONS, CoreServicesContext (+14 more)
+Cohesion: 0.16
+Nodes (21): UseQueryKeys, CATEGORIES, FIRST_YEAR_TRANSACTION, LAST_YEAR_TRANSACTION, PLANNINGS, RECURRENCES, TRANSACTIONS, CoreServicesContext (+13 more)
+
+### Community 81 - "use-dashboard-data.hook.ts"
+
+Cohesion: 0.13
+Nodes (13): TransactionCardProps, PeriodFilterContext, PeriodFilterContextData, EMPTY_CATEGORIES, EMPTY_PLANNINGS, EMPTY_TRANSACTIONS, UseFetchTransactionsOptions, useFetchUnpaidTransactions() (+5 more)
 
 ### Community 85 - "database.rs"
 
@@ -561,15 +609,35 @@ Nodes (34): dependencies, dayjs@^1.11.18, zod@^4.1.12, devDependencies, jsdom@^3
 Cohesion: 0.33
 Nodes (6): Como rodar, 🛠️ Desenvolvimento (Como Compilar da Fonte), Estrutura do projeto, Pré-requisitos, Scripts disponíveis, Testes
 
+### Community 93 - "chart.component.tsx"
+
+Cohesion: 0.22
+Nodes (12): ChartConfig, ChartContainer(), ChartContext, ChartContextProps, ChartLegendContent(), ChartStyle(), ChartTooltipContent(), getPayloadConfigFromPayload() (+4 more)
+
+### Community 95 - "ref_dayjs"
+
+Cohesion: 0.32
+Nodes (6): UnitOfWork, getDueOccurrences(), getNextExecutionDate(), getOccurrenceDueDate(), RecurrenceSchedule, today
+
 ### Community 97 - "ResizeObserverMock"
 
 Cohesion: 0.29
 Nodes (3): @testing-library/jest-dom@^8.0.0, ResizeObserverMock, @testing-library/jest-dom
 
+### Community 103 - "sheet.component.tsx"
+
+Cohesion: 0.26
+Nodes (9): Sheet(), SheetContent(), SheetDescription(), SheetFooter(), SheetHeader(), SheetOverlay(), SheetPortal(), SheetTitle() (+1 more)
+
 ### Community 105 - "desktop/src-tauri/tauri.conf.json"
 
 Cohesion: 0.07
 Nodes (26): app, security, windows, build, beforeBuildCommand, beforeDevCommand, devUrl, frontendDist (+18 more)
+
+### Community 106 - "BackupService"
+
+Cohesion: 0.31
+Nodes (3): BackupPayload, BackupService, chunkValues()
 
 ### Community 107 - "devDependencies"
 
@@ -578,18 +646,28 @@ Nodes (21): devDependencies, baseline-browser-mapping@^2.11.46, jsdom@^31.3.0, @
 
 ### Community 108 - "App.tsx"
 
-Cohesion: 0.13
-Nodes (14): App(), queryClient, UpdateChecker(), UpdaterContext, UpdaterContextData, UpdaterProvider(), useUpdater(), RecurrenceProcessor() (+6 more)
+Cohesion: 0.14
+Nodes (13): App(), queryClient, UpdateChecker(), UpdaterContext, UpdaterContextData, UpdaterProvider(), useUpdater(), RecurrenceProcessor() (+5 more)
 
 ### Community 110 - "desktop/components.json"
 
 Cohesion: 0.11
 Nodes (18): aliases, components, hooks, lib, ui, utils, iconLibrary, registries (+10 more)
 
-### Community 111 - "MutationResult"
+### Community 111 - "Planning"
 
-Cohesion: 0.10
-Nodes (8): CategoryCardProps, CategoryFormProps, PendingTransactionsTableProps, Category, MutationResult, EntityServiceGetMany, Planning, PlanningsService
+Cohesion: 0.19
+Nodes (3): PlanningCardProps, PlanningFormProps, Planning
+
+### Community 112 - "expo-linking@~58.0.18"
+
+Cohesion: 0.20
+Nodes (6): expo-linking@~58.0.18, react-dom@19.3.0, @react-native-community/datetimepicker@9.2.1, react-dom, expo-linking, @react-native-community/datetimepicker
+
+### Community 114 - "calendar.component.tsx"
+
+Cohesion: 0.83
+Nodes (3): buttonVariants, Calendar(), CalendarDayButton()
 
 ### Community 118 - "eslint.config.mjs"
 
@@ -613,25 +691,25 @@ Nodes (3): lint-staged, _.{json,css,md}, _.{ts,tsx,js,mjs}
 
 ## Knowledge Gaps
 
-- **35 isolated node(s):** `EXPENSE`, `INCOME`, `CATEGORIES`, `DASHBOARD`, `PLANNINGS` (+30 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 674 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **31 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **35 isolated node(s):** `BETWEEN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL`, `IS_NULL`, `LESS_THAN` (+30 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 678 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **50 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cn()` connect `cn` to `transaction-form.component.tsx`, `Button`, `use-dashboard-data.hook.ts`, `database-gate.component.tsx`, `app-layout.component.tsx`, `Label`, `Button`, `dropdown-menu.component.tsx`, `field.component.tsx`, `Button`?**
-  _High betweenness centrality (0.042) - this node is a cross-community bridge._
-- **What connects `EXPENSE`, `INCOME`, `CATEGORIES` to the rest of the system?**
+- **Why does `react-native` connect `recurrence-lifecycle.component.spec.tsx` to `devDependencies`?**
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **What connects `BETWEEN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL` to the rest of the system?**
   _35 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `where-clause-builder.helper.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
-- **Why does `react-native` connect `recurrence-lifecycle.component.spec.tsx` to `ref_react`, `_layout.tsx`, `mobile/package.json`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+- **Should `query-operators.helper.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.12318840579710146 - nodes in this community are weakly interconnected._
+- **Why does `cn()` connect `cn` to `transaction-form.component.tsx`, `Button`, `sheet.component.tsx`, `use-dashboard-data.hook.ts`, `cn`, `database-gate.component.tsx`, `calendar.component.tsx`, `button.component.tsx`, `Label`, `controlled-color-select.component.tsx`, `dropdown-menu.component.tsx`, `field.component.tsx`, `chart.component.tsx`, `pending-transactions-table.component.tsx`?**
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **Should `transaction-form.component.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.06654622101776574 - nodes in this community are weakly interconnected._
-- **Why does `Transaction` connect `Transaction` to `transaction-form.component.tsx`, `transactions.service.ts`, `categories.page.spec.tsx`, `use-dashboard-data.hook.ts`, `TransactionType`, `create-core-services.helper.ts`, `core/src/transactions/entities/transaction-repository.ts`, `src/index.ts`, `MutationResult`, `ref_react`, `ref_dayjs`, `Button`?**
-  _High betweenness centrality (0.029) - this node is a cross-community bridge._
-- **Should `mobile/package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.05021173623714459 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06923282544774124 - nodes in this community are weakly interconnected._
+- **Why does `TransactionType` connect `TransactionType` to `Transaction`, `query-operators.helper.ts`, `transaction-form.component.tsx`, `Category`, `transactions.service.ts`, `categories.page.spec.tsx`, `use-dashboard-data.hook.ts`, `create-core-services.helper.ts`, `src/index.ts`, `ref_react`, `use-dashboard-data.hook.ts`, `Recurrence`, `button.component.tsx`, `backup.service.ts`, `pending-transactions-table.component.tsx`, `ref_dayjs`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **Should `dependencies` be split into smaller, more focused modules?**
+  _Cohesion score 0.08 - nodes in this community are weakly interconnected._

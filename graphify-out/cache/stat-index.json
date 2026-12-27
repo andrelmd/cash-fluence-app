@@ -452,13 +452,13 @@
 		"word_count": 159
 	},
 	"packages/core/src/categories/entities/category.model.ts": {
-		"size": 350,
-		"mtime_ns": 1798386258195731463,
-		"indexed_at_ns": 1798386432195242687,
+		"size": 380,
+		"mtime_ns": 1798404012097324416,
+		"indexed_at_ns": 1798405606141147975,
 		"hashes": {
-			"packages/core/src/categories/entities/category.model.ts": "2c5e00705ad31af173750f9a56987f9298dd028a1ca055b66fadc1efd45ea9ac"
+			"packages/core/src/categories/entities/category.model.ts": "45ef92e279263077a2518592d51642d4f0526c8ac8fd4613f9e53139f2c517f7"
 		},
-		"word_count": 49
+		"word_count": 53
 	},
 	"packages/core/src/categories/helpers/build-spent-by-category-map.helper.spec.ts": {
 		"size": 1177,
@@ -2731,25 +2731,18 @@
 		"word_count": 121
 	},
 	"apps/mobile/app/_layout.tsx": {
-		"size": 1135,
-		"mtime_ns": 1798388459807437773,
-		"indexed_at_ns": 1798388530483160763,
-		"hashes": { "apps/mobile/app/_layout.tsx": "a45a39e08f16b3717f0e32c280ec6f148d67ff030deec6416bbce889711b0ffb" },
-		"word_count": 101
-	},
-	"apps/mobile/app/index.tsx": {
-		"size": 379,
-		"mtime_ns": 1798387986148828370,
-		"indexed_at_ns": 1798388325538416551,
-		"hashes": { "apps/mobile/app/index.tsx": "f9423bcf714c9340236c48dcd3db4d78390d288a808b9f18350e9cb42985a49f" },
-		"word_count": 41
+		"size": 2369,
+		"mtime_ns": 1798403856282985839,
+		"indexed_at_ns": 1798405606112225930,
+		"hashes": { "apps/mobile/app/_layout.tsx": "4b2ed2a17c5fa2ac9e77b665150e3e5ba5fefe63c70c778172c6b748a756d092" },
+		"word_count": 209
 	},
 	"apps/mobile/global.css": {
-		"size": 51,
-		"mtime_ns": 1798387986113827444,
-		"indexed_at_ns": 1798388325538887325,
-		"hashes": { "apps/mobile/global.css": "0f72f198f21a7f5c2d4bc5d6dc553a4eff9f5ecc7681a55cb927d67369311e11" },
-		"word_count": 4
+		"size": 1724,
+		"mtime_ns": 1798403630574582259,
+		"indexed_at_ns": 1798405606112986695,
+		"hashes": { "apps/mobile/global.css": "b133ff82c119e1f815bcaf2d625df6c7eb167e4680ea5bbb2fb659f4dfb85c16" },
+		"word_count": 127
 	},
 	"apps/mobile/global.d.ts": {
 		"size": 26,
@@ -2759,11 +2752,11 @@
 		"word_count": 4
 	},
 	"apps/mobile/jest.config.js": {
-		"size": 1136,
-		"mtime_ns": 1798387986133827973,
-		"indexed_at_ns": 1798388325539225597,
-		"hashes": { "apps/mobile/jest.config.js": "e7e0aa331e2d1ec14373dc5d21656d117f473b88e800edb8746c45dfac32476d" },
-		"word_count": 59
+		"size": 1362,
+		"mtime_ns": 1798403630561581885,
+		"indexed_at_ns": 1798405606113350295,
+		"hashes": { "apps/mobile/jest.config.js": "0c2a59c8fb57840e0d4d3ae05d3e9f20f80b463b5b468b3e929cdf484bff865f" },
+		"word_count": 70
 	},
 	"apps/mobile/metro.config.js": {
 		"size": 1462,
@@ -2782,20 +2775,20 @@
 		"word_count": 4
 	},
 	"apps/mobile/package.json": {
-		"size": 1652,
-		"mtime_ns": 1798388140123912683,
-		"indexed_at_ns": 1798388325539726949,
-		"hashes": { "apps/mobile/package.json": "0a93e5e6baf3f9dd353407cd8f2325e82f948307e3b905b699b3a3f2e3036c1b" },
-		"word_count": 116
+		"size": 1688,
+		"mtime_ns": 1798405414430230596,
+		"indexed_at_ns": 1798405606113792805,
+		"hashes": { "apps/mobile/package.json": "edbd8b22c7a3fdabf836b7b441b1d3fe4d17e32c81e0f83b1de0040c9e876b7a" },
+		"word_count": 118
 	},
 	"apps/mobile/src/smoke.spec.tsx": {
-		"size": 614,
-		"mtime_ns": 1798388035451134154,
-		"indexed_at_ns": 1798388325539899666,
+		"size": 5671,
+		"mtime_ns": 1798404994808987447,
+		"indexed_at_ns": 1798405606134397350,
 		"hashes": {
-			"apps/mobile/src/smoke.spec.tsx": "bf0890b0d74da97535c6b9c0d3a0c187d919c704ec650c369e253766cadc5f89"
+			"apps/mobile/src/smoke.spec.tsx": "3c51f0dad43391cfebe7e1540166c8f816a8d260033d037d0a106fcbcb20c289"
 		},
-		"word_count": 59
+		"word_count": 523
 	},
 	"apps/mobile/src/test/css-mock.js": {
 		"size": 20,
@@ -2893,5 +2886,896 @@
 			"apps/mobile/src/services/core-services-impl.ts": "59f5b873379927778a313d3237d497fbf922bcc948367a08b102255699473322"
 		},
 		"word_count": 45
+	},
+	"apps/mobile/app/(tabs)/_layout.tsx": {
+		"size": 2471,
+		"mtime_ns": 1798403856291986091,
+		"indexed_at_ns": 1798405606110553375,
+		"hashes": {
+			"apps/mobile/app/(tabs)/_layout.tsx": "0a99c1ff9e5773e61377a9789b34efe4c170db4c90dee534552aa6e51b8813e6"
+		},
+		"word_count": 240
+	},
+	"apps/mobile/app/(tabs)/categories.tsx": {
+		"size": 151,
+		"mtime_ns": 1798404320019771931,
+		"indexed_at_ns": 1798405606110908009,
+		"hashes": {
+			"apps/mobile/app/(tabs)/categories.tsx": "f147ab357042e49fcc0805ce5548da54903f2b8ef9cdc0ea9d7ba6946101b666"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/app/(tabs)/index.tsx": {
+		"size": 146,
+		"mtime_ns": 1798404113694127157,
+		"indexed_at_ns": 1798405606111188231,
+		"hashes": {
+			"apps/mobile/app/(tabs)/index.tsx": "f84f6eb87af7efebe27a13b140edfe4e377eef1cde7b1826894770e4b98a6c0b"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/app/(tabs)/plannings.tsx": {
+		"size": 146,
+		"mtime_ns": 1798404419926487841,
+		"indexed_at_ns": 1798405606111466930,
+		"hashes": {
+			"apps/mobile/app/(tabs)/plannings.tsx": "1e0e5745d0bd5c121b129045c76826d7b7dab53e0c7ba5b81ff785046f5a1435"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/app/(tabs)/recurrences.tsx": {
+		"size": 156,
+		"mtime_ns": 1798404536757652950,
+		"indexed_at_ns": 1798405606111732945,
+		"hashes": {
+			"apps/mobile/app/(tabs)/recurrences.tsx": "535e1338311954b0a2dc7251ef532dc0c54af1392d101710e2b5fcdf0ef20114"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/app/(tabs)/transactions.tsx": {
+		"size": 161,
+		"mtime_ns": 1798404203366587285,
+		"indexed_at_ns": 1798405606111974854,
+		"hashes": {
+			"apps/mobile/app/(tabs)/transactions.tsx": "e31d9e5ea03ac5739e88d80779b74f47d1de5fe903081c65fbefdaeac652ca0f"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/app/settings.tsx": {
+		"size": 138,
+		"mtime_ns": 1798404148855093177,
+		"indexed_at_ns": 1798405606112479782,
+		"hashes": {
+			"apps/mobile/app/settings.tsx": "9a47c0a8504d2b4b8bfeaef5a1318baec18526ab4d52cb7e0e090839ad2151c7"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/postcss.config.mjs": {
+		"size": 65,
+		"mtime_ns": 1798405446621091920,
+		"indexed_at_ns": 1798405606114028102,
+		"hashes": {
+			"apps/mobile/postcss.config.mjs": "be31c4ddbc023cec53d482a9ca0d50f898b6d95ab2d0a3c763b7f7f93597e942"
+		},
+		"word_count": 9
+	},
+	"apps/mobile/src/categories/components/category-card.component.spec.tsx": {
+		"size": 4127,
+		"mtime_ns": 1798405490502265845,
+		"indexed_at_ns": 1798405606114289167,
+		"hashes": {
+			"apps/mobile/src/categories/components/category-card.component.spec.tsx": "6cd1db90dfabf209059d2bdbb64dc01c7a35813f83b5568a6f32fb017e268882"
+		},
+		"word_count": 400
+	},
+	"apps/mobile/src/categories/components/category-card.component.tsx": {
+		"size": 4380,
+		"mtime_ns": 1798404266740319383,
+		"indexed_at_ns": 1798405606114556655,
+		"hashes": {
+			"apps/mobile/src/categories/components/category-card.component.tsx": "ac7464c3490b019567471c5c78d80b37ddb1af1517ca061cf4a1c5d532861db1"
+		},
+		"word_count": 398
+	},
+	"apps/mobile/src/categories/components/category-form-modal.component.spec.tsx": {
+		"size": 4522,
+		"mtime_ns": 1798404583946928572,
+		"indexed_at_ns": 1798405606114824884,
+		"hashes": {
+			"apps/mobile/src/categories/components/category-form-modal.component.spec.tsx": "8d0e3b40c4c5dc1a785a2a4973440b73ec912596f48cff7565fa8000c9ba2468"
+		},
+		"word_count": 370
+	},
+	"apps/mobile/src/categories/components/category-form-modal.component.tsx": {
+		"size": 5678,
+		"mtime_ns": 1798405437678852667,
+		"indexed_at_ns": 1798405606115083636,
+		"hashes": {
+			"apps/mobile/src/categories/components/category-form-modal.component.tsx": "238d8ddc086259bd404a75d93663747115ae0645532a0ce37b631f5a934cb457"
+		},
+		"word_count": 483
+	},
+	"apps/mobile/src/categories/pages/categories.page.spec.tsx": {
+		"size": 4045,
+		"mtime_ns": 1798404623882007000,
+		"indexed_at_ns": 1798405606115382072,
+		"hashes": {
+			"apps/mobile/src/categories/pages/categories.page.spec.tsx": "b54a54ad1463fc707aeaf8ece0762f16edeed6d41449e063638bc99f11a1be0b"
+		},
+		"word_count": 341
+	},
+	"apps/mobile/src/categories/pages/categories.page.tsx": {
+		"size": 3698,
+		"mtime_ns": 1798404320011771713,
+		"indexed_at_ns": 1798405606115631245,
+		"hashes": {
+			"apps/mobile/src/categories/pages/categories.page.tsx": "bb15bdce0c6b17bb49489830e186f11b30c151937ff54a6c4b62a11f749f3b16"
+		},
+		"word_count": 324
+	},
+	"apps/mobile/src/categories/schemas/category-form.schema.spec.ts": {
+		"size": 1642,
+		"mtime_ns": 1798404219043016215,
+		"indexed_at_ns": 1798405606115919132,
+		"hashes": {
+			"apps/mobile/src/categories/schemas/category-form.schema.spec.ts": "1d9143cb20102e7bd835a6144b464eb9813c03cc8725beb159b760c0d835ddb3"
+		},
+		"word_count": 152
+	},
+	"apps/mobile/src/categories/schemas/category-form.schema.ts": {
+		"size": 892,
+		"mtime_ns": 1798404227428245517,
+		"indexed_at_ns": 1798405606116208832,
+		"hashes": {
+			"apps/mobile/src/categories/schemas/category-form.schema.ts": "4ef1d7edec4a6ca83fcf7f5106f2dd1a284d56a69db9b59df5e310da2838317e"
+		},
+		"word_count": 94
+	},
+	"apps/mobile/src/components/layouts/app-header.component.spec.tsx": {
+		"size": 2087,
+		"mtime_ns": 1798403825665126422,
+		"indexed_at_ns": 1798405606116512207,
+		"hashes": {
+			"apps/mobile/src/components/layouts/app-header.component.spec.tsx": "91919901c7c2e0ded0c83f87b1c88829f782c5fdebc878aeae279fb060638f73"
+		},
+		"word_count": 207
+	},
+	"apps/mobile/src/components/layouts/app-header.component.tsx": {
+		"size": 1189,
+		"mtime_ns": 1798403838980500483,
+		"indexed_at_ns": 1798405606116795365,
+		"hashes": {
+			"apps/mobile/src/components/layouts/app-header.component.tsx": "3639a53796192bdbf20b09ed8acafb5df6dd8ff1e50f0e87f66247aee747107e"
+		},
+		"word_count": 119
+	},
+	"apps/mobile/src/components/layouts/quick-transaction-fab.component.spec.tsx": {
+		"size": 2323,
+		"mtime_ns": 1798405465500597017,
+		"indexed_at_ns": 1798405606117053826,
+		"hashes": {
+			"apps/mobile/src/components/layouts/quick-transaction-fab.component.spec.tsx": "e513452b35c772ac0d536831812dbe17f86f336759461eaea30de32d71c0bbb1"
+		},
+		"word_count": 202
+	},
+	"apps/mobile/src/components/layouts/quick-transaction-fab.component.tsx": {
+		"size": 968,
+		"mtime_ns": 1798405465511597312,
+		"indexed_at_ns": 1798405606117314931,
+		"hashes": {
+			"apps/mobile/src/components/layouts/quick-transaction-fab.component.tsx": "05faddeb0eb29dac14abc7fc502e550603bd7ba10f5fa6f0a2120522d3d7c18e"
+		},
+		"word_count": 98
+	},
+	"apps/mobile/src/components/layouts/transaction-modal-host.component.tsx": {
+		"size": 531,
+		"mtime_ns": 1798404168512874207,
+		"indexed_at_ns": 1798405606117565076,
+		"hashes": {
+			"apps/mobile/src/components/layouts/transaction-modal-host.component.tsx": "25455e5864b50887301e50f54f3c234581099dec652c149894f1d8fb3ca366c7"
+		},
+		"word_count": 45
+	},
+	"apps/mobile/src/components/ui/badge.component.tsx": {
+		"size": 1602,
+		"mtime_ns": 1798403747908931839,
+		"indexed_at_ns": 1798405606117820120,
+		"hashes": {
+			"apps/mobile/src/components/ui/badge.component.tsx": "a8231693ff3df382413bacfcaec2bc1a27410971a7e16da7a126fe355012209d"
+		},
+		"word_count": 159
+	},
+	"apps/mobile/src/components/ui/button.component.tsx": {
+		"size": 2181,
+		"mtime_ns": 1798403747915932038,
+		"indexed_at_ns": 1798405606118055317,
+		"hashes": {
+			"apps/mobile/src/components/ui/button.component.tsx": "fe4d6e0c8be63fd0e416e595e0733dbe6cb01ae2f5cd14c5bdb84d99367a5aeb"
+		},
+		"word_count": 234
+	},
+	"apps/mobile/src/components/ui/card.component.tsx": {
+		"size": 1321,
+		"mtime_ns": 1798403890316938281,
+		"indexed_at_ns": 1798405606118300232,
+		"hashes": {
+			"apps/mobile/src/components/ui/card.component.tsx": "e0a089013f73b85226147ee428d7b917171064d0630f88cdf509cf28f816f90f"
+		},
+		"word_count": 159
+	},
+	"apps/mobile/src/components/ui/color-circle.component.tsx": {
+		"size": 830,
+		"mtime_ns": 1798403868294322311,
+		"indexed_at_ns": 1798405606118538113,
+		"hashes": {
+			"apps/mobile/src/components/ui/color-circle.component.tsx": "4fb8b0c47f6337182bd68663c6221059652256b3fa696a6ad5647150010d6fd7"
+		},
+		"word_count": 101
+	},
+	"apps/mobile/src/components/ui/confirm-dialog.component.tsx": {
+		"size": 1562,
+		"mtime_ns": 1798403768814523672,
+		"indexed_at_ns": 1798405606118799059,
+		"hashes": {
+			"apps/mobile/src/components/ui/confirm-dialog.component.tsx": "b8b0c45fd5f28161eeb7148999c1ab4dfb030ac3d14dd53f994d497b5552371f"
+		},
+		"word_count": 151
+	},
+	"apps/mobile/src/components/ui/currency-field.component.tsx": {
+		"size": 1528,
+		"mtime_ns": 1798403768774522541,
+		"indexed_at_ns": 1798405606119036539,
+		"hashes": {
+			"apps/mobile/src/components/ui/currency-field.component.tsx": "855b796218db9da5631b05fbd617cd5047745e8771e34547a31a7463f0c90869"
+		},
+		"word_count": 137
+	},
+	"apps/mobile/src/components/ui/date-filter.component.spec.tsx": {
+		"size": 3382,
+		"mtime_ns": 1798405446639092401,
+		"indexed_at_ns": 1798405606119275673,
+		"hashes": {
+			"apps/mobile/src/components/ui/date-filter.component.spec.tsx": "f4486a303a30b0130e570111e4a7cb6a3efd901444afd6fc66940f31db988fcd"
+		},
+		"word_count": 278
+	},
+	"apps/mobile/src/components/ui/date-filter.component.tsx": {
+		"size": 2597,
+		"mtime_ns": 1798405465521597579,
+		"indexed_at_ns": 1798405606119522853,
+		"hashes": {
+			"apps/mobile/src/components/ui/date-filter.component.tsx": "c109e936df5744a6b04cb158648ddda4ea4345116aec916b3fa8e3340c046dc6"
+		},
+		"word_count": 241
+	},
+	"apps/mobile/src/components/ui/date-picker-field.component.tsx": {
+		"size": 1977,
+		"mtime_ns": 1798403768807523474,
+		"indexed_at_ns": 1798405606119762347,
+		"hashes": {
+			"apps/mobile/src/components/ui/date-picker-field.component.tsx": "fee2a8115bb668aa94a76f834c6defe7047d204c86505b94f2dbe044842e19a0"
+		},
+		"word_count": 189
+	},
+	"apps/mobile/src/components/ui/multi-select-sheet.component.tsx": {
+		"size": 5800,
+		"mtime_ns": 1798403868345323739,
+		"indexed_at_ns": 1798405606119994979,
+		"hashes": {
+			"apps/mobile/src/components/ui/multi-select-sheet.component.tsx": "dfe0034f5a96561137376ede3ccac98580c39d02f0a3c80f6d3dd4a7a0bb2c0e"
+		},
+		"word_count": 490
+	},
+	"apps/mobile/src/components/ui/progress-bar.component.tsx": {
+		"size": 1112,
+		"mtime_ns": 1798403747929932434,
+		"indexed_at_ns": 1798405606120267897,
+		"hashes": {
+			"apps/mobile/src/components/ui/progress-bar.component.tsx": "929564f89f9ae55337b6f16921165c40e7a86cb2af507b29c99a68e292f4a46d"
+		},
+		"word_count": 121
+	},
+	"apps/mobile/src/components/ui/select-sheet.component.tsx": {
+		"size": 4380,
+		"mtime_ns": 1798403868363324243,
+		"indexed_at_ns": 1798405606120492944,
+		"hashes": {
+			"apps/mobile/src/components/ui/select-sheet.component.tsx": "300c04c7096e4ba23e818a21c16b812fa09ddabe1c7eab780de56f5ed5be8197"
+		},
+		"word_count": 373
+	},
+	"apps/mobile/src/components/ui/skeleton.component.tsx": {
+		"size": 304,
+		"mtime_ns": 1798403747922932236,
+		"indexed_at_ns": 1798405606120735785,
+		"hashes": {
+			"apps/mobile/src/components/ui/skeleton.component.tsx": "ba28a2b8cf54f3e9a6ed20e2661a958b34ff3d721e719f714272bc51616c519b"
+		},
+		"word_count": 37
+	},
+	"apps/mobile/src/components/ui/text-field.component.tsx": {
+		"size": 998,
+		"mtime_ns": 1798403768767522343,
+		"indexed_at_ns": 1798405606120965211,
+		"hashes": {
+			"apps/mobile/src/components/ui/text-field.component.tsx": "c7d7da05fbf35e258d7af4c089b1a43892b1eb9561f8ea5e0f20925dfde98374"
+		},
+		"word_count": 93
+	},
+	"apps/mobile/src/constants/category-colors.constants.spec.ts": {
+		"size": 528,
+		"mtime_ns": 1798403708595815032,
+		"indexed_at_ns": 1798405606121224233,
+		"hashes": {
+			"apps/mobile/src/constants/category-colors.constants.spec.ts": "b62e4ac584d8c016434f63a80bc61f51d2eaa90da842240b77a2e7240ca313e5"
+		},
+		"word_count": 49
+	},
+	"apps/mobile/src/constants/category-colors.constants.ts": {
+		"size": 1164,
+		"mtime_ns": 1798403721314176904,
+		"indexed_at_ns": 1798405606121446274,
+		"hashes": {
+			"apps/mobile/src/constants/category-colors.constants.ts": "e05ef9b8040020dbb04a5871a1bb79e628078ef037a8865cdd7ae40c1a7b3796"
+		},
+		"word_count": 143
+	},
+	"apps/mobile/src/contexts/theme.context.spec.tsx": {
+		"size": 4417,
+		"mtime_ns": 1798403906158380629,
+		"indexed_at_ns": 1798405606121692111,
+		"hashes": {
+			"apps/mobile/src/contexts/theme.context.spec.tsx": "973ebd27700a0b3181ac749a78f32c729f715c6939fcc013b44d1b6fa71fa5f0"
+		},
+		"word_count": 300
+	},
+	"apps/mobile/src/contexts/theme.context.tsx": {
+		"size": 2367,
+		"mtime_ns": 1798403721307176705,
+		"indexed_at_ns": 1798405606121949690,
+		"hashes": {
+			"apps/mobile/src/contexts/theme.context.tsx": "e52616dd6fb203e836cf40200111a6305d3960cf54d86e9d1ace76e1ab1a39a3"
+		},
+		"word_count": 274
+	},
+	"apps/mobile/src/contexts/transaction-modal.context.spec.tsx": {
+		"size": 2745,
+		"mtime_ns": 1798403729399406665,
+		"indexed_at_ns": 1798405606122194094,
+		"hashes": {
+			"apps/mobile/src/contexts/transaction-modal.context.spec.tsx": "e34eb72acb2bb1b511ae1985f50d74f8f3ab19931cf708bd24ef098e14b50fe0"
+		},
+		"word_count": 189
+	},
+	"apps/mobile/src/contexts/transaction-modal.context.tsx": {
+		"size": 1788,
+		"mtime_ns": 1798403721320177075,
+		"indexed_at_ns": 1798405606122426495,
+		"hashes": {
+			"apps/mobile/src/contexts/transaction-modal.context.tsx": "c5b32dc24aef70a3fc01bb3ae395ce3e07528962d020da2d5136283b1d0937e0"
+		},
+		"word_count": 161
+	},
+	"apps/mobile/src/dashboard/components/balance-card.component.spec.tsx": {
+		"size": 1907,
+		"mtime_ns": 1798404159450383912,
+		"indexed_at_ns": 1798405606122685506,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/balance-card.component.spec.tsx": "2335c47ea1500be5060c7ded849cfff766e3eded05ce10e73e717d8cc5045923"
+		},
+		"word_count": 148
+	},
+	"apps/mobile/src/dashboard/components/balance-card.component.tsx": {
+		"size": 1882,
+		"mtime_ns": 1798404113664126332,
+		"indexed_at_ns": 1798405606122921104,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/balance-card.component.tsx": "7f4dfd223af766140f0c76c2a6af06ed2d8c6ef490c0ee8ccf9bd7eaba6667c6"
+		},
+		"word_count": 177
+	},
+	"apps/mobile/src/dashboard/components/balance-chart.component.spec.tsx": {
+		"size": 5865,
+		"mtime_ns": 1798405356528681008,
+		"indexed_at_ns": 1798405606123178332,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/balance-chart.component.spec.tsx": "85f13160cc4102ddaa99cee4b3e56ec42a544968fe649b31b465f4696200f5de"
+		},
+		"word_count": 483
+	},
+	"apps/mobile/src/dashboard/components/balance-chart.component.tsx": {
+		"size": 8573,
+		"mtime_ns": 1798404113669126470,
+		"indexed_at_ns": 1798405606123443646,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/balance-chart.component.tsx": "ead4eebf8a42eccb9e6233f4de0e021683142041dbbd19bc35b6bee4f41e8191"
+		},
+		"word_count": 734
+	},
+	"apps/mobile/src/dashboard/components/category-expense-card.component.spec.tsx": {
+		"size": 2191,
+		"mtime_ns": 1798404159466384351,
+		"indexed_at_ns": 1798405606123722856,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/category-expense-card.component.spec.tsx": "64ccd1eb4d0d4a11be9af71f0e583aa24b79588618dedebb01743b08874da175"
+		},
+		"word_count": 193
+	},
+	"apps/mobile/src/dashboard/components/category-expense-card.component.tsx": {
+		"size": 1792,
+		"mtime_ns": 1798404113684126882,
+		"indexed_at_ns": 1798405606123956559,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/category-expense-card.component.tsx": "8885482ec468cf68a8603a2790e3a97bcac77a9aa47898e8d12c0611649743fd"
+		},
+		"word_count": 191
+	},
+	"apps/mobile/src/dashboard/components/category-expense-row.component.spec.tsx": {
+		"size": 1951,
+		"mtime_ns": 1798404159478384680,
+		"indexed_at_ns": 1798405606124284111,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/category-expense-row.component.spec.tsx": "08f6931853a9a12f196685306bf57ea9226f50a0cd6b607b43cc81d31e90299d"
+		},
+		"word_count": 166
+	},
+	"apps/mobile/src/dashboard/components/category-expense-row.component.tsx": {
+		"size": 2378,
+		"mtime_ns": 1798404113679126744,
+		"indexed_at_ns": 1798405606124516062,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/category-expense-row.component.tsx": "b7cefe3170238a3d6a0421900d38e49af4f24c791867ac4f7a63c8c3b8f6ee03"
+		},
+		"word_count": 214
+	},
+	"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": {
+		"size": 4821,
+		"mtime_ns": 1798404137115770857,
+		"indexed_at_ns": 1798405606124752140,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": "6c2f25014d3aa170e261770bc5ca63b63a4046f9492e422b94649b42d93ff6e3"
+		},
+		"word_count": 422
+	},
+	"apps/mobile/src/dashboard/components/pending-transactions-list.component.tsx": {
+		"size": 6994,
+		"mtime_ns": 1798404178325901458,
+		"indexed_at_ns": 1798405606125012775,
+		"hashes": {
+			"apps/mobile/src/dashboard/components/pending-transactions-list.component.tsx": "b3f905d550b7ad15f5c6aa9e539dbb763d83b85c58652d9335d97f6739fed3cb"
+		},
+		"word_count": 602
+	},
+	"apps/mobile/src/dashboard/helpers/balance-chart.helper.spec.ts": {
+		"size": 4269,
+		"mtime_ns": 1798405356521680821,
+		"indexed_at_ns": 1798405606125301332,
+		"hashes": {
+			"apps/mobile/src/dashboard/helpers/balance-chart.helper.spec.ts": "ecf51d0a4fb53b63b3d2494cf1bfd8b385a4d0a40d188540addd025b3eab145a"
+		},
+		"word_count": 390
+	},
+	"apps/mobile/src/dashboard/helpers/balance-chart.helper.ts": {
+		"size": 3167,
+		"mtime_ns": 1798404047413300733,
+		"indexed_at_ns": 1798405606125539805,
+		"hashes": {
+			"apps/mobile/src/dashboard/helpers/balance-chart.helper.ts": "c8d4aaeb5df0e8571ed48fb1d544da90326b934c18e67632424529ec87051d30"
+		},
+		"word_count": 358
+	},
+	"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": {
+		"size": 3207,
+		"mtime_ns": 1798404078914169688,
+		"indexed_at_ns": 1798405606125800650,
+		"hashes": {
+			"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": "00997e6e1c1b203e18b4fedf15675c07d0faf179fb7d387d7e48aa15287d4475"
+		},
+		"word_count": 288
+	},
+	"apps/mobile/src/dashboard/pages/dashboard.page.tsx": {
+		"size": 1556,
+		"mtime_ns": 1798404113689127019,
+		"indexed_at_ns": 1798405606126047068,
+		"hashes": {
+			"apps/mobile/src/dashboard/pages/dashboard.page.tsx": "3a9273e9fce117b2091992cf6e4f136108023f4c2bc3f175a0797a154c2ce416"
+		},
+		"word_count": 113
+	},
+	"apps/mobile/src/plannings/components/planning-card.component.spec.tsx": {
+		"size": 3623,
+		"mtime_ns": 1798405454315297773,
+		"indexed_at_ns": 1798405606127127018,
+		"hashes": {
+			"apps/mobile/src/plannings/components/planning-card.component.spec.tsx": "7c666db810ecacfeaf7e396e94e6455be10941963ac8bed396e8cea5502f6abd"
+		},
+		"word_count": 361
+	},
+	"apps/mobile/src/plannings/components/planning-card.component.tsx": {
+		"size": 3750,
+		"mtime_ns": 1798404366322031821,
+		"indexed_at_ns": 1798405606127387994,
+		"hashes": {
+			"apps/mobile/src/plannings/components/planning-card.component.tsx": "dbb391fb1f79200181652ec13f49b9add697173edc5f74d0bf3c4eaa6823c957"
+		},
+		"word_count": 353
+	},
+	"apps/mobile/src/plannings/components/planning-form-modal.component.spec.tsx": {
+		"size": 4237,
+		"mtime_ns": 1798405454344298549,
+		"indexed_at_ns": 1798405606127648518,
+		"hashes": {
+			"apps/mobile/src/plannings/components/planning-form-modal.component.spec.tsx": "10dcecc1075ccfbbb467a732fcf121eb37f2c912c84acf4397d3bb683ab51b41"
+		},
+		"word_count": 363
+	},
+	"apps/mobile/src/plannings/components/planning-form-modal.component.tsx": {
+		"size": 6657,
+		"mtime_ns": 1798405437688852934,
+		"indexed_at_ns": 1798405606127919162,
+		"hashes": {
+			"apps/mobile/src/plannings/components/planning-form-modal.component.tsx": "3b781846aaf94a77726d7b979da400a922c532f6e607319ba7a6858740de3f34"
+		},
+		"word_count": 572
+	},
+	"apps/mobile/src/plannings/pages/plannings.page.spec.tsx": {
+		"size": 3340,
+		"mtime_ns": 1798404623941008592,
+		"indexed_at_ns": 1798405606128215645,
+		"hashes": {
+			"apps/mobile/src/plannings/pages/plannings.page.spec.tsx": "563d923b687291ebafba13eae366a9df4aa2adc2ec0e2114f46a59800c2468af"
+		},
+		"word_count": 294
+	},
+	"apps/mobile/src/plannings/pages/plannings.page.tsx": {
+		"size": 3198,
+		"mtime_ns": 1798404419915487542,
+		"indexed_at_ns": 1798405606128462483,
+		"hashes": {
+			"apps/mobile/src/plannings/pages/plannings.page.tsx": "9c5359b05299d63d05d4fa9052ccb2c035ece516b68a97578423edc82bda7c52"
+		},
+		"word_count": 279
+	},
+	"apps/mobile/src/plannings/schemas/planning-form.schema.spec.ts": {
+		"size": 1106,
+		"mtime_ns": 1798404334349162067,
+		"indexed_at_ns": 1798405606128724811,
+		"hashes": {
+			"apps/mobile/src/plannings/schemas/planning-form.schema.spec.ts": "01ea00ed31b8ded891fee3a71f1b3a2aaa3b55505f5d01cdd6c0af6a1b3d2349"
+		},
+		"word_count": 112
+	},
+	"apps/mobile/src/plannings/schemas/planning-form.schema.ts": {
+		"size": 1346,
+		"mtime_ns": 1798404623959009078,
+		"indexed_at_ns": 1798405606128951942,
+		"hashes": {
+			"apps/mobile/src/plannings/schemas/planning-form.schema.ts": "6c876d43b358fd20b336a4713044c28bcb389209af84a6a92b84e06bde4fbab5"
+		},
+		"word_count": 129
+	},
+	"apps/mobile/src/recurrences/components/recurrence-card.component.spec.tsx": {
+		"size": 3737,
+		"mtime_ns": 1798405454330298175,
+		"indexed_at_ns": 1798405606129233607,
+		"hashes": {
+			"apps/mobile/src/recurrences/components/recurrence-card.component.spec.tsx": "07748d19323aa90b6c0826460a08dc0101a5d2244043d9f98b18c93ffb7d3f7c"
+		},
+		"word_count": 336
+	},
+	"apps/mobile/src/recurrences/components/recurrence-card.component.tsx": {
+		"size": 3973,
+		"mtime_ns": 1798404467523778597,
+		"indexed_at_ns": 1798405606129488631,
+		"hashes": {
+			"apps/mobile/src/recurrences/components/recurrence-card.component.tsx": "bdb828234310afc833bf7bf283f8f88b7356deb73d5a377727580e3c3f493f96"
+		},
+		"word_count": 346
+	},
+	"apps/mobile/src/recurrences/components/recurrence-form-modal.component.spec.tsx": {
+		"size": 8626,
+		"mtime_ns": 1798405356507680446,
+		"indexed_at_ns": 1798405606129739598,
+		"hashes": {
+			"apps/mobile/src/recurrences/components/recurrence-form-modal.component.spec.tsx": "c70894eff4ae1f976ee7e193e2e83260dbeab843e754b9bdbd8feab3bd0726d4"
+		},
+		"word_count": 717
+	},
+	"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": {
+		"size": 10201,
+		"mtime_ns": 1798405437699853228,
+		"indexed_at_ns": 1798405606130022094,
+		"hashes": {
+			"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": "dc76fd06a82c4eb10418553964ea98a3cdce286106a4d0d703f160beb5c53695"
+		},
+		"word_count": 816
+	},
+	"apps/mobile/src/recurrences/pages/recurrences.page.spec.tsx": {
+		"size": 2322,
+		"mtime_ns": 1798404589238071513,
+		"indexed_at_ns": 1798405606130600823,
+		"hashes": {
+			"apps/mobile/src/recurrences/pages/recurrences.page.spec.tsx": "afa1ea2353b66d0d0f08cbc2d864241cdf29d92b830308c9b2d605b823c46c6d"
+		},
+		"word_count": 218
+	},
+	"apps/mobile/src/recurrences/pages/recurrences.page.tsx": {
+		"size": 2581,
+		"mtime_ns": 1798404536747652679,
+		"indexed_at_ns": 1798405606130851038,
+		"hashes": {
+			"apps/mobile/src/recurrences/pages/recurrences.page.tsx": "22275ebe1311a3a693adde34b1195fc68fb30c8fcff71db4b9248863f56e78e9"
+		},
+		"word_count": 225
+	},
+	"apps/mobile/src/recurrences/schemas/recurrence-form.schema.spec.ts": {
+		"size": 1552,
+		"mtime_ns": 1798404435427908419,
+		"indexed_at_ns": 1798405606131121200,
+		"hashes": {
+			"apps/mobile/src/recurrences/schemas/recurrence-form.schema.spec.ts": "96e71bd88fc4da08c84bb94e34daa27a70a87b16cd1988e6b6742b40a66e70bd"
+		},
+		"word_count": 138
+	},
+	"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": {
+		"size": 2084,
+		"mtime_ns": 1798404445212173778,
+		"indexed_at_ns": 1798405606131359032,
+		"hashes": {
+			"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": "643f04893d2cfa1fa2e6f71be5e23bcd92d481a74c6b41311af6c0c992546ae8"
+		},
+		"word_count": 202
+	},
+	"apps/mobile/src/settings/components/app-version-settings-card.component.spec.tsx": {
+		"size": 2748,
+		"mtime_ns": 1798404129179552839,
+		"indexed_at_ns": 1798405606131757709,
+		"hashes": {
+			"apps/mobile/src/settings/components/app-version-settings-card.component.spec.tsx": "8773eb20cf92a0ce03f6fcb8dae97618accc5d44ec91a15cc2e3fbb5a5ed7706"
+		},
+		"word_count": 264
+	},
+	"apps/mobile/src/settings/components/app-version-settings-card.component.tsx": {
+		"size": 2066,
+		"mtime_ns": 1798404112135084280,
+		"indexed_at_ns": 1798405606132007012,
+		"hashes": {
+			"apps/mobile/src/settings/components/app-version-settings-card.component.tsx": "cb03387c52992e0f995527903e7c46e790cf7d6f0003ad28e589de8d24e451eb"
+		},
+		"word_count": 198
+	},
+	"apps/mobile/src/settings/components/backup-settings-card.component.spec.tsx": {
+		"size": 8540,
+		"mtime_ns": 1798404212335832736,
+		"indexed_at_ns": 1798405606132257708,
+		"hashes": {
+			"apps/mobile/src/settings/components/backup-settings-card.component.spec.tsx": "492dda4cb493030cecd6391e178de5e994162e294255a594ce4c8d4459172653"
+		},
+		"word_count": 688
+	},
+	"apps/mobile/src/settings/components/backup-settings-card.component.tsx": {
+		"size": 4240,
+		"mtime_ns": 1798404067579857228,
+		"indexed_at_ns": 1798405606132594437,
+		"hashes": {
+			"apps/mobile/src/settings/components/backup-settings-card.component.tsx": "bee6bcdc8bf161b229d920466b734ddc25d4196c8dae0b44eef60bbb1dd378ad"
+		},
+		"word_count": 397
+	},
+	"apps/mobile/src/settings/components/theme-settings-card.component.spec.tsx": {
+		"size": 2367,
+		"mtime_ns": 1798404028007764550,
+		"indexed_at_ns": 1798405606132897472,
+		"hashes": {
+			"apps/mobile/src/settings/components/theme-settings-card.component.spec.tsx": "2a7f763a0486094367b4f1b2843e5fa66fa592b535ec7deec40dcf6b5bf20f75"
+		},
+		"word_count": 176
+	},
+	"apps/mobile/src/settings/components/theme-settings-card.component.tsx": {
+		"size": 1810,
+		"mtime_ns": 1798404173423767095,
+		"indexed_at_ns": 1798405606133145794,
+		"hashes": {
+			"apps/mobile/src/settings/components/theme-settings-card.component.tsx": "6d677c9b63e4d38fcecf16e70b638f934b27c15b386259e27440f766b6abd010"
+		},
+		"word_count": 194
+	},
+	"apps/mobile/src/settings/pages/settings.page.spec.tsx": {
+		"size": 2783,
+		"mtime_ns": 1798404212347833064,
+		"indexed_at_ns": 1798405606133411869,
+		"hashes": {
+			"apps/mobile/src/settings/pages/settings.page.spec.tsx": "a28d90865f4f7dc88bd560f1e8008ba9f71bdd47c38ded995fb9ff61fc033401"
+		},
+		"word_count": 261
+	},
+	"apps/mobile/src/settings/pages/settings.page.tsx": {
+		"size": 535,
+		"mtime_ns": 1798404148847092957,
+		"indexed_at_ns": 1798405606133650342,
+		"hashes": {
+			"apps/mobile/src/settings/pages/settings.page.tsx": "531edb6ec496e5e304c0a2440af85df1c7563a899e891a24ec4eaa7c97485406"
+		},
+		"word_count": 48
+	},
+	"apps/mobile/src/settings/services/mobile-backup.service.spec.ts": {
+		"size": 5662,
+		"mtime_ns": 1798404009248245550,
+		"indexed_at_ns": 1798405606133897260,
+		"hashes": {
+			"apps/mobile/src/settings/services/mobile-backup.service.spec.ts": "60418f96146562ec1d33d7c9db37ea3d2571fd21ebfb776d4a412336e6470044"
+		},
+		"word_count": 472
+	},
+	"apps/mobile/src/settings/services/mobile-backup.service.ts": {
+		"size": 3272,
+		"mtime_ns": 1798404173462768164,
+		"indexed_at_ns": 1798405606134163426,
+		"hashes": {
+			"apps/mobile/src/settings/services/mobile-backup.service.ts": "7dc4a505583add14a3e4114bd803c225a189bd3cbdf28cf8d03c84d9e4d96cfc"
+		},
+		"word_count": 320
+	},
+	"apps/mobile/src/test/integration/backup-dashboard-parity.spec.tsx": {
+		"size": 20630,
+		"mtime_ns": 1798405356543681410,
+		"indexed_at_ns": 1798405606134807879,
+		"hashes": {
+			"apps/mobile/src/test/integration/backup-dashboard-parity.spec.tsx": "c00964cb70998f3d181f24fca8a0fb279e98fce5f4ad1725270119633d7bc759"
+		},
+		"word_count": 1710
+	},
+	"apps/mobile/src/test/integration/category-sqlite-constraints.spec.tsx": {
+		"size": 8947,
+		"mtime_ns": 1798405341426276757,
+		"indexed_at_ns": 1798405606135215293,
+		"hashes": {
+			"apps/mobile/src/test/integration/category-sqlite-constraints.spec.tsx": "de029de944b4b5a50bab0f585a425e94cd5f4438bd1494833c67ca7433d7c6ec"
+		},
+		"word_count": 838
+	},
+	"apps/mobile/src/test/integration/nativewind-metro-css.spec.ts": {
+		"size": 3739,
+		"mtime_ns": 1798405326463876220,
+		"indexed_at_ns": 1798405606135507297,
+		"hashes": {
+			"apps/mobile/src/test/integration/nativewind-metro-css.spec.ts": "c0f59090db7020d53ad76b5bc6b1609a579cb9ef0def87095978e295d2346427"
+		},
+		"word_count": 348
+	},
+	"apps/mobile/src/test/integration/navigation-and-fab.spec.tsx": {
+		"size": 12378,
+		"mtime_ns": 1798404957914997042,
+		"indexed_at_ns": 1798405606135751841,
+		"hashes": {
+			"apps/mobile/src/test/integration/navigation-and-fab.spec.tsx": "c87a824f5995e9179661b38df821d9a5e1952220a2c6d93d021e38d7eecdce39"
+		},
+		"word_count": 1094
+	},
+	"apps/mobile/src/test/setup.ts": {
+		"size": 6371,
+		"mtime_ns": 1798403868560329759,
+		"indexed_at_ns": 1798405606136049236,
+		"hashes": {
+			"apps/mobile/src/test/setup.ts": "6e236ad633ebc990e3dafb5b6617fa56848f4ff1a0aecfdd5dcf2a9e83ac15b8"
+		},
+		"word_count": 679
+	},
+	"apps/mobile/src/transactions/components/month-opening-balance-card.component.tsx": {
+		"size": 1488,
+		"mtime_ns": 1798404498221610110,
+		"indexed_at_ns": 1798405606136342933,
+		"hashes": {
+			"apps/mobile/src/transactions/components/month-opening-balance-card.component.tsx": "ce3669a915e9482e9691745e6d3e15586187dad96089001d53bbf0a5df69abf3"
+		},
+		"word_count": 142
+	},
+	"apps/mobile/src/transactions/components/transaction-card.component.spec.tsx": {
+		"size": 7026,
+		"mtime_ns": 1798405454284296944,
+		"indexed_at_ns": 1798405606136584351,
+		"hashes": {
+			"apps/mobile/src/transactions/components/transaction-card.component.spec.tsx": "fb2ad477ff786806f85a6b7219fdfb53b161592893130389dc4b62848421aa9a"
+		},
+		"word_count": 621
+	},
+	"apps/mobile/src/transactions/components/transaction-card.component.tsx": {
+		"size": 7550,
+		"mtime_ns": 1798404623696001979,
+		"indexed_at_ns": 1798405606136856879,
+		"hashes": {
+			"apps/mobile/src/transactions/components/transaction-card.component.tsx": "36262c94ba0f588a8f39b9d31ac82b66ebb0f70b6ef1d4d6f43b68ae7736c4cd"
+		},
+		"word_count": 649
+	},
+	"apps/mobile/src/transactions/components/transaction-delete-installments-dialog.component.spec.tsx": {
+		"size": 4249,
+		"mtime_ns": 1798405454253296115,
+		"indexed_at_ns": 1798405606137140838,
+		"hashes": {
+			"apps/mobile/src/transactions/components/transaction-delete-installments-dialog.component.spec.tsx": "29c92b5dcc37a206ba5008db6c2a790f464da8618047a1b012c846749287a058"
+		},
+		"word_count": 348
+	},
+	"apps/mobile/src/transactions/components/transaction-delete-installments-dialog.component.tsx": {
+		"size": 3276,
+		"mtime_ns": 1798405437655852051,
+		"indexed_at_ns": 1798405606137416732,
+		"hashes": {
+			"apps/mobile/src/transactions/components/transaction-delete-installments-dialog.component.tsx": "d994f136a931cccfe27dbc8ae743161a61c8467d6f366eebbc581be26456cf50"
+		},
+		"word_count": 292
+	},
+	"apps/mobile/src/transactions/components/transaction-form-modal.component.spec.tsx": {
+		"size": 6156,
+		"mtime_ns": 1798405356515680661,
+		"indexed_at_ns": 1798405606137676455,
+		"hashes": {
+			"apps/mobile/src/transactions/components/transaction-form-modal.component.spec.tsx": "b7872d614e44aa91f1ef38de34545618b7f8df3cc6494fa005c68425525b2f4d"
+		},
+		"word_count": 479
+	},
+	"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": {
+		"size": 12258,
+		"mtime_ns": 1798405437667852372,
+		"indexed_at_ns": 1798405606137949874,
+		"hashes": {
+			"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": "d08cc03caf6d38c3d986696ec48e60ace97923d616c03cb35f472e0cc4935391"
+		},
+		"word_count": 961
+	},
+	"apps/mobile/src/transactions/helpers/filter-transactions.helper.spec.ts": {
+		"size": 3297,
+		"mtime_ns": 1798405356535681196,
+		"indexed_at_ns": 1798405606138288136,
+		"hashes": {
+			"apps/mobile/src/transactions/helpers/filter-transactions.helper.spec.ts": "2ed19aa9bca7d8c5935b9edd3cc80c9f192c8d63762d37cf8340debcfc9dfe9d"
+		},
+		"word_count": 311
+	},
+	"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": {
+		"size": 1335,
+		"mtime_ns": 1798404029736812352,
+		"indexed_at_ns": 1798405606138537299,
+		"hashes": {
+			"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": "0c5880c6f31b5f6a99936932cb6d67dbe129c8b1c38c6f4501532ac54cee2be7"
+		},
+		"word_count": 127
+	},
+	"apps/mobile/src/transactions/pages/transactions.page.spec.tsx": {
+		"size": 4389,
+		"mtime_ns": 1798404589166069568,
+		"indexed_at_ns": 1798405606138788145,
+		"hashes": {
+			"apps/mobile/src/transactions/pages/transactions.page.spec.tsx": "afe1d886388d9063c854bd3807fbe69b4e12b25999454f8d53cc8a4d60688f47"
+		},
+		"word_count": 363
+	},
+	"apps/mobile/src/transactions/pages/transactions.page.tsx": {
+		"size": 5992,
+		"mtime_ns": 1798404623808005002,
+		"indexed_at_ns": 1798405606139047878,
+		"hashes": {
+			"apps/mobile/src/transactions/pages/transactions.page.tsx": "6f9d9dfcff2fd6cc70f4422d557e0e2107030817dbc593908adc633bbf610899"
+		},
+		"word_count": 497
+	},
+	"apps/mobile/src/transactions/schemas/transaction-form.schema.spec.ts": {
+		"size": 3051,
+		"mtime_ns": 1798404043371189105,
+		"indexed_at_ns": 1798405606139352426,
+		"hashes": {
+			"apps/mobile/src/transactions/schemas/transaction-form.schema.spec.ts": "c9d5531a2cceaf194913e41e9f0eaf09bb65f2d9752e61363cc6e2de938debef"
+		},
+		"word_count": 233
+	},
+	"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": {
+		"size": 3157,
+		"mtime_ns": 1798404054326491583,
+		"indexed_at_ns": 1798405606139614534,
+		"hashes": {
+			"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": "a10816364d55e6b35889675177c652f09ee9b0abc1e83da8a1976662d649434b"
+		},
+		"word_count": 319
 	}
 }
