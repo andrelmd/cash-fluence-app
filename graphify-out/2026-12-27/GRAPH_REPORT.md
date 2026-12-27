@@ -11,7 +11,7 @@
 - Token cost: 26,137 input · 1,179 output
 
 ## Graph Freshness
-- Built from commit: `63704837`
+- Built from commit: `ae1b34b5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -130,16 +130,16 @@
 10. `Category` - 29 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `CommandShortcut()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/command.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuCheckboxItem()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuRadioItem()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuLabel()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuSeparator()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
+- `createRecurrence()` --calls--> `Recurrence`  [EXTRACTED]
+  src/recurrences/services/recurrence-processor.service.spec.ts → src/recurrences/entities/recurrence.model.ts
+- `paid()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/balance-summary-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `unpaid()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/balance-summary-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `expense()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/category-expense-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `CompiledCondition` --references--> `QueryParameter`  [EXTRACTED]
+  src/database/helpers/where-clause-builder.helper.ts → src/database/types/query-parameter.type.ts
 
 ## Import Cycles
 - None detected.
@@ -439,7 +439,7 @@ Cohesion: 0.12
 Nodes (10): PendingTransactionsTableProps, Between(), SumOptionsWithoutTable, BalanceSeriesInput, transaction(), TransactionDeleteInstallmentsDialogProps, TransactionFormProps, Transaction (+2 more)
 
 ## Knowledge Gaps
-- **38 isolated node(s):** `cash-fluence`, `DASHBOARD`, `TRANSACTIONS`, `CATEGORIES`, `PLANNINGS` (+33 more)
+- **38 isolated node(s):** `cash-fluence`, `EXPENSE`, `INCOME`, `CATEGORIES`, `FIRST_YEAR_TRANSACTION` (+33 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 510 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **33 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -447,16 +447,16 @@ Nodes (10): PendingTransactionsTableProps, Between(), SumOptionsWithoutTable, Ba
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `react` to `use-dashboard-data.hook.ts`, `transaction-form.component.tsx`, `database-gate.component.tsx`, `database-settings-service-impl.ts`, `sidebar.component.tsx`, `app-version-card.component.tsx`, `cn`, `pending-transactions-table.component.tsx`, `App.tsx`, `sheet.component.tsx`, `use-dashboard-data.hook.ts`, `dependencies`, `theme.context.tsx`, `package.json`, `transaction-form.component.tsx`, `app-layout.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.072) - this node is a cross-community bridge._
-- **What connects `cash-fluence`, `DASHBOARD`, `TRANSACTIONS` to the rest of the system?**
+  _High betweenness centrality (0.076) - this node is a cross-community bridge._
+- **What connects `cash-fluence`, `EXPENSE`, `INCOME` to the rest of the system?**
   _38 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `use-dashboard-data.hook.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.14126984126984127 - nodes in this community are weakly interconnected._
-- **Why does `cn()` connect `cn` to `use-dashboard-data.hook.ts`, `transaction-form.component.tsx`, `sidebar.component.tsx`, `app-version-card.component.tsx`, `pending-transactions-table.component.tsx`, `sheet.component.tsx`, `theme.context.tsx`, `transaction-form.component.tsx`, `controlled-color-select.component.tsx`, `app-layout.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.053) - this node is a cross-community bridge._
+- **Why does `dayjs` connect `Tables` to `use-dashboard-data.hook.ts`, `react`, `transaction-form.component.tsx`, `App.tsx`, `lock-repository.ts`, `QueryBuilder`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `use-dashboard-data.hook.ts`, `dependencies`, `date-filter.component.tsx`, `package.json`, `transaction-form.component.tsx`, `app-layout.component.tsx`, `TransactionType`?**
+  _High betweenness centrality (0.052) - this node is a cross-community bridge._
 - **Should `DatabaseAdapter` be split into smaller, more focused modules?**
   _Cohesion score 0.12987012987012986 - nodes in this community are weakly interconnected._
-- **Why does `dayjs` connect `Tables` to `use-dashboard-data.hook.ts`, `react`, `transaction-form.component.tsx`, `App.tsx`, `lock-repository.ts`, `QueryBuilder`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `use-dashboard-data.hook.ts`, `dependencies`, `date-filter.component.tsx`, `package.json`, `transaction-form.component.tsx`, `app-layout.component.tsx`, `TransactionType`?**
+- **Why does `vitest` connect `@testing-library/react` to `use-dashboard-data.hook.ts`, `sqlite.adapter.spec.ts`, `app-layout.component.tsx`, `database-settings-service-impl.ts`, `sidebar.component.tsx`, `QueryBuilder`, `category-expense-calculation.helper.ts`, `pending-transactions-table.component.tsx`, `lock-repository.ts`, `Tables`, `SelectOptionsWithoutTable`, `use-dashboard-data.hook.ts`, `date-filter.component.tsx`, `package.json`, `controlled-color-select.component.tsx`, `devDependencies`, `TransactionType`, `vite.config.ts`?**
   _High betweenness centrality (0.048) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
   _Cohesion score 0.10109289617486339 - nodes in this community are weakly interconnected._
