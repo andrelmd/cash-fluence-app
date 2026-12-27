@@ -21,16 +21,19 @@ jobs:
 
         runs-on: ${{ matrix.platform }}
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
             - name: setup node
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v7
               with:
-                  node-version: lts/*
+                  node-version-file: ".tool-versions"
+                  cache: "npm"
 
-            - name: install Rust stable
-              uses: dtolnay/rust-toolchain@stable
+            - name: install Rust 1.101.0
+              uses: dtolnay/rust-toolchain@1.101.0
 
+            # WebKitGTK 2.46+ causes EGL_BAD_PARAMETER / blank window in AppImages;
+            # 2.44.0-2 is the last working version available in Ubuntu 24.04.
             - name: install dependencies (ubuntu only)
               if: matrix.platform == 'ubuntu-24.04'
               run: |
@@ -47,9 +50,9 @@ jobs:
                   patchelf
 
             - name: install frontend dependencies
-              run: npm install
+              run: npm ci
 
-            - uses: tauri-apps/tauri-action@v0
+            - uses: tauri-apps/tauri-action@v1
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
                   TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
