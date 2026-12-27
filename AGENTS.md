@@ -1,10 +1,10 @@
 # AGENTS.md
 
-Monorepo (`packages/*`, `apps/*`) with shared domain/React logic in `packages/core/` (`@cash-fluence/core`) and a Tauri v2 desktop app (React 19 + Vite 7 + Tailwind 4 frontend in `apps/desktop/src/`, Rust backend in `apps/desktop/src-tauri/`). shadcn/ui (`apps/desktop/components.json`, `new-york` style); `@/*` -> `apps/desktop/src/*`. UI text and dayjs locale (`pt-br`) are Portuguese.
+Monorepo (`packages/*`, `apps/*`) with shared domain/React logic in `packages/core/` (`@cash-fluence/core`), a Tauri v2 desktop app (React 19 + Vite 7 + Tailwind 4 frontend in `apps/desktop/src/`, Rust backend in `apps/desktop/src-tauri/`), and an Expo SDK 58 React Native mobile app (`apps/mobile/`, `expo-router`, NativeWind v5 / Tailwind 4). shadcn/ui (`apps/desktop/components.json`, `new-york` style); `@/*` -> `src/*` inside each app. UI text and dayjs locale (`pt-br`) are Portuguese.
 
 ## Folder architecture
 
-Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`).
+Treat this tree as the canonical layout. Place new code in the matching folder and update this section when adding/renaming folders here. All files follow the Angular-style naming conventions below. Only bootstrap/runtime files keep suffix-less names (`App.tsx`, `main.tsx`, `index.css`, `vite-env.d.ts`, `src/test/setup.ts`, `src/assets/*`) and framework-required files (`apps/mobile/app/*` for `expo-router` routes, `apps/mobile/global.css`, `apps/mobile/app.config.ts`).
 
 ```text
 packages/core/                # @cash-fluence/core (platform-agnostic domain, SQL & React hooks)
@@ -44,6 +44,12 @@ apps/desktop/                 # @cash-fluence/desktop (Tauri v2 desktop app)
         ├── database.rs       # database path config, move/delete commands
         ├── logger/           # backend logging
         └── migrations/v1..v4/ # each mod.rs pointing to packages/core/src/database/sql/
+
+apps/mobile/                  # @cash-fluence/mobile (Expo SDK 58 + NativeWind v5 app)
+├── package.json, app.config.ts, metro.config.js, jest.config.js, tsconfig.json, global.css
+├── assets/                   # app icons & splash images
+├── app/                      # expo-router file-based routes (_layout.tsx, index.tsx)
+└── src/                      # mobile application modules, components & Jest specs
 ```
 
 ## Engineering principles
@@ -82,7 +88,8 @@ Applied to **all files and symbols**; the legacy tree was migrated to these conv
 
 - `npm run dev:desktop` / `npm --workspace @cash-fluence/desktop run tauri dev` runs the desktop dev loop: Tauri runs `beforeDevCommand: npm run dev` and loads `http://localhost:1420` (strict port; Vite watch ignores `**/src-tauri/**`).
 - `npm test` runs the Vitest suites across `@cash-fluence/core` (`packages/core/vitest.config.ts` using `test.projects`: `core` node environment and `react` jsdom environment) and `@cash-fluence/desktop` (`apps/desktop/vitest.config.ts` with jsdom + `apps/desktop/src/test/setup.ts`). Tests are colocated as `*.spec.ts(x)` and `tsc` (`tsconfig.base.json` with `strict`, `noUnusedLocals`, `noUnusedParameters`) typechecks them during `npm run build:desktop`.
-- `npm run lint` runs ESLint (`eslint .`) using root `eslint.config.mjs` (ESLint 9+ flat config with `@eslint/js`, `typescript-eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`, `eslint-config-prettier`).
+- `npm run lint` runs ESLint (`eslint .`) using root `eslint.config.mjs` (ESLint 9+ flat config with `@eslint/js`, `typescript-eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`, `eslint-config-expo/flat.js` scoped to `apps/mobile`, `eslint-config-prettier`).
+- `npm --workspace @cash-fluence/mobile test` runs the Jest + `@testing-library/react-native` (`jest-expo`) suite, `npm --workspace @cash-fluence/mobile run typecheck` runs `tsc --noEmit`, and `npm --workspace @cash-fluence/mobile exec expo-doctor` validates Expo SDK 58 project health.
 - `npm run prettier` / `npm run format` formats workspace sources and root configs, and `npm run format:check` checks formatting against root `.prettierrc` (tabs of width 4, no semicolons, double quotes, printWidth 120).
 - Git hooks managed by `husky` (`prepare` script in root `package.json`): `.husky/pre-commit` runs `npx lint-staged` (`eslint --fix` + `prettier --write` on `*.{ts,tsx,js,mjs}`, `prettier --write` on `*.{json,css,md}`), and `.husky/commit-msg` validates Conventional Commits via `commitlint` (`commitlint.config.mjs`).
 - Toolchain pinned in `mise.toml` via [mise](https://mise.jdx.dev/): `node = "26.15.1"`, `rust = "1.101.0"`, `java = "temurin-21"`, with tasks `desktop:dev`, `mobile:start`, `mobile:android`, and `test`. Linux desktop builds need the webkit2gtk 4.1 / javascriptcoregtk 4.1 system packages listed in `.github/workflows/publish.yml`.

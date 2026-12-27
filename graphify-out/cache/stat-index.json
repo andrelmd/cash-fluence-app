@@ -23,18 +23,18 @@
 		"word_count": 1007
 	},
 	"package.json": {
-		"size": 2002,
-		"mtime_ns": 1798386054842111949,
-		"indexed_at_ns": 1798386432194474207,
-		"hashes": { "package.json": "6810e16ed11bb2b0e3aeb5f26550af464b01984c641bfa630f70000e3bc6ea7d" },
-		"word_count": 150
+		"size": 2049,
+		"mtime_ns": 1798388246981756616,
+		"indexed_at_ns": 1798388325540752576,
+		"hashes": { "package.json": "ccc372bd02fa96e51f5ad7d62188dce811df77e99530b3295f5d3ee9c12a7b15" },
+		"word_count": 155
 	},
 	"AGENTS.md": {
-		"size": 15331,
-		"mtime_ns": 1798386900577299122,
-		"indexed_at_ns": 1798386963962950805,
-		"hashes": { "AGENTS.md": "a157de1acf7688f22e394393fb299f277e0d20a16843f3a2cff1cab0fb93b5bf" },
-		"word_count": 1770
+		"size": 16340,
+		"mtime_ns": 1798388140116912496,
+		"indexed_at_ns": 1798388325518944217,
+		"hashes": { "AGENTS.md": "937a59ffd27e37b6b771ef7cb38f0234b4b8bf4ff7cbe78a8fd2d62dd7cfabe0" },
+		"word_count": 1876
 	},
 	".agents/skills/unslop/SKILL.md": {
 		"size": 33522,
@@ -239,10 +239,10 @@
 		"word_count": 33
 	},
 	"apps/desktop/package.json": {
-		"size": 2140,
-		"mtime_ns": 1798385906097982740,
-		"indexed_at_ns": 1798386432185545070,
-		"hashes": { "apps/desktop/package.json": "58eb0ff2aca3f25abff6f23a0c7dc20e3001073cc580b3a7f4536d5e6b249a99" },
+		"size": 2138,
+		"mtime_ns": 1798387911530856251,
+		"indexed_at_ns": 1798388325520567518,
+		"hashes": { "apps/desktop/package.json": "49c434e0c5a369f7421d746776267cf997ce4203ef17214a368c42a6d8e4bf87" },
 		"word_count": 146
 	},
 	"apps/desktop/public/tauri.svg": {
@@ -429,17 +429,17 @@
 		"word_count": 6
 	},
 	"eslint.config.mjs": {
-		"size": 1693,
-		"mtime_ns": 1798386098822328304,
-		"indexed_at_ns": 1798386432193957185,
-		"hashes": { "eslint.config.mjs": "57a9bfa2ab79d58d597b68901d41d7f45fcb000eb6b138d8c5a99bc1d5098a05" },
-		"word_count": 123
+		"size": 3952,
+		"mtime_ns": 1798388123591473315,
+		"indexed_at_ns": 1798388325540502651,
+		"hashes": { "eslint.config.mjs": "ae1683255961901b463f3f5f5e060736dd8e79605d0eabb0eb64d6141b969f7b" },
+		"word_count": 310
 	},
 	"packages/core/package.json": {
-		"size": 645,
-		"mtime_ns": 1798385906087982461,
-		"indexed_at_ns": 1798386432194711277,
-		"hashes": { "packages/core/package.json": "87ba26e09c38fcc8032cb59fd781c034d1aa0caa88fba9403ad28616edfad13e" },
+		"size": 643,
+		"mtime_ns": 1798387911525856119,
+		"indexed_at_ns": 1798388325540933569,
+		"hashes": { "packages/core/package.json": "c8c67f7b88affc119fca1ec35f29ffd88fbbaa659a9e6ab79a6643f9e95b959b" },
 		"word_count": 58
 	},
 	"packages/core/src/categories/entities/category-repository.ts": {
@@ -1028,11 +1028,11 @@
 		"word_count": 74
 	},
 	"packages/core/src/index.ts": {
-		"size": 5872,
-		"mtime_ns": 1798387049315352409,
-		"indexed_at_ns": 1798387106926200493,
-		"hashes": { "packages/core/src/index.ts": "91c6c763839ea26e185893870d3870a9b3bd1ebe19f1be51c475a65e3027f05a" },
-		"word_count": 451
+		"size": 6080,
+		"mtime_ns": 1798387682687847582,
+		"indexed_at_ns": 1798387717942577635,
+		"hashes": { "packages/core/src/index.ts": "3c69ecd44a7bcf0dcdaef5ffa72282651f197b876e67af97e1fbc159f67ab2b3" },
+		"word_count": 467
 	},
 	"packages/core/src/interfaces/entity-service-delete.interface.ts": {
 		"size": 90,
@@ -2688,5 +2688,210 @@
 			"packages/core/src/backup/services/backup.service.ts": "63a9434405d9f917bc894e2baf49c50202d03ffdfbf0c7d954cc38c526618c60"
 		},
 		"word_count": 898
+	},
+	"packages/core/src/database/migrations/migrations.generated.ts": {
+		"size": 4547,
+		"mtime_ns": 1798387642367940077,
+		"indexed_at_ns": 1798387717937363109,
+		"hashes": {
+			"packages/core/src/database/migrations/migrations.generated.ts": "64a1feac067b1355580305e454edf616e1e9aa9c2bca8fa6f4a4a9ac3170165b"
+		},
+		"word_count": 476
+	},
+	"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": {
+		"size": 11692,
+		"mtime_ns": 1798402811032890661,
+		"indexed_at_ns": 1798402995063695404,
+		"hashes": {
+			"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": "8828d6fc62f324c1d2cfaa244d3d18fb3182fa1fa1a061c9fd845f06fe3299d4"
+		},
+		"word_count": 1124
+	},
+	"packages/core/src/database/migrations/sql-migration-runner.helper.ts": {
+		"size": 1769,
+		"mtime_ns": 1798402915834656690,
+		"indexed_at_ns": 1798402995064096024,
+		"hashes": {
+			"packages/core/src/database/migrations/sql-migration-runner.helper.ts": "0d57f94ba7bd96f814bb3ece0c231f62a93a0319c8a01d1c22870ce260c47296"
+		},
+		"word_count": 203
+	},
+	"scripts/sync-migrations.mjs": {
+		"size": 3256,
+		"mtime_ns": 1798387645190870125,
+		"indexed_at_ns": 1798387717952946954,
+		"hashes": { "scripts/sync-migrations.mjs": "c2fadde148a8e03df0937e3f549fd35b99cd5579268c24e749775a4b10887d8e" },
+		"word_count": 317
+	},
+	"apps/mobile/app.config.ts": {
+		"size": 1170,
+		"mtime_ns": 1798388035446134021,
+		"indexed_at_ns": 1798388325538024657,
+		"hashes": { "apps/mobile/app.config.ts": "e51a96efcdb4bc0e009ed98d24598da6b9bbc6f11b689207eb8e5c0edbd120c4" },
+		"word_count": 121
+	},
+	"apps/mobile/app/_layout.tsx": {
+		"size": 1135,
+		"mtime_ns": 1798388459807437773,
+		"indexed_at_ns": 1798388530483160763,
+		"hashes": { "apps/mobile/app/_layout.tsx": "a45a39e08f16b3717f0e32c280ec6f148d67ff030deec6416bbce889711b0ffb" },
+		"word_count": 101
+	},
+	"apps/mobile/app/index.tsx": {
+		"size": 379,
+		"mtime_ns": 1798387986148828370,
+		"indexed_at_ns": 1798388325538416551,
+		"hashes": { "apps/mobile/app/index.tsx": "f9423bcf714c9340236c48dcd3db4d78390d288a808b9f18350e9cb42985a49f" },
+		"word_count": 41
+	},
+	"apps/mobile/global.css": {
+		"size": 51,
+		"mtime_ns": 1798387986113827444,
+		"indexed_at_ns": 1798388325538887325,
+		"hashes": { "apps/mobile/global.css": "0f72f198f21a7f5c2d4bc5d6dc553a4eff9f5ecc7681a55cb927d67369311e11" },
+		"word_count": 4
+	},
+	"apps/mobile/global.d.ts": {
+		"size": 26,
+		"mtime_ns": 1798388035441133889,
+		"indexed_at_ns": 1798388325539047338,
+		"hashes": { "apps/mobile/global.d.ts": "2742eed92a19cae54240fe4d63cbdcd60ae657ab7fc3f290f4570d45d234d432" },
+		"word_count": 4
+	},
+	"apps/mobile/jest.config.js": {
+		"size": 1136,
+		"mtime_ns": 1798387986133827973,
+		"indexed_at_ns": 1798388325539225597,
+		"hashes": { "apps/mobile/jest.config.js": "e7e0aa331e2d1ec14373dc5d21656d117f473b88e800edb8746c45dfac32476d" },
+		"word_count": 59
+	},
+	"apps/mobile/metro.config.js": {
+		"size": 1462,
+		"mtime_ns": 1798387986123827709,
+		"indexed_at_ns": 1798388325539392424,
+		"hashes": { "apps/mobile/metro.config.js": "5302d1425c6e1313ac79ed98a8d06c16a848429be16a97ddc190d62b3ea3ca26" },
+		"word_count": 115
+	},
+	"apps/mobile/nativewind-env.d.ts": {
+		"size": 43,
+		"mtime_ns": 1798387986118827576,
+		"indexed_at_ns": 1798388325539561665,
+		"hashes": {
+			"apps/mobile/nativewind-env.d.ts": "46a7c3793b0c7d93ecb726f0fe1836cf988938daf38964b33324c62d227ac403"
+		},
+		"word_count": 4
+	},
+	"apps/mobile/package.json": {
+		"size": 1652,
+		"mtime_ns": 1798388140123912683,
+		"indexed_at_ns": 1798388325539726949,
+		"hashes": { "apps/mobile/package.json": "0a93e5e6baf3f9dd353407cd8f2325e82f948307e3b905b699b3a3f2e3036c1b" },
+		"word_count": 116
+	},
+	"apps/mobile/src/smoke.spec.tsx": {
+		"size": 614,
+		"mtime_ns": 1798388035451134154,
+		"indexed_at_ns": 1798388325539899666,
+		"hashes": {
+			"apps/mobile/src/smoke.spec.tsx": "bf0890b0d74da97535c6b9c0d3a0c187d919c704ec650c369e253766cadc5f89"
+		},
+		"word_count": 59
+	},
+	"apps/mobile/src/test/css-mock.js": {
+		"size": 20,
+		"mtime_ns": 1798387986139947763,
+		"indexed_at_ns": 1798388325540088134,
+		"hashes": {
+			"apps/mobile/src/test/css-mock.js": "cd29e5ae8debbc10f98713a240f63e5363d50128ee001257ffa025cabb07564d"
+		},
+		"word_count": 3
+	},
+	"apps/mobile/tsconfig.json": {
+		"size": 353,
+		"mtime_ns": 1798388035436133756,
+		"indexed_at_ns": 1798388325540275780,
+		"hashes": { "apps/mobile/tsconfig.json": "7c046352be9e47e1b22ff0b6c12c6685d1a955ffa181c2f02bc1727325896da9" },
+		"word_count": 28
+	},
+	"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": {
+		"size": 21527,
+		"mtime_ns": 1798402853075000191,
+		"indexed_at_ns": 1798402995055665373,
+		"hashes": {
+			"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": "aebbe9fc1189ab0b77d5f13e4ce5819baa1214cb442a6977d943bd2f3400c511"
+		},
+		"word_count": 2064
+	},
+	"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": {
+		"size": 8039,
+		"mtime_ns": 1798402915838656796,
+		"indexed_at_ns": 1798402995056170141,
+		"hashes": {
+			"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": "fcc2ac2b38e8d69394789120cdc1a5f8762880925d940efe8255c2195d9c21f9"
+		},
+		"word_count": 747
+	},
+	"apps/mobile/src/database/components/database-gate.component.spec.tsx": {
+		"size": 2508,
+		"mtime_ns": 1798388492749318723,
+		"indexed_at_ns": 1798388530485552774,
+		"hashes": {
+			"apps/mobile/src/database/components/database-gate.component.spec.tsx": "ccf9958da96e5f085fce623f11a4792f944e8e69c8124d3173ac74d76474e412"
+		},
+		"word_count": 234
+	},
+	"apps/mobile/src/database/components/database-gate.component.tsx": {
+		"size": 2161,
+		"mtime_ns": 1798388459800437586,
+		"indexed_at_ns": 1798388530485857783,
+		"hashes": {
+			"apps/mobile/src/database/components/database-gate.component.tsx": "576b0a306914582245fb188290f7aa25f66b254e9e9ef37f1b9d0fb802133fcd"
+		},
+		"word_count": 227
+	},
+	"apps/mobile/src/database/helpers/sqlite-named-parameters.helper.spec.ts": {
+		"size": 460,
+		"mtime_ns": 1798388436161805661,
+		"indexed_at_ns": 1798388530486155959,
+		"hashes": {
+			"apps/mobile/src/database/helpers/sqlite-named-parameters.helper.spec.ts": "73a8c74260db552c523b7a8c755655579b0431fa6082a61649bbf468ee64c4b5"
+		},
+		"word_count": 50
+	},
+	"apps/mobile/src/database/helpers/sqlite-named-parameters.helper.ts": {
+		"size": 382,
+		"mtime_ns": 1798388459787437238,
+		"indexed_at_ns": 1798388530486423988,
+		"hashes": {
+			"apps/mobile/src/database/helpers/sqlite-named-parameters.helper.ts": "abdefde74138cb9154406f148a3c23f6e79b2102961c445c84c62396bbba6c83"
+		},
+		"word_count": 47
+	},
+	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": {
+		"size": 4994,
+		"mtime_ns": 1798388492754318856,
+		"indexed_at_ns": 1798388530486788580,
+		"hashes": {
+			"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": "72e638276bdce93f5105f1bf153ae836309eb83c1f27f12f08e1f4cf10bca6f9"
+		},
+		"word_count": 419
+	},
+	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.tsx": {
+		"size": 1791,
+		"mtime_ns": 1798388459804437693,
+		"indexed_at_ns": 1798388530487067730,
+		"hashes": {
+			"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.tsx": "a18d8a178166aa2e51caa054821d5e4a7995e1121735f904d636ca52255a23e0"
+		},
+		"word_count": 189
+	},
+	"apps/mobile/src/services/core-services-impl.ts": {
+		"size": 491,
+		"mtime_ns": 1798388459796437479,
+		"indexed_at_ns": 1798388530487357991,
+		"hashes": {
+			"apps/mobile/src/services/core-services-impl.ts": "59f5b873379927778a313d3237d497fbf922bcc948367a08b102255699473322"
+		},
+		"word_count": 45
 	}
 }

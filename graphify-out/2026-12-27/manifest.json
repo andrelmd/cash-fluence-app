@@ -13,15 +13,15 @@
 		"ast_empty": true
 	},
 	"package.json": {
-		"mtime": 1798386054.842112,
-		"seen": 1798386435.6040595,
-		"ast_hash": "ad3e2af53f06b12544d4afa7b9d706a6",
+		"mtime": 1798388246.9817567,
+		"seen": 1798388327.4880152,
+		"ast_hash": "9dc8343f279b3f1ff56b57799df1728d",
 		"semantic_hash": ""
 	},
 	"AGENTS.md": {
-		"mtime": 1798386900.577299,
-		"seen": 1798386964.8603547,
-		"ast_hash": "0fd758a55e17d8f79f39b2354c124714",
+		"mtime": 1798388140.1169126,
+		"seen": 1798388327.4923887,
+		"ast_hash": "73e1b96a6d8d40cd407a43ffe9155114",
 		"semantic_hash": ""
 	},
 	"README.md": {
@@ -181,9 +181,9 @@
 		"semantic_hash": ""
 	},
 	"apps/desktop/package.json": {
-		"mtime": 1798385906.0979826,
-		"seen": 1798386435.604021,
-		"ast_hash": "15eaaa628f6c5303e992ac7314787dd2",
+		"mtime": 1798387911.5308561,
+		"seen": 1798388327.4843626,
+		"ast_hash": "f1365adffba576636c527ad7bc8a0a78",
 		"semantic_hash": ""
 	},
 	"apps/desktop/src-tauri/Cargo.toml": {
@@ -301,15 +301,15 @@
 		"semantic_hash": ""
 	},
 	"eslint.config.mjs": {
-		"mtime": 1798386098.8223283,
-		"seen": 1798386435.604058,
-		"ast_hash": "bdbb32f34d15cc1225b4943f5260b1f4",
+		"mtime": 1798388123.5914733,
+		"seen": 1798388327.4880135,
+		"ast_hash": "119b12cc26304be6730c1fbc26dc6b0d",
 		"semantic_hash": ""
 	},
 	"packages/core/package.json": {
-		"mtime": 1798385906.0879824,
-		"seen": 1798386435.6040604,
-		"ast_hash": "98146bb39b38c12e1a04e6e865c84a4d",
+		"mtime": 1798387911.525856,
+		"seen": 1798388327.4880161,
+		"ast_hash": "be324dfa2ed10c0176a93dc51121e737",
 		"semantic_hash": ""
 	},
 	"packages/core/src/categories/entities/category-repository.ts": {
@@ -679,9 +679,9 @@
 		"semantic_hash": ""
 	},
 	"packages/core/src/index.ts": {
-		"mtime": 1798387049.3153524,
-		"seen": 1798387108.39705,
-		"ast_hash": "7c4b0bd18da54d1d47aa97fe3212dc36",
+		"mtime": 1798387682.6878476,
+		"seen": 1798387719.2299879,
+		"ast_hash": "92161a066e6bdcce208f8bb58fe12edf",
 		"semantic_hash": ""
 	},
 	"packages/core/src/interfaces/entity-service-delete.interface.ts": {
@@ -1873,9 +1873,9 @@
 		"semantic_hash": ""
 	},
 	"packages/core/src/backup/schemas/backup-payload.schema.spec.ts": {
-		"mtime": 1798387088.0264068,
-		"seen": 1798387108.395404,
-		"ast_hash": "4b724fd1031a8b45b5b52dbd81a45ed9",
+		"mtime": 1798387393.3233771,
+		"seen": 1798387479.5585043,
+		"ast_hash": "e5baf7e6f94955c870d7fe5a2f41ac74",
 		"semantic_hash": ""
 	},
 	"packages/core/src/backup/schemas/backup-payload.schema.ts": {
@@ -1885,9 +1885,9 @@
 		"semantic_hash": ""
 	},
 	"packages/core/src/backup/services/backup.service.spec.ts": {
-		"mtime": 1798387095.8236191,
-		"seen": 1798387108.3954065,
-		"ast_hash": "4d4bb0195392cfbb2dcc1a671ea42226",
+		"mtime": 1798387437.3995028,
+		"seen": 1798387479.5585346,
+		"ast_hash": "2e15a4b84c077a796c65d1e7bae09240",
 		"semantic_hash": ""
 	},
 	"packages/core/src/backup/services/backup.service.ts": {
@@ -1896,10 +1896,184 @@
 		"ast_hash": "e445bd54f0863d350826322d9671f1f3",
 		"semantic_hash": ""
 	},
+	"packages/core/src/database/migrations/migrations.generated.ts": {
+		"mtime": 1798387642.3679402,
+		"seen": 1798387719.2293148,
+		"ast_hash": "f82988dc0025cc825b53d0ade108dfcf",
+		"semantic_hash": ""
+	},
+	"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": {
+		"mtime": 1798387708.512522,
+		"seen": 1798387719.2293162,
+		"ast_hash": "853ef3887ac74dad8c6710a1ef8ccce4",
+		"semantic_hash": ""
+	},
+	"packages/core/src/database/migrations/sql-migration-runner.helper.ts": {
+		"mtime": 1798387694.3281515,
+		"seen": 1798387719.2293174,
+		"ast_hash": "9eb5b292489542be9b4604ff6641dd06",
+		"semantic_hash": ""
+	},
+	"scripts/sync-migrations.mjs": {
+		"mtime": 1798387645.19087,
+		"seen": 1798387719.2320719,
+		"ast_hash": "886fef5634241739fb7dc37aa9e0c8b7",
+		"semantic_hash": ""
+	},
+	"apps/mobile/app.config.ts": {
+		"mtime": 1798388035.446134,
+		"seen": 1798388327.4879818,
+		"ast_hash": "aa5697da7ae7a417058a5e626306bb12",
+		"semantic_hash": ""
+	},
+	"apps/mobile/app/_layout.tsx": {
+		"mtime": 1798388459.8074377,
+		"seen": 1798388531.4960418,
+		"ast_hash": "c07da42b714e2626224f51d308c748be",
+		"semantic_hash": ""
+	},
+	"apps/mobile/app/index.tsx": {
+		"mtime": 1798387986.1488283,
+		"seen": 1798388327.4879842,
+		"ast_hash": "2a9e3f3ef97538241a1b761e47bd163c",
+		"semantic_hash": ""
+	},
+	"apps/mobile/global.css": {
+		"mtime": 1798387986.1138275,
+		"seen": 1798388327.4879854,
+		"ast_hash": "0f68b6926f6295c17a08976189052b14",
+		"semantic_hash": ""
+	},
+	"apps/mobile/global.d.ts": {
+		"mtime": 1798388035.441134,
+		"seen": 1798388327.4879863,
+		"ast_hash": "efa1d28240103666f5d5252085e29bfc",
+		"semantic_hash": ""
+	},
+	"apps/mobile/jest.config.js": {
+		"mtime": 1798387986.133828,
+		"seen": 1798388327.4879873,
+		"ast_hash": "ed6f37bf13a78b83493af22aa7ba191d",
+		"semantic_hash": ""
+	},
+	"apps/mobile/metro.config.js": {
+		"mtime": 1798387986.1238277,
+		"seen": 1798388327.4879882,
+		"ast_hash": "ef22687ef885a58c03ad5f76d787bdc2",
+		"semantic_hash": ""
+	},
+	"apps/mobile/nativewind-env.d.ts": {
+		"mtime": 1798387986.1188276,
+		"seen": 1798388327.4879892,
+		"ast_hash": "b02bcf4fde15f746f6e5248537d0b156",
+		"semantic_hash": ""
+	},
+	"apps/mobile/package.json": {
+		"mtime": 1798388140.1239126,
+		"seen": 1798388327.4879904,
+		"ast_hash": "786b9959f57bb049ae1fd7b01752c0e1",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/smoke.spec.tsx": {
+		"mtime": 1798388035.4511342,
+		"seen": 1798388327.487991,
+		"ast_hash": "1abe701b10c80fac424bf37b2d9f1806",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/test/css-mock.js": {
+		"mtime": 1798387986.1399477,
+		"seen": 1798388327.487992,
+		"ast_hash": "73c0f77ffd19a4043aca19410be35b8c",
+		"semantic_hash": ""
+	},
+	"apps/mobile/tsconfig.json": {
+		"mtime": 1798388035.4361339,
+		"seen": 1798388327.487993,
+		"ast_hash": "7edfcbfc7a427dd493e20408271e7923",
+		"semantic_hash": ""
+	},
+	"apps/mobile/assets/adaptive-icon.png": {
+		"mtime": 1798387856.0512753,
+		"seen": 1798388327.4930172,
+		"ast_hash": "3fa4420986811b429d7f1654da77ac3b",
+		"semantic_hash": ""
+	},
+	"apps/mobile/assets/favicon.png": {
+		"mtime": 1798387856.0533044,
+		"seen": 1798388327.4930184,
+		"ast_hash": "3fa4420986811b429d7f1654da77ac3b",
+		"semantic_hash": ""
+	},
+	"apps/mobile/assets/icon.png": {
+		"mtime": 1798387856.0499544,
+		"seen": 1798388327.4930196,
+		"ast_hash": "3fa4420986811b429d7f1654da77ac3b",
+		"semantic_hash": ""
+	},
+	"apps/mobile/assets/splash-icon.png": {
+		"mtime": 1798387856.0522916,
+		"seen": 1798388327.4930208,
+		"ast_hash": "3fa4420986811b429d7f1654da77ac3b",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": {
+		"mtime": 1798388508.1517308,
+		"seen": 1798388531.4962034,
+		"ast_hash": "c81af53837cfe9a0ae8fc4b7a1864766",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": {
+		"mtime": 1798388459.7924373,
+		"seen": 1798388531.4962049,
+		"ast_hash": "645921c46f87feadcc4c3b5fe6821371",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/database/components/database-gate.component.spec.tsx": {
+		"mtime": 1798388492.7493188,
+		"seen": 1798388531.4962058,
+		"ast_hash": "0fe943f0a8fac6d99d0304d91aab25cf",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/database/components/database-gate.component.tsx": {
+		"mtime": 1798388459.8004377,
+		"seen": 1798388531.4962068,
+		"ast_hash": "78da0d30b61c06ac342b9f4deeed5114",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/database/helpers/sqlite-named-parameters.helper.spec.ts": {
+		"mtime": 1798388436.1618056,
+		"seen": 1798388531.496208,
+		"ast_hash": "2e42f337b1ff96594615f52ced9c296c",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/database/helpers/sqlite-named-parameters.helper.ts": {
+		"mtime": 1798388459.7874372,
+		"seen": 1798388531.496209,
+		"ast_hash": "de61e8dfaab01d7071ccf9b364e5c0b0",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": {
+		"mtime": 1798388492.754319,
+		"seen": 1798388531.4962127,
+		"ast_hash": "f52381692ad4348fc3d2c4cdc8806735",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.tsx": {
+		"mtime": 1798388459.8044376,
+		"seen": 1798388531.4962134,
+		"ast_hash": "b897d7667ef1044ac455cf52ebce78c1",
+		"semantic_hash": ""
+	},
+	"apps/mobile/src/services/core-services-impl.ts": {
+		"mtime": 1798388459.7964375,
+		"seen": 1798388531.4962144,
+		"ast_hash": "9e6d1858cb87c62e2a0777b46933d27c",
+		"semantic_hash": ""
+	},
 	"package-lock.json": {
-		"mtime": 1798386071.291567,
-		"seen": 1798386435.610746,
-		"ast_hash": "10ffcced3bce4f05d183c0fcdadc51a1",
+		"mtime": 1798388256.6710148,
+		"seen": 1798388327.493022,
+		"ast_hash": "48a4a4fcd93ebd0b93e8afbe7c9ec21d",
 		"semantic_hash": ""
 	}
 }
