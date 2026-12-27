@@ -11,7 +11,7 @@
 - Token cost: 26,137 input · 1,179 output
 
 ## Graph Freshness
-- Built from commit: `eccf423c`
+- Built from commit: `24da48f9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -121,14 +121,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `CategoryFormProps` --references--> `Category`  [EXTRACTED]
   src/categories/components/category-form.component.tsx → src/categories/entities/category.model.ts
-- `CommandShortcut()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/command.component.tsx → src/utils/cn.util.ts
-- `FieldSet()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/field.component.tsx → src/utils/cn.util.ts
-- `FieldLegend()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/field.component.tsx → src/utils/cn.util.ts
-- `FieldGroup()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/field.component.tsx → src/utils/cn.util.ts
+- `createRecurrence()` --calls--> `Recurrence`  [EXTRACTED]
+  src/recurrences/services/recurrence-processor.service.spec.ts → src/recurrences/entities/recurrence.model.ts
+- `BalanceSeriesInput` --references--> `Transaction`  [EXTRACTED]
+  src/helpers/daily-series-calculation.helper.ts → src/transactions/entities/transaction.model.ts
+- `transaction()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/daily-series-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `ExampleEntity` --references--> `TransactionType`  [EXTRACTED]
+  src/database/helpers/query-builder.helper.spec.ts → src/transactions/constants/transaction-type.constants.ts
 
 ## Import Cycles
 - None detected.
@@ -412,24 +412,24 @@ Cohesion: 0.13
 Nodes (9): Between(), paid(), unpaid(), expense(), TransactionDeleteInstallmentsDialogProps, TransactionFormProps, Transaction, TransactionRepository (+1 more)
 
 ## Knowledge Gaps
-- **38 isolated node(s):** `cash-fluence`, `DASHBOARD`, `TRANSACTIONS`, `CATEGORIES`, `PLANNINGS` (+33 more)
+- **38 isolated node(s):** `ALL`, `CREATE_DATE`, `DUE_DATE`, `PAYMENT_DATE`, `EXPENSE` (+33 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 497 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **27 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `dayjs` connect `dayjs` to `use-dashboard-data.hook.ts`, `react`, `transaction-form.component.tsx`, `recurrence-form.component.tsx`, `lock-repository.ts`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `App.tsx`, `vitest`, `use-dashboard-data.hook.ts`, `dependencies`, `where-clause-builder.helper.ts`, `query-operators.helper.ts`, `package.json`, `transaction-form.component.tsx`, `TransactionType`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
-- **What connects `cash-fluence`, `DASHBOARD`, `TRANSACTIONS` to the rest of the system?**
+- **Why does `react` connect `react` to `use-dashboard-data.hook.ts`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `recurrence-form.component.tsx`, `sidebar.component.tsx`, `cn`, `sheet.component.tsx`, `pending-transactions-table.component.tsx`, `recurrence-processor.component.tsx`, `App.tsx`, `dependencies`, `dropdown-menu.component.tsx`, `database-gate.component.tsx`, `package.json`, `field.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `multi-select.component.tsx`?**
+  _High betweenness centrality (0.083) - this node is a cross-community bridge._
+- **What connects `ALL`, `CREATE_DATE`, `DUE_DATE` to the rest of the system?**
   _38 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sqlite.adapter.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.12395929694727105 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `react` to `use-dashboard-data.hook.ts`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `recurrence-form.component.tsx`, `sidebar.component.tsx`, `cn`, `sheet.component.tsx`, `pending-transactions-table.component.tsx`, `recurrence-processor.component.tsx`, `App.tsx`, `dependencies`, `dropdown-menu.component.tsx`, `database-gate.component.tsx`, `package.json`, `field.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
+- **Why does `dayjs` connect `dayjs` to `use-dashboard-data.hook.ts`, `react`, `transaction-form.component.tsx`, `recurrence-form.component.tsx`, `lock-repository.ts`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `App.tsx`, `vitest`, `use-dashboard-data.hook.ts`, `dependencies`, `where-clause-builder.helper.ts`, `query-operators.helper.ts`, `package.json`, `transaction-form.component.tsx`, `TransactionType`?**
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
   _Cohesion score 0.07724505327245053 - nodes in this community are weakly interconnected._
 - **Why does `cn()` connect `cn` to `Category`, `react`, `transaction-form.component.tsx`, `app-layout.component.tsx`, `sidebar.component.tsx`, `app-sidebar.component.tsx`, `sheet.component.tsx`, `pending-transactions-table.component.tsx`, `dropdown-menu.component.tsx`, `database-gate.component.tsx`, `transaction-form.component.tsx`, `field.component.tsx`, `app-version-card.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.052) - this node is a cross-community bridge._
+  _High betweenness centrality (0.056) - this node is a cross-community bridge._
 - **Should `transaction-form.component.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13213213213213212 - nodes in this community are weakly interconnected._
