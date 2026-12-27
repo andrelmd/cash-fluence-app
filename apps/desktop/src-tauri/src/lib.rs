@@ -1,0 +1,73 @@
+use dotenv::dotenv;
+
+pub mod database;
+pub mod sql_transaction;
+pub mod migrations {
+    pub mod v1;
+    pub mod v2;
+	pub mod v3;
+	pub mod v4;
+}
+
+pub mod logger;
+
+use crate::migrations::v1::execute_migration as execute_migration_v1;
+use crate::migrations::v2::execute_migration as execute_migration_v2;
+use crate::migrations::v3::execute_migration as execute_migration_v3;
+use crate::migrations::v4::execute_migration as execute_migration_v4;
+
+#[cfg_attr(mobile, tauri::mobile_entry_point)]
+pub fn run() {
+    dotenv().ok();
+
+    let context = tauri::generate_context!();
+    let app_identifier = context.config().identifier.clone();
+    let config_dir = database::app_config_dir(&app_identifier)
+        .expect("No App config path was found!");
+    let default_db_host = database::default_db_host();
+    let (database_path, _) = database::resolve_database_path(&config_dir, &default_db_host)
+        .unwrap_or_else(|err| {
+            eprintln!("Failed to load database configuration: {err}");
+            (
+                database::default_database_path(&config_dir, &default_db_host),
+                false,
+            )
+        });
+    let database_url = database::database_url(&database_path);
+
+    tauri::Builder::default()
+        .manage(sql_transaction::SqlTransactionState::default())
+        .plugin(tauri_plugin_process::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
+        .plugin(tauri_plugin_dialog::init())
+        .plugin(
+            tauri_plugin_sql::Builder::new()
+                .add_migrations(
+                    &database_url,
+                    vec![
+                        execute_migration_v1(),
+                        execute_migration_v2(),
+                        execute_migration_v3(),
+                        execute_migration_v4(),
+                    ],
+                )
+                .build(),
+        )
+        .plugin(tauri_plugin_opener::init())
+        .invoke_handler(tauri::generate_handler![
+            logger::log,
+            database::get_database_info,
+            database::ensure_database_directory,
+            database::check_move_destination,
+            database::move_database,
+            database::delete_database,
+            database::reset_database_location,
+            sql_transaction::begin_sql_transaction,
+            sql_transaction::tx_select,
+            sql_transaction::tx_execute,
+            sql_transaction::commit_sql_transaction,
+            sql_transaction::rollback_sql_transaction
+        ])
+        .run(context)
+        .expect("error while running tauri application");
+}

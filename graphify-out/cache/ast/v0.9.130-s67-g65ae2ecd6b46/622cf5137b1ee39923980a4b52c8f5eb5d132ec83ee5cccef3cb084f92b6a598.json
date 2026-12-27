@@ -1,0 +1,328 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"label": "lib.rs",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"label": "run()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L20"
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"target": "dotenv",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L1",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "dotenv",
+				"segments": ["dotenv", "dotenv"],
+				"absolute": false,
+				"written": "dotenv::dotenv"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"target": "execute_migration_as_execute_migration_v1",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L14",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_name": "execute_migration",
+			"_rust_use_module_path": {
+				"root": "crate",
+				"segments": ["crate", "migrations", "v1", "execute_migration"],
+				"absolute": false,
+				"written": "crate::migrations::v1::execute_migration as execute_migration_v1"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"target": "execute_migration_as_execute_migration_v2",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L15",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_name": "execute_migration",
+			"_rust_use_module_path": {
+				"root": "crate",
+				"segments": ["crate", "migrations", "v2", "execute_migration"],
+				"absolute": false,
+				"written": "crate::migrations::v2::execute_migration as execute_migration_v2"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"target": "execute_migration_as_execute_migration_v3",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L16",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_name": "execute_migration",
+			"_rust_use_module_path": {
+				"root": "crate",
+				"segments": ["crate", "migrations", "v3", "execute_migration"],
+				"absolute": false,
+				"written": "crate::migrations::v3::execute_migration as execute_migration_v3"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"target": "execute_migration_as_execute_migration_v4",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L17",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_name": "execute_migration",
+			"_rust_use_module_path": {
+				"root": "crate",
+				"segments": ["crate", "migrations", "v4", "execute_migration"],
+				"absolute": false,
+				"written": "crate::migrations::v4::execute_migration as execute_migration_v4"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lib_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L20",
+			"weight": 1.0
+		}
+	],
+	"raw_calls": [
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "dotenv",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L21"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "config",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L24"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "app_config_dir",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "database",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L25"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "default_db_host",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "database",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L27"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "unwrap_or_else",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L28"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "resolve_database_path",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "database",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L28"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "default_database_path",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "database",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L32"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "database_url",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "database",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L36"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "invoke_handler",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "plugin",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "plugin",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "plugin",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "plugin",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "plugin",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "manage",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "default",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tauri::Builder",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L38"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "default",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "sql_transaction::SqlTransactionState",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L39"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "init",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tauri_plugin_process",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L40"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "new",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tauri_plugin_updater::Builder",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L41"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "init",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tauri_plugin_dialog",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L42"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "add_migrations",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L44"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "new",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tauri_plugin_sql::Builder",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L44"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "execute_migration_v1",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L48"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "execute_migration_v2",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L49"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "execute_migration_v3",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L50"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "execute_migration_v4",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L51"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lib_run",
+			"callee": "init",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tauri_plugin_opener",
+			"source_file": "apps/desktop/src-tauri/src/lib.rs",
+			"source_location": "L56"
+		}
+	]
+}
