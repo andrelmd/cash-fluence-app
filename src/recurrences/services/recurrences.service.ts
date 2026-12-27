@@ -1,4 +1,4 @@
-import dayjs from "dayjs"
+import dayjs, { Dayjs } from "dayjs"
 import { SelectOptionsWithoutTable } from "../../database/types/select-options-without-table.type"
 import { EntityServiceDelete } from "../../interfaces/entity-service-delete.interface"
 import { EntityServiceGetAll } from "../../interfaces/entity-service-get-all.interface"
@@ -96,14 +96,7 @@ export class RecurrencesService
 		return dayjs(lastRecurrence.dueDate).year()
 	}
 
-	async updateNextExecutionDate(id: number) {
-		const recurrence = await this.getOne({ where: { id } })
-
-		if (!recurrence) {
-			throw new Error("Recurrence not found")
-		}
-
-		const nextExecutionDate = dayjs().add(1, "month").startOf("month").startOf("day")
-		await this.update({ ...recurrence, nextExecutionDate })
+	async updateNextExecutionDate(id: number, nextExecutionDate: Dayjs): Promise<void> {
+		await this.repository.update({ data: { nextExecutionDate }, where: { id } })
 	}
 }

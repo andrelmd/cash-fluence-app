@@ -17,7 +17,7 @@ src/                          # React frontend
 ├── dashboard/                # feature slice: components/ pages/
 ├── transactions/             # feature slice: components/ constants/ entities/ pages/ services/
 ├── plannings/                # feature slice: components/ entities/ pages/ services/
-├── recurrences/              # feature slice: components/ entities/ pages/ services/
+├── recurrences/              # feature slice: components/ constants/ entities/ helpers/ pages/ services/
 ├── lock/                     # feature slice: entities/ services/
 ├── settings/                 # feature slice: components/ entities/ pages/ services/
 ├── database/

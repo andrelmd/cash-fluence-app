@@ -1,5 +1,6 @@
 import dayjs, { Dayjs } from "dayjs"
 import { TransactionType } from "../../transactions/constants/transaction-type.constants"
+import { getNextExecutionDate } from "../helpers/recurrence-schedule.helper"
 
 export class Recurrence {
 	id: number | null
@@ -19,7 +20,7 @@ export class Recurrence {
 		description,
 		categoryIds = [],
 		id = null,
-		nextExecutionDate = dayjs().add(1, "month").startOf("month").startOf("day"),
+		nextExecutionDate = getNextExecutionDate(dayjs()),
 	}: {
 		amount: number
 		dueDate: Dayjs
