@@ -73,6 +73,11 @@ Applied to **all files and symbols**; the legacy tree was migrated to these conv
   - `foo.spec.ts(x)` — colocated test mirroring the file it tests (`foo.component.spec.tsx`, `foo.helper.spec.ts`, `foo.adapter.spec.ts`, `foo.constants.spec.ts`)
 - **Symbols**: PascalCase for components, classes, interfaces, types, enums; **no `I` prefix on interfaces and no `T` prefix on declared types/aliases** (use `DatabaseService`, `Color`, `Where`, `SaveOptions`) — the `T` prefix is reserved for generic type parameters (`TEntity`, `TData`, `TValue`); camelCase for functions, variables, hooks (`useXxx`); SCREAMING_SNAKE_CASE only for true constants; component props named `<ComponentName>Props` (e.g. `BalanceCardProps`); booleans read as predicates (`isXxx`, `hasXxx`, `canXxx`); no spelling errors or copy-pasted names.
 
+## Git workflow
+- Never work directly on `main` or `release`. Before starting any change, create a dedicated branch from an up-to-date `main` using Conventional Commit prefixes: `feat/<slug>` (new feature), `fix/<slug>` (bug fix), `refactor/<slug>` (refactor), `ci/<slug>` (CI/workflows), `chore/<slug>` (tooling/version bumps), `docs/<slug>` (documentation), `style/<slug>` (formatting only), `test/<slug>` (tests only).
+- Keep commits semantic and scoped (Conventional Commits, e.g. `feat(transactions): ...`), commit on the change branch, and integrate/release through the repository workflow (`release` branch triggers publish).
+- Version bumps update `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` (`cash-fluence` package entry), and `src-tauri/tauri.conf.json` together, and use the `cash-fluence-vX.Y.Z` tag.
+
 ## Commands & verification
 - `npm run tauri dev` is the real dev loop: Tauri runs `beforeDevCommand: npm run dev` and loads `http://localhost:1420` (strict port; Vite watch ignores `src-tauri/**`).
 - `npm test` (`vitest run`) / `npm run test:watch` run the Vitest suite; config in `vitest.config.ts` (jsdom, `src/test/setup.ts` with jest-dom matchers + RTL cleanup). Tests are colocated as `*.spec.ts(x)` and `tsc` typechecks them during `npm run build`. No linter or standalone typecheck script; `tsc` has `strict`, `noUnusedLocals`, `noUnusedParameters`.
@@ -94,7 +99,7 @@ Applied to **all files and symbols**; the legacy tree was migrated to these conv
 
 ## Release
 - Pushing to branch `release` triggers `.github/workflows/publish.yml` (Ubuntu 24.04 + Windows) to build and upload a **draft** release tagged `cash-fluence-v__VERSION__`, signed with `TAURI_SIGNING_PRIVATE_KEY` / `_PASSWORD` secrets; the updater fetches `latest.json` from that release.
-- Bump the version in all three places together: `package.json`, `src-tauri/Cargo.toml`, `src-tauri/tauri.conf.json` (currently `0.6.0`).
+- Bump the version in all places together: `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` (`cash-fluence` package entry), and `src-tauri/tauri.conf.json` (currently `0.7.0`).
 
 ## graphify
 
