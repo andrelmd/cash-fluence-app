@@ -556,26 +556,26 @@
   },
   "src-tauri/src/migrations/v1/query.sql": {
     "mtime": 1798281553.3944185,
-    "seen": 1798383463.3507283,
-    "ast_hash": "",
+    "seen": 1798384442.9403946,
+    "ast_hash": "92a8c2d1dbd0143d6750c7b1f5b97286",
     "semantic_hash": ""
   },
   "src-tauri/src/migrations/v2/query.sql": {
     "mtime": 1798281553.3944988,
-    "seen": 1798383463.3507304,
-    "ast_hash": "",
+    "seen": 1798384442.940397,
+    "ast_hash": "ba5e53b395e0f26f9f3c65ebab9dce8f",
     "semantic_hash": ""
   },
   "src-tauri/src/migrations/v3/query.sql": {
     "mtime": 1798281553.3945723,
-    "seen": 1798383463.3507326,
-    "ast_hash": "",
+    "seen": 1798384442.9403996,
+    "ast_hash": "ca4ea3298a78c4ffc83ed646cb3272a4",
     "semantic_hash": ""
   },
   "src-tauri/src/migrations/v4/query.sql": {
     "mtime": 1798381361.4585407,
-    "seen": 1798383463.3507342,
-    "ast_hash": "",
+    "seen": 1798384442.9404013,
+    "ast_hash": "04d8e6e0bfae7010d835d69005a393d5",
     "semantic_hash": ""
   },
   "src/categories/components/category-card.component.spec.tsx": {
