@@ -4,7 +4,9 @@ import { CardList } from "../../components/ui/card-list.component"
 import { DateFilter } from "../../components/ui/date-filter.component"
 import { ToggleGroup, ToggleGroupItem } from "../../components/ui/toggle-group.component"
 import { usePeriodFilterContext } from "../../contexts/period-filter.context"
+import { useFetchOpeningBalance } from "../../hooks/use-fetch-opening-balance.hook"
 import { useFetchTransactions } from "../../hooks/use-fetch-transactions.hook"
+import { MonthOpeningBalanceCard } from "../components/month-opening-balance-card.component"
 import { TransactionCard } from "../components/transaction-card.component"
 import { TransactionForm } from "../components/transaction-form.component"
 import { TransactionFilterType } from "../constants/transaction-filter-type.constants"
@@ -17,6 +19,7 @@ export const Transactions = () => {
 	const { startDate, endDate, date } = usePeriodFilterContext()
 
 	const { data, isLoading } = useFetchTransactions({ startDate, endDate, filterType })
+	const { data: openingBalance, isLoading: isOpeningBalanceLoading } = useFetchOpeningBalance(startDate)
 
 	const handleOnEdit = useCallback((transaction: Transaction) => {
 		setTransaction(transaction)
@@ -64,6 +67,13 @@ export const Transactions = () => {
 					</div>
 
 					<Button onClick={handleOnOpen}>Criar nova transação</Button>
+				</div>
+				<div className="px-4">
+					<MonthOpeningBalanceCard
+						balance={openingBalance ?? 0}
+						date={date}
+						isLoading={isOpeningBalanceLoading}
+					/>
 				</div>
 				<div className="overflow-auto flex-1 flex p-4">
 					<CardList
