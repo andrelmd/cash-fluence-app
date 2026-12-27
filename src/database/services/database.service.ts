@@ -50,4 +50,8 @@ export class DatabaseServiceImpl implements DatabaseService {
 	async upsert<TEntity>(options: UpsertOptions<TEntity>): Promise<QueryResult> {
 		return await this.databaseAdapter.upsert<TEntity>(options)
 	}
+
+	runInTransaction<TResult>(callback: () => Promise<TResult>): Promise<TResult> {
+		return this.databaseAdapter.runInTransaction(callback)
+	}
 }

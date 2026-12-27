@@ -198,4 +198,23 @@ export class SqliteAdapter implements DatabaseAdapter {
 
 		return await this.executeLoggedMutation(db, query, values)
 	}
+
+	async runInTransaction<TResult>(callback: () => Promise<TResult>): Promise<TResult> {
+		const db = this.getDB()
+
+		await this.executeLoggedMutation(db, "BEGIN TRANSACTION", [])
+
+		try {
+			const result = await callback()
+			await this.executeLoggedMutation(db, "COMMIT", [])
+			return result
+		} catch (error) {
+			try {
+				await this.executeLoggedMutation(db, "ROLLBACK", [])
+			} catch (rollbackError) {
+				Logger.error("SqliteAdapter: Error rolling back transaction", rollbackError)
+			}
+			throw error
+		}
+	}
 }

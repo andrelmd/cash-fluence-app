@@ -90,4 +90,34 @@ describe("SqliteAdapter", () => {
 			"Database not initialized. Call init() first."
 		)
 	})
+
+	it("runs a callback inside a transaction and commits on success", async () => {
+		const database = createDatabase()
+		database.execute.mockResolvedValue({ rowsAffected: 0, lastInsertId: 0 })
+		mocks.load.mockResolvedValue(database)
+		const adapter = new SqliteAdapter()
+		await adapter.init()
+
+		const result = await adapter.runInTransaction(async () => "done")
+
+		expect(result).toBe("done")
+		expect(database.execute.mock.calls.map(([query]) => query)).toEqual(["BEGIN TRANSACTION", "COMMIT"])
+	})
+
+	it("rolls back and rethrows when the transaction callback fails", async () => {
+		const database = createDatabase()
+		database.execute.mockResolvedValue({ rowsAffected: 0, lastInsertId: 0 })
+		mocks.load.mockResolvedValue(database)
+		const adapter = new SqliteAdapter()
+		await adapter.init()
+		const error = new Error("callback failed")
+
+		await expect(
+			adapter.runInTransaction(async () => {
+				throw error
+			})
+		).rejects.toBe(error)
+
+		expect(database.execute.mock.calls.map(([query]) => query)).toEqual(["BEGIN TRANSACTION", "ROLLBACK"])
+	})
 })

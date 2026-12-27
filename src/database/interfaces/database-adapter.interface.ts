@@ -4,9 +4,10 @@ import { DeleteOptions } from "./delete-options.interface"
 import { SaveOptions } from "./save-options.interface"
 import { SelectOptions } from "./select-options.interface"
 import { SumOptions } from "./sum-options.interface"
+import { TransactionRunner } from "./transaction-runner.interface"
 import { UpdateOptions } from "./update-options.interface"
 
-export interface DatabaseAdapter {
+export interface DatabaseAdapter extends TransactionRunner {
 	init(): Promise<void>
 	close(): Promise<void>
 	find<TEntity>(options: SelectOptions<TEntity>): Promise<TEntity[]>

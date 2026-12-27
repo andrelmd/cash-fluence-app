@@ -32,6 +32,7 @@ describe("DatabaseSettingsServiceImpl", () => {
 			update: vi.fn(),
 			delete: vi.fn(),
 			upsert: vi.fn(),
+			runInTransaction: vi.fn(),
 		}
 
 		return new DatabaseSettingsServiceImpl(
