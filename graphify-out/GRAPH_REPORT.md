@@ -11,7 +11,7 @@
 - Token cost: 26,137 input · 1,179 output
 
 ## Graph Freshness
-- Built from commit: `335806a9`
+- Built from commit: `2a275bdf`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -400,7 +400,7 @@ Cohesion: 0.14
 Nodes (8): PendingTransactionsTableProps, Between(), SumOptionsWithoutTable, TransactionDeleteInstallmentsDialogProps, TransactionFormProps, Transaction, TransactionRepository, TransactionsService
 
 ## Knowledge Gaps
-- **38 isolated node(s):** `EXPENSE`, `INCOME`, `CATEGORIES`, `FIRST_YEAR_TRANSACTION`, `LAST_YEAR_TRANSACTION` (+33 more)
+- **38 isolated node(s):** `cash-fluence`, `EXPENSE`, `INCOME`, `CATEGORIES`, `FIRST_YEAR_TRANSACTION` (+33 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 499 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **30 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -408,16 +408,16 @@ Nodes (8): PendingTransactionsTableProps, Between(), SumOptionsWithoutTable, Tra
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `react` to `Button`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `cn`, `field.component.tsx`, `cn.util.ts`, `pending-transactions-table.component.tsx`, `use-dashboard-data.hook.ts`, `dependencies`, `dropdown-menu.component.tsx`, `controlled-color-select.component.tsx`, `package.json`, `transaction-form.component.tsx`, `date-filter.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.068) - this node is a cross-community bridge._
-- **What connects `EXPENSE`, `INCOME`, `CATEGORIES` to the rest of the system?**
+  _High betweenness centrality (0.067) - this node is a cross-community bridge._
+- **What connects `cash-fluence`, `EXPENSE`, `INCOME` to the rest of the system?**
   _38 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sqlite.adapter.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Why does `dayjs` connect `dayjs` to `Button`, `react`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `lock-repository.ts`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `Recurrence`, `vitest`, `use-dashboard-data.hook.ts`, `dependencies`, `where-clause-builder.helper.ts`, `package.json`, `transaction-form.component.tsx`, `date-filter.component.tsx`, `TransactionType`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
   _Cohesion score 0.10588972431077694 - nodes in this community are weakly interconnected._
 - **Why does `cn()` connect `cn` to `Button`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `field.component.tsx`, `cn.util.ts`, `pending-transactions-table.component.tsx`, `dropdown-menu.component.tsx`, `transaction-form.component.tsx`, `controlled-color-select.component.tsx`, `date-filter.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.057) - this node is a cross-community bridge._
+  _High betweenness centrality (0.050) - this node is a cross-community bridge._
 - **Should `transaction-form.component.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.11748381128584644 - nodes in this community are weakly interconnected._

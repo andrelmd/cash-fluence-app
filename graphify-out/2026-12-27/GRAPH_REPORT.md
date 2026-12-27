@@ -11,7 +11,7 @@
 - Token cost: 26,137 input · 1,179 output
 
 ## Graph Freshness
-- Built from commit: `11243a01`
+- Built from commit: `335806a9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -119,16 +119,16 @@
 10. `Category` - 29 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `ColorCircleProps` --references--> `Color`  [EXTRACTED]
-  src/components/ui/color-circle.component.tsx → src/types/color.type.ts
-- `CommandShortcut()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/command.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuCheckboxItem()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuRadioItem()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
-- `DropdownMenuLabel()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/dropdown-menu.component.tsx → src/utils/cn.util.ts
+- `paid()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/balance-summary-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `unpaid()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/balance-summary-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `expense()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/category-expense-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
+- `BalanceSeriesInput` --references--> `Transaction`  [EXTRACTED]
+  src/helpers/daily-series-calculation.helper.ts → src/transactions/entities/transaction.model.ts
+- `transaction()` --calls--> `Transaction`  [EXTRACTED]
+  src/helpers/daily-series-calculation.helper.spec.ts → src/transactions/entities/transaction.model.ts
 
 ## Import Cycles
 - None detected.
@@ -400,7 +400,7 @@ Cohesion: 0.14
 Nodes (8): PendingTransactionsTableProps, Between(), SumOptionsWithoutTable, TransactionDeleteInstallmentsDialogProps, TransactionFormProps, Transaction, TransactionRepository, TransactionsService
 
 ## Knowledge Gaps
-- **38 isolated node(s):** `cash-fluence`, `DASHBOARD`, `TRANSACTIONS`, `CATEGORIES`, `PLANNINGS` (+33 more)
+- **38 isolated node(s):** `EXPENSE`, `INCOME`, `CATEGORIES`, `FIRST_YEAR_TRANSACTION`, `LAST_YEAR_TRANSACTION` (+33 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 499 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **30 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -408,16 +408,16 @@ Nodes (8): PendingTransactionsTableProps, Between(), SumOptionsWithoutTable, Tra
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `react` to `Button`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `cn`, `field.component.tsx`, `cn.util.ts`, `pending-transactions-table.component.tsx`, `use-dashboard-data.hook.ts`, `dependencies`, `dropdown-menu.component.tsx`, `controlled-color-select.component.tsx`, `package.json`, `transaction-form.component.tsx`, `date-filter.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.074) - this node is a cross-community bridge._
-- **What connects `cash-fluence`, `DASHBOARD`, `TRANSACTIONS` to the rest of the system?**
+  _High betweenness centrality (0.068) - this node is a cross-community bridge._
+- **What connects `EXPENSE`, `INCOME`, `CATEGORIES` to the rest of the system?**
   _38 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sqlite.adapter.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Why does `cn()` connect `cn` to `Button`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `field.component.tsx`, `cn.util.ts`, `pending-transactions-table.component.tsx`, `dropdown-menu.component.tsx`, `transaction-form.component.tsx`, `controlled-color-select.component.tsx`, `date-filter.component.tsx`, `multi-select.component.tsx`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+- **Why does `dayjs` connect `dayjs` to `Button`, `react`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `lock-repository.ts`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `Recurrence`, `vitest`, `use-dashboard-data.hook.ts`, `dependencies`, `where-clause-builder.helper.ts`, `package.json`, `transaction-form.component.tsx`, `date-filter.component.tsx`, `TransactionType`?**
+  _High betweenness centrality (0.060) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
   _Cohesion score 0.10588972431077694 - nodes in this community are weakly interconnected._
-- **Why does `dayjs` connect `dayjs` to `Button`, `react`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `lock-repository.ts`, `pending-transactions-table.component.tsx`, `SelectOptionsWithoutTable`, `Recurrence`, `vitest`, `use-dashboard-data.hook.ts`, `dependencies`, `where-clause-builder.helper.ts`, `package.json`, `transaction-form.component.tsx`, `date-filter.component.tsx`, `TransactionType`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `cn()` connect `cn` to `Button`, `app-layout.component.tsx`, `transaction-form.component.tsx`, `app-version-card.component.tsx`, `field.component.tsx`, `cn.util.ts`, `pending-transactions-table.component.tsx`, `dropdown-menu.component.tsx`, `transaction-form.component.tsx`, `controlled-color-select.component.tsx`, `date-filter.component.tsx`, `multi-select.component.tsx`?**
+  _High betweenness centrality (0.057) - this node is a cross-community bridge._
 - **Should `transaction-form.component.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.11748381128584644 - nodes in this community are weakly interconnected._
