@@ -6,7 +6,7 @@ import {
 	currencyMaskToNumber,
 	Recurrence,
 } from "@cash-fluence/core"
-import { useUpdateRecurrence, useUpdateTransaction } from "@cash-fluence/core/react"
+import { useOptionalSync, useUpdateRecurrence, useUpdateTransaction } from "@cash-fluence/core/react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import dayjs from "dayjs"
 import { useEffect, useMemo, useState } from "react"
@@ -36,6 +36,7 @@ const formSchema = z.object({
 		.transform(currencyMaskToNumber)
 		.pipe(z.number("Digite um valor válido").min(1, "Valor inválido")),
 	description: z.string("Digite uma descrição válida"),
+	createdBy: z.string().nullable().optional(),
 	categoryIds: z.array(z.coerce.number()).default([]),
 	createDate: z.date("Digite uma data válida").transform((value: Date) => dayjs(value)),
 	month: z.coerce.number("Selecione um mês válido").min(0, "Mês inválido"),
@@ -56,6 +57,8 @@ export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: Recu
 	const { mutateAsync: updateFn } = useUpdateRecurrence()
 	const { mutateAsync: createTransactionFn } = useUpdateTransaction()
 	const [createTransaction, setCreateTransaction] = useState(false)
+	const sync = useOptionalSync()
+	const defaultOwnerName = sync?.status.deviceState?.ownerName ?? ""
 
 	const methods = useForm<SchemaInput, any, SchemaOutput>({
 		resolver: zodResolver(formSchema),
@@ -120,13 +123,14 @@ export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: Recu
 			type: recurrence?.type?.toString() ?? null,
 			amount: currencyMask(recurrence?.amount) || "",
 			description: recurrence?.description || "",
+			createdBy: recurrence ? (recurrence.createdBy ?? "") : defaultOwnerName,
 			categoryIds: recurrence?.categoryIds || [],
 			createDate: recurrence?.createDate?.toDate() || new Date(),
 			month: recurrence?.dueDate?.month().toString() || dayjs().month().toString(),
 			day: recurrence?.dueDate?.date().toString() || dayjs().date().toString(),
 		}
 		methods.reset(defaultValues)
-	}, [recurrence, methods])
+	}, [recurrence, methods, open, defaultOwnerName])
 
 	return (
 		<FormProvider {...methods}>
@@ -155,6 +159,11 @@ export const RecurrenceForm = ({ onOpenChange, open, recurrence, onClose }: Recu
 							/>
 							<TextField label="Valor (R$)" name="amount" mask={currencyMask} />
 							<TextField label="Descrição" name="description" />
+							<TextField
+								label="Feito por (opcional)"
+								name="createdBy"
+								placeholder="Ex.: André ou Jessica"
+							/>
 							<MultiSelectCategories name="categoryIds" label="Categorias" />
 							<div className="flex w-fit gap-4">
 								<ControlledSelect label="Dia" name="day" placeholder="Dia" options={dayOptions} />

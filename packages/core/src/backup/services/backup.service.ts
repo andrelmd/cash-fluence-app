@@ -28,6 +28,7 @@ interface TransactionRow {
 	installments: number | null
 	installmentCode: string | null
 	paymentMethod: string | null
+	createdBy?: string | null
 	categoryId?: number | null
 }
 
@@ -52,6 +53,7 @@ interface RecurrenceRow {
 	createDate: Dayjs | Date | string
 	dueDate: Dayjs | Date | string
 	nextExecutionDate: Dayjs | Date | string
+	createdBy?: string | null
 	categoryId?: number | null
 }
 
@@ -107,6 +109,7 @@ export class BackupService {
 					installments: transaction.installments ?? null,
 					installmentCode: transaction.installmentCode ?? null,
 					paymentMethod: transaction.paymentMethod ?? null,
+					createdBy: transaction.createdBy ?? null,
 					categoryId: transaction.categoryId ?? null,
 				})),
 				transactionCategories: transactionCategories.map((link) => ({
@@ -128,6 +131,7 @@ export class BackupService {
 					createDate: toIsoString(recurrence.createDate),
 					dueDate: toIsoString(recurrence.dueDate),
 					nextExecutionDate: toIsoString(recurrence.nextExecutionDate),
+					createdBy: recurrence.createdBy ?? null,
 					categoryId: recurrence.categoryId ?? null,
 				})),
 				recurrenceCategories: recurrenceCategories.map((link) => ({
@@ -246,6 +250,7 @@ export class BackupService {
 					installments: transaction.installments,
 					installmentCode: transaction.installmentCode,
 					paymentMethod: transaction.paymentMethod,
+					createdBy: transaction.createdBy ?? null,
 					categoryId: transaction.categoryId ?? null,
 				},
 			})
@@ -285,6 +290,7 @@ export class BackupService {
 					createDate: dayjs(recurrence.createDate),
 					dueDate: dayjs(recurrence.dueDate),
 					nextExecutionDate: dayjs(recurrence.nextExecutionDate),
+					createdBy: recurrence.createdBy ?? null,
 					categoryId: recurrence.categoryId ?? null,
 				},
 			})

@@ -44,6 +44,14 @@ export class RecurrenceProcessor {
 		now: Dayjs
 	): Promise<void> {
 		for (const dueDate of dueDates) {
+			const syncId = recurrence.syncId ? `rec:${recurrence.syncId}:${dueDate.format("YYYY-MM")}` : undefined
+			if (syncId) {
+				const existing = await scope.transactionsService.getOne({ where: { syncId } })
+				if (existing) {
+					continue
+				}
+			}
+
 			const transaction = new Transaction({
 				amount: recurrence.amount,
 				categoryIds: recurrence.categoryIds,
@@ -55,6 +63,8 @@ export class RecurrenceProcessor {
 				installments: null,
 				paymentDate: null,
 				id: null,
+				createdBy: recurrence.createdBy ?? null,
+				syncId,
 			})
 			await scope.transactionsService.save(transaction)
 		}

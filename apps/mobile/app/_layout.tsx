@@ -1,4 +1,4 @@
-import { CoreServicesProvider, PeriodFilterProvider } from "@cash-fluence/core/react"
+import { CoreServicesProvider, PeriodFilterProvider, SyncProvider } from "@cash-fluence/core/react"
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query"
 import dayjs from "dayjs"
 import "dayjs/locale/pt-br"
@@ -13,6 +13,8 @@ import { TransactionModalProvider } from "../src/contexts/transaction-modal.cont
 import { DatabaseGate } from "../src/database/components/database-gate.component"
 import { RecurrenceLifecycle } from "../src/recurrences/components/recurrence-lifecycle.component"
 import { coreServices } from "../src/services/core-services-impl"
+import { SyncLifecycle } from "../src/sync/components/sync-lifecycle.component"
+import { mobileSyncCoordinator } from "../src/sync/services/sync-coordinator-impl"
 import "../global.css"
 
 dayjs.locale("pt-br")
@@ -37,26 +39,29 @@ const RootContent = () => {
 			<CoreServicesProvider services={coreServices}>
 				<DatabaseGate>
 					<QueryClientProvider client={queryClient}>
-						<PeriodFilterProvider>
-							<RecurrenceLifecycle />
-							<TransactionModalProvider>
-								<Stack
-									screenOptions={{
-										headerStyle: {
-											backgroundColor: isDark ? "#0a0a0a" : "#ffffff",
-										},
-										headerTintColor: isDark ? "#fafafa" : "#0a0a0a",
-									}}
-								>
-									<Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-									<Stack.Screen
-										name="settings"
-										options={{ headerShown: true, title: "Configurações" }}
-									/>
-								</Stack>
-								<Toaster />
-							</TransactionModalProvider>
-						</PeriodFilterProvider>
+						<SyncProvider coordinator={mobileSyncCoordinator}>
+							<PeriodFilterProvider>
+								<RecurrenceLifecycle />
+								<SyncLifecycle />
+								<TransactionModalProvider>
+									<Stack
+										screenOptions={{
+											headerStyle: {
+												backgroundColor: isDark ? "#0a0a0a" : "#ffffff",
+											},
+											headerTintColor: isDark ? "#fafafa" : "#0a0a0a",
+										}}
+									>
+										<Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+										<Stack.Screen
+											name="settings"
+											options={{ headerShown: true, title: "Configurações" }}
+										/>
+									</Stack>
+									<Toaster />
+								</TransactionModalProvider>
+							</PeriodFilterProvider>
+						</SyncProvider>
 					</QueryClientProvider>
 				</DatabaseGate>
 			</CoreServicesProvider>

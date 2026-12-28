@@ -1,0 +1,9 @@
+com.andrelmd.cashfluence.lansync.lan-sync-native-pngs-0 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/build/generated/res/pngs/debug
+com.andrelmd.cashfluence.lansync.lan-sync-native-updated_navigation_xml-1 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/build/generated/updated_navigation_xml/debug
+com.andrelmd.cashfluence.lansync.lan-sync-native-mergeDebugResources-2 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.andrelmd.cashfluence.lansync.lan-sync-native-mergeDebugResources-3 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.andrelmd.cashfluence.lansync.lan-sync-native-debug-4 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/build/intermediates/merged_res/debug/mergeDebugResources
+com.andrelmd.cashfluence.lansync.lan-sync-native-debug-5 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/build/intermediates/packaged_res/debug/packageDebugResources
+com.andrelmd.cashfluence.lansync.lan-sync-native-debug-6 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/src/debug/res
+com.andrelmd.cashfluence.lansync.lan-sync-native-main-7 /home/andre/Documentos/projetos/cash-fluence-app/apps/mobile/modules/lan-sync-native/android/src/main/res
+gradleHome-0 /home/andre/.gradle

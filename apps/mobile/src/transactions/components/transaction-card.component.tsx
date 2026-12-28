@@ -42,6 +42,7 @@ export const TransactionCard = ({
 		paymentDate,
 		installmentCode,
 		paymentMethod,
+		createdBy,
 	} = transaction
 
 	const { data: categories } = useFetchCategories()
@@ -133,6 +134,7 @@ export const TransactionCard = ({
 								{installments && installments > 0 ? (
 									<Badge variant="secondary">{`${currentInstallment ?? 1}/${installments}x`}</Badge>
 								) : null}
+								{createdBy ? <Badge variant="outline">{createdBy}</Badge> : null}
 							</View>
 
 							{transactionCategories.length > 0 ? (

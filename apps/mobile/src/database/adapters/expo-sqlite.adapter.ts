@@ -52,7 +52,7 @@ export class ExpoSqliteAdapter implements DatabaseAdapter {
 
 		const database = await this.openDatabase()
 		try {
-			await database.execAsync("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;")
+			await database.execAsync("PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000; PRAGMA foreign_keys = ON;")
 			await this.migrationRunner.run(this.createMigrationDatabase(database), sqlMigrations)
 			await database.execAsync("PRAGMA foreign_keys = ON;")
 		} catch (error) {

@@ -1,4 +1,4 @@
-import { type Transaction } from "@cash-fluence/core"
+import { type Transaction, UNASSIGNED_PERSON_KEY } from "@cash-fluence/core"
 
 export type TransactionPaymentStatusFilter = "all" | "paid" | "pending"
 
@@ -6,6 +6,7 @@ export interface TransactionFilterCriteria {
 	search: string
 	categoryId: number | null
 	paymentStatus: TransactionPaymentStatusFilter
+	createdBy?: string | null
 }
 
 const normalize = (value: string): string =>
@@ -36,6 +37,14 @@ export const filterTransactions = (
 			return false
 		}
 
+		if (criteria.createdBy) {
+			if (criteria.createdBy === UNASSIGNED_PERSON_KEY) {
+				if (transaction.createdBy?.trim()) return false
+			} else if (transaction.createdBy?.trim() !== criteria.createdBy) {
+				return false
+			}
+		}
+
 		if (!normalizedSearch) {
 			return true
 		}
@@ -44,7 +53,10 @@ export const filterTransactions = (
 		const matchesPaymentMethod = transaction.paymentMethod
 			? normalize(transaction.paymentMethod).includes(normalizedSearch)
 			: false
+		const matchesCreatedBy = transaction.createdBy
+			? normalize(transaction.createdBy).includes(normalizedSearch)
+			: false
 
-		return matchesDescription || matchesPaymentMethod
+		return matchesDescription || matchesPaymentMethod || matchesCreatedBy
 	})
 }

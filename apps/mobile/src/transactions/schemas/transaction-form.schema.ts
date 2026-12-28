@@ -46,6 +46,7 @@ export const transactionFormSchema = z
 		description: z.string("Digite uma descrição válida").trim().min(1, "Digite uma descrição válida"),
 		categoryIds: z.array(z.coerce.number()).default([]),
 		paymentMethod: z.string().nullable().optional(),
+		createdBy: z.string().nullable().optional(),
 		createDate: z.date("Digite uma data válida").transform((value: Date) => dayjs(value)),
 		dueDate: z.date("Digite uma data válida").transform((value: Date) => dayjs(value)),
 		isPaid: z.boolean(),

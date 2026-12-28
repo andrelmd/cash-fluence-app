@@ -5,7 +5,7 @@ import {
 	TransactionType,
 	type SelectFieldOptions,
 } from "@cash-fluence/core"
-import { useFetchCategories, useUpdateTransaction } from "@cash-fluence/core/react"
+import { useFetchCategories, useOptionalSync, useUpdateTransaction } from "@cash-fluence/core/react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { X } from "lucide-react-native"
 import { useEffect, useMemo } from "react"
@@ -48,13 +48,14 @@ const PAYMENT_MODE_OPTIONS: SelectFieldOptions[] = [
 	{ label: "Parcelado", value: "true" },
 ]
 
-const buildDefaultValues = (transaction: Transaction | null): TransactionFormInput => ({
+const buildDefaultValues = (transaction: Transaction | null, defaultOwnerName = ""): TransactionFormInput => ({
 	id: transaction?.id ?? null,
 	type: transaction ? String(transaction.type) : String(TransactionType.EXPENSE),
 	amount: currencyMask(transaction?.amount),
 	description: transaction?.description ?? "",
 	categoryIds: transaction?.categoryIds ?? [],
 	paymentMethod: transaction?.paymentMethod ?? null,
+	createdBy: transaction ? (transaction.createdBy ?? "") : defaultOwnerName,
 	createDate: transaction?.createDate?.toDate() ?? new Date(),
 	dueDate: transaction?.dueDate?.toDate() ?? new Date(),
 	isPaid: Boolean(transaction?.paymentDate),
@@ -67,6 +68,8 @@ const buildDefaultValues = (transaction: Transaction | null): TransactionFormInp
 export const TransactionFormModal = ({ open, onOpenChange, transaction, onClose }: TransactionFormModalProps) => {
 	const { data: categories } = useFetchCategories()
 	const { mutateAsync: updateTransaction, isPending } = useUpdateTransaction()
+	const sync = useOptionalSync()
+	const defaultOwnerName = sync?.status.deviceState?.ownerName ?? ""
 
 	const {
 		control,
@@ -77,7 +80,7 @@ export const TransactionFormModal = ({ open, onOpenChange, transaction, onClose 
 		formState: { errors, isSubmitting },
 	} = useForm<TransactionFormInput, unknown, TransactionFormOutput>({
 		resolver: zodResolver(transactionFormSchema),
-		defaultValues: buildDefaultValues(transaction),
+		defaultValues: buildDefaultValues(transaction, defaultOwnerName),
 	})
 
 	const isEditing = transaction !== null
@@ -97,9 +100,9 @@ export const TransactionFormModal = ({ open, onOpenChange, transaction, onClose 
 
 	useEffect(() => {
 		if (open) {
-			reset(buildDefaultValues(transaction))
+			reset(buildDefaultValues(transaction, defaultOwnerName))
 		}
-	}, [open, transaction, reset])
+	}, [open, transaction, defaultOwnerName, reset])
 
 	const isBusy = isSubmitting || isPending
 
@@ -118,6 +121,7 @@ export const TransactionFormModal = ({ open, onOpenChange, transaction, onClose 
 				description: data.description,
 				categoryIds: data.categoryIds,
 				paymentMethod: data.paymentMethod ?? null,
+				createdBy: data.createdBy ?? null,
 				createDate: data.createDate,
 				dueDate: data.dueDate,
 				paymentDate: data.isPaid ? data.paymentDate : null,
@@ -199,6 +203,20 @@ export const TransactionFormModal = ({ open, onOpenChange, transaction, onClose 
 										value={field.value}
 										onChangeText={field.onChange}
 										error={errors.description?.message}
+									/>
+								)}
+							/>
+
+							<Controller
+								control={control}
+								name="createdBy"
+								render={({ field }) => (
+									<TextField
+										label="Feito por (opcional)"
+										placeholder="Ex.: André ou Jessica"
+										value={field.value ?? ""}
+										onChangeText={field.onChange}
+										error={errors.createdBy?.message}
 									/>
 								)}
 							/>

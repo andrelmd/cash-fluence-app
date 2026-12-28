@@ -1,12 +1,12 @@
 {
 	".github/workflows/publish.yml": {
-		"size": 10094,
-		"mtime_ns": 1798417469686882024,
-		"indexed_at_ns": 1798417675223378118,
+		"size": 10359,
+		"mtime_ns": 1798500360334449126,
+		"indexed_at_ns": 1798500903292420024,
 		"hashes": {
-			".github/workflows/publish.yml": "03ac172f6f96402933d8dd3f5d8de19cba292d3131250d25aa6cf1f21ccb7f68"
+			".github/workflows/publish.yml": "16ce83e45755cfc31aee807e04c762e20d539b0deedf251090ef774e94f7eae8"
 		},
-		"word_count": 726
+		"word_count": 755
 	},
 	".vscode/extensions.json": {
 		"size": 83,
@@ -215,8 +215,11 @@
 	"README.pt-BR.md": {
 		"size": 14325,
 		"mtime_ns": 1798417469687882050,
-		"indexed_at_ns": 1798417675228601872,
-		"hashes": { "README.pt-BR.md": "6835285dc44b9b83a671150795ea3d75bc051746da5c2284fc366df9c416a558" },
+		"indexed_at_ns": 1798500903511262063,
+		"hashes": {
+			"README.pt-BR.md": "6835285dc44b9b83a671150795ea3d75bc051746da5c2284fc366df9c416a558",
+			"ast-md\u0000README.pt-BR.md": "6835285dc44b9b83a671150795ea3d75bc051746da5c2284fc366df9c416a558"
+		},
 		"word_count": 1640
 	},
 	"apps/desktop/components.json": {
@@ -236,11 +239,11 @@
 		"word_count": 33
 	},
 	"apps/desktop/package.json": {
-		"size": 2138,
-		"mtime_ns": 1798417469687882050,
-		"indexed_at_ns": 1798417675229475470,
-		"hashes": { "apps/desktop/package.json": "49c434e0c5a369f7421d746776267cf997ce4203ef17214a368c42a6d8e4bf87" },
-		"word_count": 146
+		"size": 2189,
+		"mtime_ns": 1798496877540867946,
+		"indexed_at_ns": 1798500903297244689,
+		"hashes": { "apps/desktop/package.json": "6b44ae211fbab60c7b220e6bd25349a371a7ef4eef0d624e71c8af7978d923dc" },
+		"word_count": 150
 	},
 	"apps/desktop/public/tauri.svg": {
 		"size": 2605,
@@ -261,13 +264,13 @@
 		"word_count": 90
 	},
 	"apps/desktop/src-tauri/Cargo.toml": {
-		"size": 1134,
-		"mtime_ns": 1798417469688405483,
-		"indexed_at_ns": 1798417675230279767,
+		"size": 1348,
+		"mtime_ns": 1798497047413491598,
+		"indexed_at_ns": 1798500903297902010,
 		"hashes": {
-			"apps/desktop/src-tauri/Cargo.toml": "e5f8b838e5078a35353ce6a2852ffd1c5c8b19685c5039169415f736ed173d3c"
+			"apps/desktop/src-tauri/Cargo.toml": "6a32a5637bea99c4dd4d4b310b1e03b8588647689f4c0adf1a8d6b1c8a7fd8cc"
 		},
-		"word_count": 166
+		"word_count": 202
 	},
 	"apps/desktop/src-tauri/build.rs": {
 		"size": 42,
@@ -306,13 +309,13 @@
 		"word_count": 1514
 	},
 	"apps/desktop/src-tauri/src/lib.rs": {
-		"size": 2670,
-		"mtime_ns": 1798417469690044955,
-		"indexed_at_ns": 1798417675233003696,
+		"size": 3262,
+		"mtime_ns": 1798499956312716331,
+		"indexed_at_ns": 1798500903300643990,
 		"hashes": {
-			"apps/desktop/src-tauri/src/lib.rs": "26e569ce95e1dc023387941bdbe90667d8da195c98728a9ca6dab5752342004f"
+			"apps/desktop/src-tauri/src/lib.rs": "86e96c255f21169d3bd1d9356fb5bbb50cc2bb40517c693f9dda0e7bfa02f6b7"
 		},
-		"word_count": 139
+		"word_count": 165
 	},
 	"apps/desktop/src-tauri/src/logger/mod.rs": {
 		"size": 73,
@@ -433,11 +436,11 @@
 		"word_count": 311
 	},
 	"packages/core/package.json": {
-		"size": 643,
-		"mtime_ns": 1798417469716882813,
-		"indexed_at_ns": 1798417675302963738,
-		"hashes": { "packages/core/package.json": "c8c67f7b88affc119fca1ec35f29ffd88fbbaa659a9e6ab79a6643f9e95b959b" },
-		"word_count": 58
+		"size": 731,
+		"mtime_ns": 1798496863011516835,
+		"indexed_at_ns": 1798500903357657604,
+		"hashes": { "packages/core/package.json": "a45e9996ebdda7c9773cdf9137ae9bbf4c6caca8f534c242357a72234704f1f8" },
+		"word_count": 64
 	},
 	"packages/core/src/categories/entities/category-repository.ts": {
 		"size": 2163,
@@ -449,13 +452,13 @@
 		"word_count": 159
 	},
 	"packages/core/src/categories/entities/category.model.ts": {
-		"size": 380,
-		"mtime_ns": 1798417469718087578,
-		"indexed_at_ns": 1798417675305369995,
+		"size": 546,
+		"mtime_ns": 1798496983249198098,
+		"indexed_at_ns": 1798500903359735740,
 		"hashes": {
-			"packages/core/src/categories/entities/category.model.ts": "45ef92e279263077a2518592d51642d4f0526c8ac8fd4613f9e53139f2c517f7"
+			"packages/core/src/categories/entities/category.model.ts": "c7b3b02e862172cd24bf8a9fcd3cf42f9686af3a0aa2c45010efe3e98bd7e920"
 		},
-		"word_count": 53
+		"word_count": 69
 	},
 	"packages/core/src/categories/helpers/build-spent-by-category-map.helper.spec.ts": {
 		"size": 1177,
@@ -530,13 +533,13 @@
 		"word_count": 27
 	},
 	"packages/core/src/database/constants/tables.constants.ts": {
-		"size": 259,
-		"mtime_ns": 1798417469718531962,
-		"indexed_at_ns": 1798417675307878356,
+		"size": 367,
+		"mtime_ns": 1798496886788086523,
+		"indexed_at_ns": 1798500903361237068,
 		"hashes": {
-			"packages/core/src/database/constants/tables.constants.ts": "7aeece5efc73c123e5d60f84323286cf5df0f1171e429b921697b477223437a6"
+			"packages/core/src/database/constants/tables.constants.ts": "29441b9b2f621104bd4d797bd9940893a2988bc3a4c71b66854fe91baa55bc3d"
 		},
-		"word_count": 26
+		"word_count": 35
 	},
 	"packages/core/src/database/helpers/data-mapper.helper.spec.ts": {
 		"size": 1963,
@@ -620,13 +623,13 @@
 		"word_count": 70
 	},
 	"packages/core/src/database/interfaces/database-service.interface.ts": {
-		"size": 124,
-		"mtime_ns": 1798417469718940367,
-		"indexed_at_ns": 1798417675310903307,
+		"size": 277,
+		"mtime_ns": 1798499368636132558,
+		"indexed_at_ns": 1798500903362709871,
 		"hashes": {
-			"packages/core/src/database/interfaces/database-service.interface.ts": "3847340fdd68bf1a64acaaee388748e05bb2ba5d79244f236c353208e08dfbcb"
+			"packages/core/src/database/interfaces/database-service.interface.ts": "cc4c2eaefaee1cbf3c051f42589b9b449e4efb620666b25727c30823589eabe1"
 		},
-		"word_count": 12
+		"word_count": 24
 	},
 	"packages/core/src/database/interfaces/delete-options.interface.ts": {
 		"size": 183,
@@ -791,13 +794,13 @@
 		"word_count": 51
 	},
 	"packages/core/src/database/services/database.service.ts": {
-		"size": 1991,
-		"mtime_ns": 1798417469719865723,
-		"indexed_at_ns": 1798417675316596342,
+		"size": 6606,
+		"mtime_ns": 1798500033432470007,
+		"indexed_at_ns": 1798500903366201438,
 		"hashes": {
-			"packages/core/src/database/services/database.service.ts": "1bb7f192c500482ef7fbe8015fa0578df802882c56c30fc144d83fda8ff7eb07"
+			"packages/core/src/database/services/database.service.ts": "55a7eebd26590e6945aacddb222954254e52c66980c367842bb764557d6d882c"
 		},
-		"word_count": 145
+		"word_count": 610
 	},
 	"packages/core/src/database/sql/v1.sql": {
 		"size": 806,
@@ -1025,11 +1028,11 @@
 		"word_count": 74
 	},
 	"packages/core/src/index.ts": {
-		"size": 6080,
-		"mtime_ns": 1798417469721167504,
-		"indexed_at_ns": 1798417675323548838,
-		"hashes": { "packages/core/src/index.ts": "3c69ecd44a7bcf0dcdaef5ffa72282651f197b876e67af97e1fbc159f67ab2b3" },
-		"word_count": 467
+		"size": 6965,
+		"mtime_ns": 1798500033585473482,
+		"indexed_at_ns": 1798500903370903399,
+		"hashes": { "packages/core/src/index.ts": "cd3e8549380d20c86294f39329c90349b89429ad3ed3a0e852e1b6dede55ab5a" },
+		"word_count": 535
 	},
 	"packages/core/src/interfaces/entity-service-delete.interface.ts": {
 		"size": 90,
@@ -1167,13 +1170,13 @@
 		"word_count": 176
 	},
 	"packages/core/src/logger/services/logger.service.ts": {
-		"size": 734,
-		"mtime_ns": 1798417469721942424,
-		"indexed_at_ns": 1798417675327751324,
+		"size": 834,
+		"mtime_ns": 1798497968824694647,
+		"indexed_at_ns": 1798500903373310892,
 		"hashes": {
-			"packages/core/src/logger/services/logger.service.ts": "10e9cc07b0ec781037a114c0ed6f6a4520240c88d413f24d5db99c2bd4708557"
+			"packages/core/src/logger/services/logger.service.ts": "063c6a5ebbc14c601884eca3ede9fe37ee0a6748d41b64a106842628af2be5aa"
 		},
-		"word_count": 80
+		"word_count": 93
 	},
 	"packages/core/src/plannings/entities/planning-repository.ts": {
 		"size": 2159,
@@ -1185,13 +1188,13 @@
 		"word_count": 157
 	},
 	"packages/core/src/plannings/entities/planning.model.ts": {
-		"size": 374,
-		"mtime_ns": 1798417469722066791,
-		"indexed_at_ns": 1798417675328302760,
+		"size": 540,
+		"mtime_ns": 1798496983255198222,
+		"indexed_at_ns": 1798500903373729218,
 		"hashes": {
-			"packages/core/src/plannings/entities/planning.model.ts": "81a4cf21a4c5ecfa807d60d5d891cb9e9f1e3046e55230dbb2046c18908cb68b"
+			"packages/core/src/plannings/entities/planning.model.ts": "37081d94c65270230f92574edf781cd5796b2db9c464e09245ee4f3d3b0354d5"
 		},
-		"word_count": 51
+		"word_count": 67
 	},
 	"packages/core/src/plannings/services/plannings.service.ts": {
 		"size": 2036,
@@ -1428,13 +1431,13 @@
 		"word_count": 89
 	},
 	"packages/core/src/react/index.ts": {
-		"size": 1196,
-		"mtime_ns": 1798417469723362610,
-		"indexed_at_ns": 1798417675335395552,
+		"size": 1236,
+		"mtime_ns": 1798496983290198945,
+		"indexed_at_ns": 1798500903377665752,
 		"hashes": {
-			"packages/core/src/react/index.ts": "22c5788742c4138a4e84f85400fdae0db258a1b9303ba18eff15ec180e87612e"
+			"packages/core/src/react/index.ts": "31e0a7df885491116eae48bb2f048411fc2c1150efed9b23673aab7e043e3ffe"
 		},
-		"word_count": 92
+		"word_count": 96
 	},
 	"packages/core/src/react/utils/query-invalidation.util.ts": {
 		"size": 308,
@@ -1456,21 +1459,21 @@
 	},
 	"packages/core/src/recurrences/entities/recurrence-repository.ts": {
 		"size": 4326,
-		"mtime_ns": 1798417645871521469,
-		"indexed_at_ns": 1798417675336490621,
+		"mtime_ns": 1798418723777007721,
+		"indexed_at_ns": 1798500903378531500,
 		"hashes": {
 			"packages/core/src/recurrences/entities/recurrence-repository.ts": "bbbc777806a7c73a832bd728effe2c5d867b44aef8ade3824e9ea995ce44a341"
 		},
 		"word_count": 366
 	},
 	"packages/core/src/recurrences/entities/recurrence.model.ts": {
-		"size": 1053,
-		"mtime_ns": 1798417469723657710,
-		"indexed_at_ns": 1798417675336767236,
+		"size": 1350,
+		"mtime_ns": 1798499994124576693,
+		"indexed_at_ns": 1798500903378791455,
 		"hashes": {
-			"packages/core/src/recurrences/entities/recurrence.model.ts": "a02a7df37170483950ced2e50050c8ec65bd6c9d8ed17fd97fbd7f38dc599f5f"
+			"packages/core/src/recurrences/entities/recurrence.model.ts": "55909a52a543701eb47fcfa9d58f743d28fb2dc1a02f81023604cabfb697d193"
 		},
-		"word_count": 106
+		"word_count": 138
 	},
 	"packages/core/src/recurrences/helpers/recurrence-schedule.helper.spec.ts": {
 		"size": 2712,
@@ -1500,13 +1503,13 @@
 		"word_count": 396
 	},
 	"packages/core/src/recurrences/services/recurrence-processor.service.ts": {
-		"size": 2206,
-		"mtime_ns": 1798417469723865244,
-		"indexed_at_ns": 1798417675337883594,
+		"size": 2515,
+		"mtime_ns": 1798499994146577193,
+		"indexed_at_ns": 1798500903379464987,
 		"hashes": {
-			"packages/core/src/recurrences/services/recurrence-processor.service.ts": "562fb5e119d31ca366433a6310ceb4e12bdab194335f4ca79fa84ce156d92911"
+			"packages/core/src/recurrences/services/recurrence-processor.service.ts": "900b3fef611a528e5fa3b6afb125dafe5234e81ce336b862f2a20657d9f15b28"
 		},
-		"word_count": 198
+		"word_count": 230
 	},
 	"packages/core/src/recurrences/services/recurrences.service.spec.ts": {
 		"size": 839,
@@ -1572,22 +1575,22 @@
 		"word_count": 7
 	},
 	"packages/core/src/transactions/entities/transaction-repository.ts": {
-		"size": 4635,
-		"mtime_ns": 1798417645878521653,
-		"indexed_at_ns": 1798417675340449314,
+		"size": 4643,
+		"mtime_ns": 1798418723777164479,
+		"indexed_at_ns": 1798500903387848426,
 		"hashes": {
-			"packages/core/src/transactions/entities/transaction-repository.ts": "f57bb19f283a5fbaa330fa147b674c3cf3647d7262f22ba3ea9fcffcf73423eb"
+			"packages/core/src/transactions/entities/transaction-repository.ts": "47c0621cd7ae80384c1226da23a0e894a2a6eb14358f039bd68bcf7953b661a2"
 		},
-		"word_count": 384
+		"word_count": 386
 	},
 	"packages/core/src/transactions/entities/transaction.model.ts": {
-		"size": 1495,
-		"mtime_ns": 1798417469724303596,
-		"indexed_at_ns": 1798417675340735567,
+		"size": 1929,
+		"mtime_ns": 1798499994106576283,
+		"indexed_at_ns": 1798500903388196269,
 		"hashes": {
-			"packages/core/src/transactions/entities/transaction.model.ts": "fe448e3ee2292e2a596c4b363464a385291459c55a6bb1d6ac173d8c24b56767"
+			"packages/core/src/transactions/entities/transaction.model.ts": "2d11108cbd436a29ab7fd8cd17e10224bbadd5618b5d31ceba942df03ebedcf3"
 		},
-		"word_count": 166
+		"word_count": 206
 	},
 	"packages/core/src/transactions/services/transactions.service.spec.ts": {
 		"size": 1843,
@@ -1730,11 +1733,11 @@
 		"word_count": 29
 	},
 	"apps/desktop/src/App.tsx": {
-		"size": 1258,
-		"mtime_ns": 1798417469690202544,
-		"indexed_at_ns": 1798417675236168113,
-		"hashes": { "apps/desktop/src/App.tsx": "09584d071336bb7f6a9137173bfa1e8615d6e77e50b2268fcf213433804778dd" },
-		"word_count": 104
+		"size": 1433,
+		"mtime_ns": 1798497071234958191,
+		"indexed_at_ns": 1798500903302574865,
+		"hashes": { "apps/desktop/src/App.tsx": "08299493b04bec387f15323d3cf7d65b1198e005eb0f8a3bf27947da123f00af" },
+		"word_count": 114
 	},
 	"apps/desktop/src/assets/react.svg": {
 		"size": 4126,
@@ -2453,13 +2456,13 @@
 		"word_count": 359
 	},
 	"apps/desktop/src/recurrences/components/recurrence-form.component.tsx": {
-		"size": 5869,
-		"mtime_ns": 1798417469694556538,
-		"indexed_at_ns": 1798417675258487253,
+		"size": 6236,
+		"mtime_ns": 1798500157451282078,
+		"indexed_at_ns": 1798500903314111657,
 		"hashes": {
-			"apps/desktop/src/recurrences/components/recurrence-form.component.tsx": "0c2411941d7c81edfa59491b9aae80385115b14ca995b9539ac8c6acc1ff6db1"
+			"apps/desktop/src/recurrences/components/recurrence-form.component.tsx": "e95deb82b747561e0e5df6728c8798a104ec8b03dc9b41eb6a5f43e33dc1e21d"
 		},
-		"word_count": 510
+		"word_count": 543
 	},
 	"apps/desktop/src/recurrences/components/recurrence-processor.component.spec.tsx": {
 		"size": 2523,
@@ -2543,13 +2546,13 @@
 		"word_count": 11
 	},
 	"apps/desktop/src/settings/pages/settings.page.tsx": {
-		"size": 373,
-		"mtime_ns": 1798417469694877226,
-		"indexed_at_ns": 1798417675261313207,
+		"size": 484,
+		"mtime_ns": 1798497071245958405,
+		"indexed_at_ns": 1798500903315705752,
 		"hashes": {
-			"apps/desktop/src/settings/pages/settings.page.tsx": "69d00fe66691c0b047941dda5d42ef93af79ed26d7e86ceac196511bbb35c0f4"
+			"apps/desktop/src/settings/pages/settings.page.tsx": "4d9750102e33f51754a1bee7620296159f8bdf9e1217c799628a40731a37588d"
 		},
-		"word_count": 41
+		"word_count": 49
 	},
 	"apps/desktop/src/settings/services/database-settings-service-impl.spec.ts": {
 		"size": 9402,
@@ -2597,13 +2600,13 @@
 		"word_count": 133
 	},
 	"apps/desktop/src/transactions/components/transaction-card.component.tsx": {
-		"size": 6856,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675262993987,
+		"size": 7087,
+		"mtime_ns": 1798500157483282802,
+		"indexed_at_ns": 1798500903318547372,
 		"hashes": {
-			"apps/desktop/src/transactions/components/transaction-card.component.tsx": "8ea5f3c9303d1d3d9d8a157e4ffacaf741549bf208605520d96f7cde95ba3027"
+			"apps/desktop/src/transactions/components/transaction-card.component.tsx": "d95232dcea49d3d8c610d81b19c7f0925a1b205452038d6c8973f374da1e5dfc"
 		},
-		"word_count": 582
+		"word_count": 601
 	},
 	"apps/desktop/src/transactions/components/transaction-delete-installments-dialog.component.tsx": {
 		"size": 2081,
@@ -2615,22 +2618,22 @@
 		"word_count": 181
 	},
 	"apps/desktop/src/transactions/components/transaction-form.component.tsx": {
-		"size": 8066,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675263608994,
+		"size": 8435,
+		"mtime_ns": 1798500157418281331,
+		"indexed_at_ns": 1798500903318946041,
 		"hashes": {
-			"apps/desktop/src/transactions/components/transaction-form.component.tsx": "bfdb9c597fc553d07bf9808f81fc3a01877d04be3d5367dc37605aec512bcd70"
+			"apps/desktop/src/transactions/components/transaction-form.component.tsx": "991d4bd536d3aad0e4408f32149b2789f455e352dfde61a7847f17b2be1e2812"
 		},
-		"word_count": 669
+		"word_count": 702
 	},
 	"apps/desktop/src/transactions/pages/transactions.page.tsx": {
-		"size": 3442,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675263931426,
+		"size": 4850,
+		"mtime_ns": 1798500246320292073,
+		"indexed_at_ns": 1798500903319255770,
 		"hashes": {
-			"apps/desktop/src/transactions/pages/transactions.page.tsx": "884e76ffbb71d7c336c062054cb95eba3845df74296de1f880ed9ec0f393ea86"
+			"apps/desktop/src/transactions/pages/transactions.page.tsx": "f00a538cb631bc255cd7bc1641eeac8688ca0ff966369aae5c3cdaf9762b59f9"
 		},
-		"word_count": 256
+		"word_count": 385
 	},
 	"apps/desktop/src/utils/cn.util.ts": {
 		"size": 165,
@@ -2660,49 +2663,49 @@
 		"word_count": 644
 	},
 	"packages/core/src/backup/schemas/backup-payload.schema.ts": {
-		"size": 6252,
-		"mtime_ns": 1798417469717811945,
-		"indexed_at_ns": 1798417675303757715,
+		"size": 6344,
+		"mtime_ns": 1798500033499471529,
+		"indexed_at_ns": 1798500903358318111,
 		"hashes": {
-			"packages/core/src/backup/schemas/backup-payload.schema.ts": "8a7563167692376545250f751305f426e8bed3f0d3a0be82c6a7e6679e3d609f"
+			"packages/core/src/backup/schemas/backup-payload.schema.ts": "365bc288559576fc034c0a1991a37154a59f8ba71149c519af532e172bce7cf5"
 		},
-		"word_count": 508
+		"word_count": 512
 	},
 	"packages/core/src/backup/services/backup.service.spec.ts": {
-		"size": 40759,
-		"mtime_ns": 1798417469717811945,
-		"indexed_at_ns": 1798417675304180037,
+		"size": 41189,
+		"mtime_ns": 1798500111987252244,
+		"indexed_at_ns": 1798500903358670291,
 		"hashes": {
-			"packages/core/src/backup/services/backup.service.spec.ts": "0949fdf8c7810a91404c3da6d235385408c57a70ba010f22fa964f51cd6b1ecf"
+			"packages/core/src/backup/services/backup.service.spec.ts": "da27fea02970241c54f9289f24c5936de985cc84f8e4617ab4c73cc48130a071"
 		},
-		"word_count": 3626
+		"word_count": 3656
 	},
 	"packages/core/src/backup/services/backup.service.ts": {
-		"size": 9906,
-		"mtime_ns": 1798417469717966378,
-		"indexed_at_ns": 1798417675304782911,
+		"size": 10146,
+		"mtime_ns": 1798500033519471983,
+		"indexed_at_ns": 1798500903359268170,
 		"hashes": {
-			"packages/core/src/backup/services/backup.service.ts": "63a9434405d9f917bc894e2baf49c50202d03ffdfbf0c7d954cc38c526618c60"
+			"packages/core/src/backup/services/backup.service.ts": "5de5d9025351d3487ba77f49782e0fbbdfd340d49a8533553dae87bceab3f3c3"
 		},
-		"word_count": 898
+		"word_count": 922
 	},
 	"packages/core/src/database/migrations/migrations.generated.ts": {
-		"size": 4547,
-		"mtime_ns": 1798417469718940367,
-		"indexed_at_ns": 1798417675314951260,
+		"size": 8153,
+		"mtime_ns": 1798499966424946527,
+		"indexed_at_ns": 1798500903365011974,
 		"hashes": {
-			"packages/core/src/database/migrations/migrations.generated.ts": "64a1feac067b1355580305e454edf616e1e9aa9c2bca8fa6f4a4a9ac3170165b"
+			"packages/core/src/database/migrations/migrations.generated.ts": "5d0f2779e73453a58b410a69e1979c8fbb88388f88243f6365e40a9924e6d2e8"
 		},
-		"word_count": 476
+		"word_count": 879
 	},
 	"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": {
-		"size": 11692,
-		"mtime_ns": 1798417469719670513,
-		"indexed_at_ns": 1798417675315231652,
+		"size": 11996,
+		"mtime_ns": 1798499966001936899,
+		"indexed_at_ns": 1798500903365341341,
 		"hashes": {
-			"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": "8828d6fc62f324c1d2cfaa244d3d18fb3182fa1fa1a061c9fd845f06fe3299d4"
+			"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": "c7ccff209736c07276784947b77b4a11a4056a0589288ec85c0227fb3e825731"
 		},
-		"word_count": 1124
+		"word_count": 1140
 	},
 	"packages/core/src/database/migrations/sql-migration-runner.helper.ts": {
 		"size": 1769,
@@ -2721,18 +2724,18 @@
 		"word_count": 317
 	},
 	"apps/mobile/app.config.ts": {
-		"size": 1226,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675265545299,
-		"hashes": { "apps/mobile/app.config.ts": "2cb04ec0d8c808a676537a43af2753f4b8c0dcbc29838149baa9c9f7f5b72f0e" },
-		"word_count": 124
+		"size": 1411,
+		"mtime_ns": 1798497175546948148,
+		"indexed_at_ns": 1798500903320495550,
+		"hashes": { "apps/mobile/app.config.ts": "e2a4482c2ef4c39abf74f32fd776c0b91bc5c23e55856de4b1abe056b99c780d" },
+		"word_count": 145
 	},
 	"apps/mobile/app/_layout.tsx": {
-		"size": 2369,
-		"mtime_ns": 1798417469695996761,
-		"indexed_at_ns": 1798417675267297475,
-		"hashes": { "apps/mobile/app/_layout.tsx": "4b2ed2a17c5fa2ac9e77b665150e3e5ba5fefe63c70c778172c6b748a756d092" },
-		"word_count": 209
+		"size": 2671,
+		"mtime_ns": 1798497183812103234,
+		"indexed_at_ns": 1798500903321680195,
+		"hashes": { "apps/mobile/app/_layout.tsx": "aa995bde08d22667346babf992b8afe0d78c6002e4f3ada798914d468c9c6767" },
+		"word_count": 227
 	},
 	"apps/mobile/global.css": {
 		"size": 1724,
@@ -2772,11 +2775,11 @@
 		"word_count": 4
 	},
 	"apps/mobile/package.json": {
-		"size": 1688,
-		"mtime_ns": 1798417469696384267,
-		"indexed_at_ns": 1798417675269245031,
-		"hashes": { "apps/mobile/package.json": "edbd8b22c7a3fdabf836b7b441b1d3fe4d17e32c81e0f83b1de0040c9e876b7a" },
-		"word_count": 118
+		"size": 1768,
+		"mtime_ns": 1798497138398247228,
+		"indexed_at_ns": 1798500903325075098,
+		"hashes": { "apps/mobile/package.json": "1741a5e6a0019a3b68404877a016a3adad18be00ee204ace28f08f669622a0ea" },
+		"word_count": 124
 	},
 	"apps/mobile/src/smoke.spec.tsx": {
 		"size": 5671,
@@ -2804,22 +2807,22 @@
 		"word_count": 29
 	},
 	"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": {
-		"size": 21527,
-		"mtime_ns": 1798417469699441980,
-		"indexed_at_ns": 1798417675283699645,
+		"size": 21597,
+		"mtime_ns": 1798497968850695219,
+		"indexed_at_ns": 1798500903336991964,
 		"hashes": {
-			"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": "aebbe9fc1189ab0b77d5f13e4ce5819baa1214cb442a6977d943bd2f3400c511"
+			"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": "5fa143459fdfc06ddf1476904987662dbac018f792b26e2e2fa73e76ee8630c7"
 		},
-		"word_count": 2064
+		"word_count": 2076
 	},
 	"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": {
-		"size": 8039,
-		"mtime_ns": 1798417469699534856,
-		"indexed_at_ns": 1798417675284106898,
+		"size": 8067,
+		"mtime_ns": 1798497968836694911,
+		"indexed_at_ns": 1798500903337588629,
 		"hashes": {
-			"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": "fcc2ac2b38e8d69394789120cdc1a5f8762880925d940efe8255c2195d9c21f9"
+			"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": "e7a9a54def99991aee135a46d464c4460fecd510515291bd1a3ad3feb4f22ad4"
 		},
-		"word_count": 747
+		"word_count": 751
 	},
 	"apps/mobile/src/database/components/database-gate.component.spec.tsx": {
 		"size": 2508,
@@ -2858,13 +2861,13 @@
 		"word_count": 47
 	},
 	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": {
-		"size": 4994,
-		"mtime_ns": 1798417469700277967,
-		"indexed_at_ns": 1798417675289252655,
+		"size": 5086,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798500903341748268,
 		"hashes": {
-			"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": "72e638276bdce93f5105f1bf153ae836309eb83c1f27f12f08e1f4cf10bca6f9"
+			"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": "d27474925d8d35e4fe64959fb67428e2e96f92932a883d7bef6e3aed9985b6ba"
 		},
-		"word_count": 419
+		"word_count": 435
 	},
 	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.tsx": {
 		"size": 1791,
@@ -3029,13 +3032,13 @@
 		"word_count": 94
 	},
 	"apps/mobile/src/components/layouts/app-header.component.spec.tsx": {
-		"size": 2087,
-		"mtime_ns": 1798417469697449168,
-		"indexed_at_ns": 1798417675272766545,
+		"size": 2113,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798500903327981250,
 		"hashes": {
-			"apps/mobile/src/components/layouts/app-header.component.spec.tsx": "91919901c7c2e0ded0c83f87b1c88829f782c5fdebc878aeae279fb060638f73"
+			"apps/mobile/src/components/layouts/app-header.component.spec.tsx": "c36deb15618ff7e4870d6b6c3418616f2ec1bd5264a3d79a9817d9031e2348f8"
 		},
-		"word_count": 207
+		"word_count": 212
 	},
 	"apps/mobile/src/components/layouts/app-header.component.tsx": {
 		"size": 1189,
@@ -3128,13 +3131,13 @@
 		"word_count": 137
 	},
 	"apps/mobile/src/components/ui/date-filter.component.spec.tsx": {
-		"size": 3382,
-		"mtime_ns": 1798417469697745580,
-		"indexed_at_ns": 1798417675275937203,
+		"size": 3408,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798500903330409954,
 		"hashes": {
-			"apps/mobile/src/components/ui/date-filter.component.spec.tsx": "f4486a303a30b0130e570111e4a7cb6a3efd901444afd6fc66940f31db988fcd"
+			"apps/mobile/src/components/ui/date-filter.component.spec.tsx": "1c989d648c68aa1906627d89ea60cde5ceadeb4df66ea7ace0c939efef6977af"
 		},
-		"word_count": 278
+		"word_count": 283
 	},
 	"apps/mobile/src/components/ui/date-filter.component.tsx": {
 		"size": 2597,
@@ -3326,13 +3329,13 @@
 		"word_count": 214
 	},
 	"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": {
-		"size": 4821,
-		"mtime_ns": 1798417469698785043,
-		"indexed_at_ns": 1798417675281948903,
+		"size": 4851,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798500903335166909,
 		"hashes": {
-			"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": "6c2f25014d3aa170e261770bc5ca63b63a4046f9492e422b94649b42d93ff6e3"
+			"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": "6c46a09ae61f4081535590e515d6d8df35ed88b1d8dc62d48f1ee4e8787826aa"
 		},
-		"word_count": 422
+		"word_count": 427
 	},
 	"apps/mobile/src/dashboard/components/pending-transactions-list.component.tsx": {
 		"size": 6994,
@@ -3362,13 +3365,13 @@
 		"word_count": 358
 	},
 	"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": {
-		"size": 3207,
-		"mtime_ns": 1798417469699229938,
-		"indexed_at_ns": 1798417675283121378,
+		"size": 3237,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798500903336331687,
 		"hashes": {
-			"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": "00997e6e1c1b203e18b4fedf15675c07d0faf179fb7d387d7e48aa15287d4475"
+			"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": "3be2c20ccb6d9acc9149e3ff6f8ba65c055a08a87d0bbbada038a5a0e537d476"
 		},
-		"word_count": 288
+		"word_count": 293
 	},
 	"apps/mobile/src/dashboard/pages/dashboard.page.tsx": {
 		"size": 1556,
@@ -3479,13 +3482,13 @@
 		"word_count": 717
 	},
 	"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": {
-		"size": 10201,
-		"mtime_ns": 1798417469700277967,
-		"indexed_at_ns": 1798417675288938409,
+		"size": 10931,
+		"mtime_ns": 1798500229827919337,
+		"indexed_at_ns": 1798500903341227617,
 		"hashes": {
-			"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": "dc76fd06a82c4eb10418553964ea98a3cdce286106a4d0d703f160beb5c53695"
+			"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": "badc8c7251715f094c32a15400d9794838f8c6b1068762140322dd2e2c6b6006"
 		},
-		"word_count": 816
+		"word_count": 874
 	},
 	"apps/mobile/src/recurrences/pages/recurrences.page.spec.tsx": {
 		"size": 2322,
@@ -3515,13 +3518,13 @@
 		"word_count": 138
 	},
 	"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": {
-		"size": 2084,
-		"mtime_ns": 1798417469700662947,
-		"indexed_at_ns": 1798417675290801254,
+		"size": 2131,
+		"mtime_ns": 1798500210414480426,
+		"indexed_at_ns": 1798500903343430621,
 		"hashes": {
-			"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": "643f04893d2cfa1fa2e6f71be5e23bcd92d481a74c6b41311af6c0c992546ae8"
+			"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": "111b8a1bfd930c2b9201d8501be4a47656b602524018c3da4180d404a5acc935"
 		},
-		"word_count": 202
+		"word_count": 204
 	},
 	"apps/mobile/src/settings/components/app-version-settings-card.component.spec.tsx": {
 		"size": 2748,
@@ -3587,13 +3590,13 @@
 		"word_count": 261
 	},
 	"apps/mobile/src/settings/pages/settings.page.tsx": {
-		"size": 535,
-		"mtime_ns": 1798417469701099676,
-		"indexed_at_ns": 1798417675293588574,
+		"size": 645,
+		"mtime_ns": 1798497183821103403,
+		"indexed_at_ns": 1798500903345518525,
 		"hashes": {
-			"apps/mobile/src/settings/pages/settings.page.tsx": "531edb6ec496e5e304c0a2440af85df1c7563a899e891a24ec4eaa7c97485406"
+			"apps/mobile/src/settings/pages/settings.page.tsx": "99c0cd2138f2c465ec24cd242ea233e007c1a71421f6ec8d0b6c0c280a78c31e"
 		},
-		"word_count": 48
+		"word_count": 56
 	},
 	"apps/mobile/src/settings/services/mobile-backup.service.spec.ts": {
 		"size": 5662,
@@ -3677,13 +3680,13 @@
 		"word_count": 621
 	},
 	"apps/mobile/src/transactions/components/transaction-card.component.tsx": {
-		"size": 7550,
-		"mtime_ns": 1798417469701706177,
-		"indexed_at_ns": 1798417675297357247,
+		"size": 7637,
+		"mtime_ns": 1798500210474481783,
+		"indexed_at_ns": 1798500903351131360,
 		"hashes": {
-			"apps/mobile/src/transactions/components/transaction-card.component.tsx": "36262c94ba0f588a8f39b9d31ac82b66ebb0f70b6ef1d4d6f43b68ae7736c4cd"
+			"apps/mobile/src/transactions/components/transaction-card.component.tsx": "f8376ab555154dc41b282a9498a133f811ff1aeefddc4489349c45de8737acc8"
 		},
-		"word_count": 649
+		"word_count": 656
 	},
 	"apps/mobile/src/transactions/components/transaction-delete-installments-dialog.component.spec.tsx": {
 		"size": 4249,
@@ -3713,13 +3716,13 @@
 		"word_count": 479
 	},
 	"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": {
-		"size": 12258,
-		"mtime_ns": 1798417469701706177,
-		"indexed_at_ns": 1798417675298779386,
+		"size": 12930,
+		"mtime_ns": 1798500210385479770,
+		"indexed_at_ns": 1798500903352160860,
 		"hashes": {
-			"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": "d08cc03caf6d38c3d986696ec48e60ace97923d616c03cb35f472e0cc4935391"
+			"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": "6f6acf772b9eacb021610de25cd25bb749d0ade9946a78c1af445c354175aee3"
 		},
-		"word_count": 961
+		"word_count": 1014
 	},
 	"apps/mobile/src/transactions/helpers/filter-transactions.helper.spec.ts": {
 		"size": 3297,
@@ -3731,13 +3734,13 @@
 		"word_count": 311
 	},
 	"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": {
-		"size": 1335,
-		"mtime_ns": 1798417469702088273,
-		"indexed_at_ns": 1798417675299412317,
+		"size": 1762,
+		"mtime_ns": 1798500210524482913,
+		"indexed_at_ns": 1798500903353261405,
 		"hashes": {
-			"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": "0c5880c6f31b5f6a99936932cb6d67dbe129c8b1c38c6f4501532ac54cee2be7"
+			"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": "086d9cfc9fd421d689164ddb499697df9c2a8f69557533f625ed4b59d29037b2"
 		},
-		"word_count": 127
+		"word_count": 165
 	},
 	"apps/mobile/src/transactions/pages/transactions.page.spec.tsx": {
 		"size": 4389,
@@ -3749,13 +3752,13 @@
 		"word_count": 363
 	},
 	"apps/mobile/src/transactions/pages/transactions.page.tsx": {
-		"size": 5992,
-		"mtime_ns": 1798417469702226355,
-		"indexed_at_ns": 1798417675299956140,
+		"size": 7013,
+		"mtime_ns": 1798500210558483682,
+		"indexed_at_ns": 1798500903353865545,
 		"hashes": {
-			"apps/mobile/src/transactions/pages/transactions.page.tsx": "6f9d9dfcff2fd6cc70f4422d557e0e2107030817dbc593908adc633bbf610899"
+			"apps/mobile/src/transactions/pages/transactions.page.tsx": "2f4ae81b9a5e1db7f0a6f2bca7dd8b98fd78e09b8eb85eb448746ecf19946716"
 		},
-		"word_count": 497
+		"word_count": 585
 	},
 	"apps/mobile/src/transactions/schemas/transaction-form.schema.spec.ts": {
 		"size": 3051,
@@ -3767,19 +3770,19 @@
 		"word_count": 233
 	},
 	"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": {
-		"size": 3157,
-		"mtime_ns": 1798417469702362193,
-		"indexed_at_ns": 1798417675300520681,
+		"size": 3204,
+		"mtime_ns": 1798500210358479160,
+		"indexed_at_ns": 1798500903354586357,
 		"hashes": {
-			"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": "a10816364d55e6b35889675177c652f09ee9b0abc1e83da8a1976662d649434b"
+			"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": "8dd9ea1c21461a440e57e86390663c8190a7f3cc4af970fccf9a56cb4d26c413"
 		},
-		"word_count": 319
+		"word_count": 321
 	},
 	".github/workflows/ci.yml": {
 		"size": 2323,
-		"mtime_ns": 1798417469686882024,
-		"indexed_at_ns": 1798417675223041759,
-		"hashes": { ".github/workflows/ci.yml": "4c3b4e57c976a7906bcc09a4860c4ecbac215755294ae73d781000624264149c" },
+		"mtime_ns": 1798418723762939410,
+		"indexed_at_ns": 1798500903292102460,
+		"hashes": { ".github/workflows/ci.yml": "0ba4a308357e4e9e389bcdd9a53f89d027f4c0532a3527cc7cf9275640fdc461" },
 		"word_count": 197
 	},
 	".github/workflows/verify-published-release.yml": {
@@ -3819,8 +3822,11 @@
 	"docs/obtainium.md": {
 		"size": 3792,
 		"mtime_ns": 1798417469702362193,
-		"indexed_at_ns": 1798417675301948190,
-		"hashes": { "docs/obtainium.md": "6d881be577961119a81dd81927adb392ea948e22b3d1f10a49a2e580a7312f8d" },
+		"indexed_at_ns": 1798500903511904686,
+		"hashes": {
+			"docs/obtainium.md": "6d881be577961119a81dd81927adb392ea948e22b3d1f10a49a2e580a7312f8d",
+			"ast-md\u0000docs/obtainium.md": "6d881be577961119a81dd81927adb392ea948e22b3d1f10a49a2e580a7312f8d"
+		},
 		"word_count": 451
 	},
 	"scripts/bump-version.mjs": {
@@ -3859,8 +3865,8 @@
 	},
 	"packages/core/src/recurrences/entities/recurrence-repository.spec.ts": {
 		"size": 3093,
-		"mtime_ns": 1798417589811044925,
-		"indexed_at_ns": 1798417675336213925,
+		"mtime_ns": 1798418723776930485,
+		"indexed_at_ns": 1798500903378258180,
 		"hashes": {
 			"packages/core/src/recurrences/entities/recurrence-repository.spec.ts": "c171ea5b2bee18946b349c3b8ce4d5f1b1e82b6a93f4b5c1d1535c10eb474ad9"
 		},
@@ -3868,11 +3874,443 @@
 	},
 	"packages/core/src/transactions/entities/transaction-repository.spec.ts": {
 		"size": 3005,
-		"mtime_ns": 1798417589816045056,
-		"indexed_at_ns": 1798417675340157350,
+		"mtime_ns": 1798418723777080349,
+		"indexed_at_ns": 1798500903387449587,
 		"hashes": {
 			"packages/core/src/transactions/entities/transaction-repository.spec.ts": "83d582b4c146a94d887b36e0b7449f0ff857dfd341c82f7765a82e824c88d143"
 		},
 		"word_count": 273
+	},
+	"apps/desktop/src-tauri/src/lan_sync/mod.rs": {
+		"size": 14118,
+		"mtime_ns": 1798498575647021285,
+		"indexed_at_ns": 1798500903300317378,
+		"hashes": {
+			"apps/desktop/src-tauri/src/lan_sync/mod.rs": "c2be53ef01f329114db74b1e9f1a5bfe4dc0a1c02bea1762c55bf07b967c090a"
+		},
+		"word_count": 1106
+	},
+	"apps/desktop/src-tauri/src/migrations/v5/mod.rs": {
+		"size": 341,
+		"mtime_ns": 1798496886779086312,
+		"indexed_at_ns": 1798500903301810250,
+		"hashes": {
+			"apps/desktop/src-tauri/src/migrations/v5/mod.rs": "97227ba8785dd5c2cd46c0b26a1b9e93466d7eb57fcedf27edbe4ee5fe843609"
+		},
+		"word_count": 30
+	},
+	"apps/desktop/src-tauri/src/migrations/v6/mod.rs": {
+		"size": 335,
+		"mtime_ns": 1798499956293715898,
+		"indexed_at_ns": 1798500903302084612,
+		"hashes": {
+			"apps/desktop/src-tauri/src/migrations/v6/mod.rs": "566ad17045cbb4ddd8e5245572ec8cabc6f9b6dd5e3a88aaa680cc1164083655"
+		},
+		"word_count": 25
+	},
+	"apps/desktop/src/sync/adapters/tauri-lan-sync.adapter.ts": {
+		"size": 3757,
+		"mtime_ns": 1798499158431105307,
+		"indexed_at_ns": 1798500903316539579,
+		"hashes": {
+			"apps/desktop/src/sync/adapters/tauri-lan-sync.adapter.ts": "c3df097b714251be2ca7758dbc5dd83a84e650894f2200fe487e383cac68d063"
+		},
+		"word_count": 349
+	},
+	"apps/desktop/src/sync/components/pairing-dialog.component.tsx": {
+		"size": 8946,
+		"mtime_ns": 1798498873631016281,
+		"indexed_at_ns": 1798500903316847676,
+		"hashes": {
+			"apps/desktop/src/sync/components/pairing-dialog.component.tsx": "4ac9d30c281a1b33c3e6ad9b6e4e16999767174fced5b50c1e2b6a8c30419096"
+		},
+		"word_count": 774
+	},
+	"apps/desktop/src/sync/components/qr-code-svg.component.tsx": {
+		"size": 1032,
+		"mtime_ns": 1798497071204957607,
+		"indexed_at_ns": 1798500903317166252,
+		"hashes": {
+			"apps/desktop/src/sync/components/qr-code-svg.component.tsx": "9c1680cbe9853956863e2600206ec894849a3dce7c80ad1378a2230fcb47a53f"
+		},
+		"word_count": 146
+	},
+	"apps/desktop/src/sync/components/sync-settings-card.component.tsx": {
+		"size": 9596,
+		"mtime_ns": 1798500157393280765,
+		"indexed_at_ns": 1798500903317422570,
+		"hashes": {
+			"apps/desktop/src/sync/components/sync-settings-card.component.tsx": "50a12dd99189781fba216d7bb08f2ec9ad278e25dcc046f1a8d6c87535e06941"
+		},
+		"word_count": 864
+	},
+	"apps/desktop/src/sync/services/sync-coordinator-impl.ts": {
+		"size": 1078,
+		"mtime_ns": 1798499368727134708,
+		"indexed_at_ns": 1798500903317741628,
+		"hashes": {
+			"apps/desktop/src/sync/services/sync-coordinator-impl.ts": "75667b36bcea9fdb00f6c8707e2d3c12fa7fba37a6f436417fc3fb55596457eb"
+		},
+		"word_count": 79
+	},
+	"apps/desktop/src/transactions/components/person-summary-card.component.tsx": {
+		"size": 2417,
+		"mtime_ns": 1798500157510283414,
+		"indexed_at_ns": 1798500903318277418,
+		"hashes": {
+			"apps/desktop/src/transactions/components/person-summary-card.component.tsx": "d9646faa1061bd095f3ffd50b132510fb46455e5b0490dc121bd2ad9daa5458c"
+		},
+		"word_count": 204
+	},
+	"apps/mobile/modules/lan-sync-native/android/build.gradle": {
+		"size": 368,
+		"mtime_ns": 1798497854566150936,
+		"indexed_at_ns": 1798500903322868788,
+		"hashes": {
+			"apps/mobile/modules/lan-sync-native/android/build.gradle": "4378624ae04e672d566c5676ba85fd29f27963d2785ab886d9e834d5269d9c5b"
+		},
+		"word_count": 35
+	},
+	"apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt": {
+		"size": 15311,
+		"mtime_ns": 1798497154373549485,
+		"indexed_at_ns": 1798500903323307994,
+		"hashes": {
+			"apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt": "751314c1967703e687ebfaf28ac3eac923ae924ae33dc3b5b36e53fbd4b407e7"
+		},
+		"word_count": 1220
+	},
+	"apps/mobile/modules/lan-sync-native/expo-module.config.json": {
+		"size": 176,
+		"mtime_ns": 1798497154354549126,
+		"indexed_at_ns": 1798500903323699069,
+		"hashes": {
+			"apps/mobile/modules/lan-sync-native/expo-module.config.json": "36e9eddc7bbfd017addad4c377950a76de8c6b80835ee49ad3306b2788d25303"
+		},
+		"word_count": 15
+	},
+	"apps/mobile/modules/lan-sync-native/index.ts": {
+		"size": 1156,
+		"mtime_ns": 1798497154362549278,
+		"indexed_at_ns": 1798500903323918647,
+		"hashes": {
+			"apps/mobile/modules/lan-sync-native/index.ts": "bf8db5002ba2deff6ca810eb77a6a3fea5b425f3ed41a2cd54214b7fb1027075"
+		},
+		"word_count": 95
+	},
+	"apps/mobile/modules/lan-sync-native/ios/LanSyncNativeModule.swift": {
+		"size": 2682,
+		"mtime_ns": 1798497154383549674,
+		"indexed_at_ns": 1798500903324175235,
+		"hashes": {
+			"apps/mobile/modules/lan-sync-native/ios/LanSyncNativeModule.swift": "5d2ef2ab57ae31d65eb2b608b70d8905b1583f8e69242e150f57a9191ba84f68"
+		},
+		"word_count": 271
+	},
+	"apps/mobile/modules/lan-sync-native/package.json": {
+		"size": 91,
+		"mtime_ns": 1798497854555150688,
+		"indexed_at_ns": 1798500903324433366,
+		"hashes": {
+			"apps/mobile/modules/lan-sync-native/package.json": "def22dd1eed5858084728d6115ca3f8740f1f8b55da7dd623983cd33004f48e5"
+		},
+		"word_count": 10
+	},
+	"apps/mobile/plugins/with-lan-sync.plugin.js": {
+		"size": 1556,
+		"mtime_ns": 1798498101304576071,
+		"indexed_at_ns": 1798500903325464309,
+		"hashes": {
+			"apps/mobile/plugins/with-lan-sync.plugin.js": "3ba6ce730cde850e88dcfbf5e3c63896983aeffce4a4d7c359781e798f7fa657"
+		},
+		"word_count": 129
+	},
+	"apps/mobile/src/sync/adapters/mobile-lan-sync.adapter.ts": {
+		"size": 3396,
+		"mtime_ns": 1798497175556948336,
+		"indexed_at_ns": 1798500903346594694,
+		"hashes": {
+			"apps/mobile/src/sync/adapters/mobile-lan-sync.adapter.ts": "5fc21828bd248623cab3653a554fea447ae9d387d421f1f94bb257b9f055e684"
+		},
+		"word_count": 318
+	},
+	"apps/mobile/src/sync/components/pairing-modal.component.tsx": {
+		"size": 10526,
+		"mtime_ns": 1798499034785075762,
+		"indexed_at_ns": 1798500903347046394,
+		"hashes": {
+			"apps/mobile/src/sync/components/pairing-modal.component.tsx": "dbe8447d93aab74275888b224155da4d1c308fd45f747a013e9ccf385b24b8e7"
+		},
+		"word_count": 947
+	},
+	"apps/mobile/src/sync/components/qr-code-native.component.tsx": {
+		"size": 963,
+		"mtime_ns": 1798497175585948880,
+		"indexed_at_ns": 1798500903347510507,
+		"hashes": {
+			"apps/mobile/src/sync/components/qr-code-native.component.tsx": "c4c1608ecb13016eb3c306da1215bf118c3e8c08ba3ae20ba2a1fa1bb2026c8f"
+		},
+		"word_count": 140
+	},
+	"apps/mobile/src/sync/components/sync-lifecycle.component.tsx": {
+		"size": 566,
+		"mtime_ns": 1798497175576948711,
+		"indexed_at_ns": 1798500903347859532,
+		"hashes": {
+			"apps/mobile/src/sync/components/sync-lifecycle.component.tsx": "7e2fd2acd1721ff1624d4caf2be86d4b5629a14fc68f8052710c1853123eb2ee"
+		},
+		"word_count": 74
+	},
+	"apps/mobile/src/sync/components/sync-settings-card.component.tsx": {
+		"size": 7455,
+		"mtime_ns": 1798500210324478391,
+		"indexed_at_ns": 1798500903348243773,
+		"hashes": {
+			"apps/mobile/src/sync/components/sync-settings-card.component.tsx": "4cdddceed5d12421d8cd18243e63017bb5bb03d3d22b6570484d2bae19e1ac44"
+		},
+		"word_count": 669
+	},
+	"apps/mobile/src/sync/services/sync-coordinator-impl.ts": {
+		"size": 1340,
+		"mtime_ns": 1798499368749135228,
+		"indexed_at_ns": 1798500903348693139,
+		"hashes": {
+			"apps/mobile/src/sync/services/sync-coordinator-impl.ts": "3700d2226f6e023a26cc549fd79800102a76d5be84f5519324162b6320959098"
+		},
+		"word_count": 105
+	},
+	"apps/mobile/src/transactions/components/person-summary-card.component.tsx": {
+		"size": 2276,
+		"mtime_ns": 1798500210499482348,
+		"indexed_at_ns": 1798500903350506961,
+		"hashes": {
+			"apps/mobile/src/transactions/components/person-summary-card.component.tsx": "13f6533aa4b31be21c799dd5611f8660f3ef84435616bd1eaca2b39625a39ca5"
+		},
+		"word_count": 206
+	},
+	"packages/core/src/database/sql/v5.sql": {
+		"size": 3071,
+		"mtime_ns": 1798496886775086218,
+		"indexed_at_ns": 1798500903367011470,
+		"hashes": {
+			"packages/core/src/database/sql/v5.sql": "c425eb0715366325d009a5ed9d1a74244081210df0721d024c60c9f8b6c979ab"
+		},
+		"word_count": 429
+	},
+	"packages/core/src/database/sql/v6.sql": {
+		"size": 340,
+		"mtime_ns": 1798499956276715511,
+		"indexed_at_ns": 1798500903367275613,
+		"hashes": {
+			"packages/core/src/database/sql/v6.sql": "b5a172f3612468860b5206d2bedcaab3544c197ace64a693c228d7e13ae5a531"
+		},
+		"word_count": 44
+	},
+	"packages/core/src/helpers/person-summary-calculation.helper.spec.ts": {
+		"size": 2049,
+		"mtime_ns": 1798500049645838169,
+		"indexed_at_ns": 1798500903370042991,
+		"hashes": {
+			"packages/core/src/helpers/person-summary-calculation.helper.spec.ts": "153affcd2fb2b4e3c1b2f3ed0801e97c4ea6ab3b7a6a35a54d88f49e1d41c9b2"
+		},
+		"word_count": 192
+	},
+	"packages/core/src/helpers/person-summary-calculation.helper.ts": {
+		"size": 2914,
+		"mtime_ns": 1798500033557472846,
+		"indexed_at_ns": 1798500903370360335,
+		"hashes": {
+			"packages/core/src/helpers/person-summary-calculation.helper.ts": "1dffae5a46aa9cd3534245f07063c977c653c5b2ee4218aafed42141f545e0d4"
+		},
+		"word_count": 323
+	},
+	"packages/core/src/react/contexts/sync.context.tsx": {
+		"size": 1465,
+		"mtime_ns": 1798497854587151411,
+		"indexed_at_ns": 1798500903374508803,
+		"hashes": {
+			"packages/core/src/react/contexts/sync.context.tsx": "d66a18337fd5da6ffcba7810dff29fd11cf676cbaf5d10d9235be096fc3a2e74"
+		},
+		"word_count": 147
+	},
+	"packages/core/src/sync/constants/sync.constants.ts": {
+		"size": 595,
+		"mtime_ns": 1798496922843907606,
+		"indexed_at_ns": 1798500903380444752,
+		"hashes": {
+			"packages/core/src/sync/constants/sync.constants.ts": "42dc19315ec73a6cac05556f3b1de3301dad63e703575ded2f88e6286d900a70"
+		},
+		"word_count": 67
+	},
+	"packages/core/src/sync/entities/sync-device-state.model.ts": {
+		"size": 835,
+		"mtime_ns": 1798499994167577670,
+		"indexed_at_ns": 1798500903380737079,
+		"hashes": {
+			"packages/core/src/sync/entities/sync-device-state.model.ts": "2e02091a7cd968d8af76244b2c1ed08ad72fae0a545b8c0d6253f5e2e6e0af08"
+		},
+		"word_count": 101
+	},
+	"packages/core/src/sync/entities/sync-peer-repository.ts": {
+		"size": 2455,
+		"mtime_ns": 1798496970885940886,
+		"indexed_at_ns": 1798500903380983298,
+		"hashes": {
+			"packages/core/src/sync/entities/sync-peer-repository.ts": "282640c062fcbb50cfdfe8a7e1e48caa1ddf5ddbc41675ecf06b99a18745d990"
+		},
+		"word_count": 258
+	},
+	"packages/core/src/sync/entities/sync-peer.model.ts": {
+		"size": 1053,
+		"mtime_ns": 1798496922873908271,
+		"indexed_at_ns": 1798500903381267529,
+		"hashes": {
+			"packages/core/src/sync/entities/sync-peer.model.ts": "e4631db4f5ea54c0d385f61f6413dc0774f15700750823696622aecc49786d5c"
+		},
+		"word_count": 121
+	},
+	"packages/core/src/sync/entities/sync-state-repository.ts": {
+		"size": 1515,
+		"mtime_ns": 1798499994185578080,
+		"indexed_at_ns": 1798500903381518076,
+		"hashes": {
+			"packages/core/src/sync/entities/sync-state-repository.ts": "1f2fe983903ccb9cc791dfccedc9eb1ff32764db6e4abb9918fc7cf40d77779f"
+		},
+		"word_count": 146
+	},
+	"packages/core/src/sync/entities/sync-tombstone-repository.ts": {
+		"size": 2224,
+		"mtime_ns": 1798496970892941033,
+		"indexed_at_ns": 1798500903381767561,
+		"hashes": {
+			"packages/core/src/sync/entities/sync-tombstone-repository.ts": "bd163c33727791ab1d0155f235503b679a838af734ab23ced125198a54b89438"
+		},
+		"word_count": 201
+	},
+	"packages/core/src/sync/entities/sync-tombstone.model.ts": {
+		"size": 388,
+		"mtime_ns": 1798496922878908382,
+		"indexed_at_ns": 1798500903382016665,
+		"hashes": {
+			"packages/core/src/sync/entities/sync-tombstone.model.ts": "371dc3dcd6fab6f54e565c0ee4fc1c30f2ae322b4138a4bb7dcfc5fe10bbd286"
+		},
+		"word_count": 41
+	},
+	"packages/core/src/sync/helpers/hlc-clock.helper.spec.ts": {
+		"size": 1265,
+		"mtime_ns": 1798497001255567547,
+		"indexed_at_ns": 1798500903382296508,
+		"hashes": {
+			"packages/core/src/sync/helpers/hlc-clock.helper.spec.ts": "874cf5793314fcdac39d2ba3fa7defef4044eda19177cd70615e57495a0b160a"
+		},
+		"word_count": 129
+	},
+	"packages/core/src/sync/helpers/hlc-clock.helper.ts": {
+		"size": 3345,
+		"mtime_ns": 1798496922847907695,
+		"indexed_at_ns": 1798500903382604444,
+		"hashes": {
+			"packages/core/src/sync/helpers/hlc-clock.helper.ts": "d3998d69acd8c31beefa0d4fa4d32a7c4cac90da6b30603283938cdd09a8a116"
+		},
+		"word_count": 415
+	},
+	"packages/core/src/sync/helpers/sync-crypto.helper.spec.ts": {
+		"size": 1921,
+		"mtime_ns": 1798497001260567649,
+		"indexed_at_ns": 1798500903382999606,
+		"hashes": {
+			"packages/core/src/sync/helpers/sync-crypto.helper.spec.ts": "372d47c602f26935b7cd239c023a28edef99045d1a289e14682ff6126afebec1"
+		},
+		"word_count": 180
+	},
+	"packages/core/src/sync/helpers/sync-crypto.helper.ts": {
+		"size": 3830,
+		"mtime_ns": 1798496922853907828,
+		"indexed_at_ns": 1798500903383403755,
+		"hashes": {
+			"packages/core/src/sync/helpers/sync-crypto.helper.ts": "824658fb9320cd10ee98b61c3813c81fb026267341271b4c7d41083ee10006dc"
+		},
+		"word_count": 396
+	},
+	"packages/core/src/sync/interfaces/lan-sync-transport.interface.ts": {
+		"size": 1489,
+		"mtime_ns": 1798496922863908050,
+		"indexed_at_ns": 1798500903383835908,
+		"hashes": {
+			"packages/core/src/sync/interfaces/lan-sync-transport.interface.ts": "0c05318e2e453069a0cf9313c578f862ff46f171c7a7d3ba2f7cfa59419a22e2"
+		},
+		"word_count": 149
+	},
+	"packages/core/src/sync/interfaces/sync-mutation-tracker.interface.ts": {
+		"size": 151,
+		"mtime_ns": 1798499368619132157,
+		"indexed_at_ns": 1798500903384187798,
+		"hashes": {
+			"packages/core/src/sync/interfaces/sync-mutation-tracker.interface.ts": "5c8ddca4105f8fa13d367254cf9b30fa3b441037ed102bc117c1ecada902eba1"
+		},
+		"word_count": 13
+	},
+	"packages/core/src/sync/schemas/sync-protocol.schema.ts": {
+		"size": 4499,
+		"mtime_ns": 1798500033459470620,
+		"indexed_at_ns": 1798500903384569204,
+		"hashes": {
+			"packages/core/src/sync/schemas/sync-protocol.schema.ts": "826de79be35ed38cfe5fd028a518435c9aa6742a0e2c3eef3ea7ebc53d577bfd"
+		},
+		"word_count": 327
+	},
+	"packages/core/src/sync/services/pairing.service.spec.ts": {
+		"size": 3049,
+		"mtime_ns": 1798497001266567771,
+		"indexed_at_ns": 1798500903384968093,
+		"hashes": {
+			"packages/core/src/sync/services/pairing.service.spec.ts": "5ae2870d46e1fca8de61e0e55c3ce9f5433845fbb6f8ecbdb3c352543c9a8724"
+		},
+		"word_count": 305
+	},
+	"packages/core/src/sync/services/pairing.service.ts": {
+		"size": 9282,
+		"mtime_ns": 1798499034765075266,
+		"indexed_at_ns": 1798500903385357034,
+		"hashes": {
+			"packages/core/src/sync/services/pairing.service.ts": "7799d70dbb2d4d99f04a3750fd76fb2548b7b319c2863b453db96c4a7ce3148b"
+		},
+		"word_count": 857
+	},
+	"packages/core/src/sync/services/sync-coordinator.service.spec.ts": {
+		"size": 3203,
+		"mtime_ns": 1798497560525079185,
+		"indexed_at_ns": 1798500903385696250,
+		"hashes": {
+			"packages/core/src/sync/services/sync-coordinator.service.spec.ts": "8997cd5d35de860ed5f9121efbdfa904dc8de47bb11860c34d739291caf73881"
+		},
+		"word_count": 311
+	},
+	"packages/core/src/sync/services/sync-coordinator.service.ts": {
+		"size": 22726,
+		"mtime_ns": 1798499994204578512,
+		"indexed_at_ns": 1798500903385946416,
+		"hashes": {
+			"packages/core/src/sync/services/sync-coordinator.service.ts": "37140c750ec219b90f8feac0cedd8a042bd96831d0884fb5cd7577eae6de6a98"
+		},
+		"word_count": 1931
+	},
+	"packages/core/src/sync/services/sync-engine.service.spec.ts": {
+		"size": 9788,
+		"mtime_ns": 1798500049665838623,
+		"indexed_at_ns": 1798500903386333132,
+		"hashes": {
+			"packages/core/src/sync/services/sync-engine.service.spec.ts": "cf57af32d7edb9b7cd5720eb304004096cc1c21edf46aef88cf1c26e8acf348b"
+		},
+		"word_count": 1008
+	},
+	"packages/core/src/sync/services/sync-engine.service.ts": {
+		"size": 18928,
+		"mtime_ns": 1798500033479471074,
+		"indexed_at_ns": 1798500903386735578,
+		"hashes": {
+			"packages/core/src/sync/services/sync-engine.service.ts": "37ce2b34e537f6128b0e3b3d80c7646ce3aee17003f7f07c866b66622aa8ae1c"
+		},
+		"word_count": 1709
 	}
 }

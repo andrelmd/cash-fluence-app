@@ -42,6 +42,13 @@ const config: ExpoConfig = {
 		"expo-router",
 		"expo-sqlite",
 		"@react-native-community/datetimepicker",
+		[
+			"expo-camera",
+			{
+				cameraPermission: "Usado para escanear o QR Code de pareamento com outros dispositivos na rede local.",
+			},
+		],
+		"./plugins/with-lan-sync.plugin.js",
 		"./plugins/with-release-signing.plugin.js",
 	],
 	experiments: {

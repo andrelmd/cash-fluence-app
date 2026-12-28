@@ -1,4 +1,9 @@
-import { TransactionFilterType, type SelectFieldOptions } from "@cash-fluence/core"
+import {
+	extractUniquePeople,
+	TransactionFilterType,
+	UNASSIGNED_PERSON_KEY,
+	type SelectFieldOptions,
+} from "@cash-fluence/core"
 import {
 	useDelayedLoading,
 	useFetchCategories,
@@ -13,6 +18,7 @@ import { Skeleton } from "../../components/ui/skeleton.component"
 import { TextField } from "../../components/ui/text-field.component"
 import { useTransactionModal } from "../../contexts/transaction-modal.context"
 import { MonthOpeningBalanceCard } from "../components/month-opening-balance-card.component"
+import { PersonSummaryCard } from "../components/person-summary-card.component"
 import { TransactionCard } from "../components/transaction-card.component"
 import { filterTransactions, type TransactionPaymentStatusFilter } from "../helpers/filter-transactions.helper"
 
@@ -35,6 +41,7 @@ export const TransactionsPage = () => {
 	const [filterType, setFilterType] = useState<TransactionFilterType>(TransactionFilterType.ALL)
 	const [search, setSearch] = useState("")
 	const [selectedCategoryId, setSelectedCategoryId] = useState<number | null>(null)
+	const [selectedPerson, setSelectedPerson] = useState<string | null>(null)
 	const [paymentStatus, setPaymentStatus] = useState<TransactionPaymentStatusFilter>("all")
 
 	const { data: transactions, isLoading } = useFetchTransactions({ startDate, endDate, filterType })
@@ -53,14 +60,24 @@ export const TransactionsPage = () => {
 			}))
 	}, [categories])
 
+	const peopleOptions = useMemo<SelectFieldOptions[]>(() => {
+		const people = extractUniquePeople(transactions)
+		if (people.length === 0) return []
+		return [
+			...people.map((name) => ({ label: name, value: name })),
+			{ label: "Sem pessoa", value: UNASSIGNED_PERSON_KEY },
+		]
+	}, [transactions])
+
 	const filteredTransactions = useMemo(
 		() =>
 			filterTransactions(transactions, {
 				search,
 				categoryId: selectedCategoryId,
 				paymentStatus,
+				createdBy: selectedPerson,
 			}),
-		[transactions, search, selectedCategoryId, paymentStatus]
+		[transactions, search, selectedCategoryId, paymentStatus, selectedPerson]
 	)
 
 	return (
@@ -112,6 +129,22 @@ export const TransactionsPage = () => {
 					onClear={() => setSelectedCategoryId(null)}
 					accessibilityLabel="Filtrar por categoria"
 				/>
+
+				{peopleOptions.length > 0 ? (
+					<SelectSheet
+						placeholder="Todas as pessoas"
+						sheetTitle="Filtrar por pessoa"
+						value={selectedPerson}
+						options={peopleOptions}
+						onValueChange={(value) => setSelectedPerson(value)}
+						allowClear
+						clearLabel="Todas as pessoas"
+						onClear={() => setSelectedPerson(null)}
+						accessibilityLabel="Filtrar por pessoa"
+					/>
+				) : null}
+
+				<PersonSummaryCard transactions={transactions} />
 
 				<View className="flex-row gap-1.5">
 					{PAYMENT_STATUS_OPTIONS.map((option) => {

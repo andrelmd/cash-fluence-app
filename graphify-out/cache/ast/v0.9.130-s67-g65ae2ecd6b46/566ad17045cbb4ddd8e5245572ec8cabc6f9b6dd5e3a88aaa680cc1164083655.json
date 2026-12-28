@@ -1,0 +1,94 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_rs",
+			"label": "mod.rs",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_execute_migration",
+			"label": "execute_migration()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L3"
+		},
+		{
+			"id": "migration",
+			"label": "Migration",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"_rust_use_roots": ["tauri_plugin_sql"]
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_rs",
+			"target": "tauri_plugin_sql",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L1",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_group": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_rs",
+			"target": "migration",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L1",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "tauri_plugin_sql",
+				"segments": ["tauri_plugin_sql", "Migration"],
+				"absolute": false,
+				"written": "tauri_plugin_sql::Migration"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_rs",
+			"target": "migrationkind",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L1",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "tauri_plugin_sql",
+				"segments": ["tauri_plugin_sql", "MigrationKind"],
+				"absolute": false,
+				"written": "tauri_plugin_sql::MigrationKind"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_execute_migration",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L3",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_migrations_v6_mod_execute_migration",
+			"target": "migration",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/migrations/v6/mod.rs",
+			"source_location": "L3",
+			"weight": 1.0,
+			"context": "return_type"
+		}
+	],
+	"raw_calls": []
+}

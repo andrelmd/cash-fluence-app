@@ -1,5 +1,5 @@
 import { currencyMask, currencyMaskToNumber, TransactionType, Transaction } from "@cash-fluence/core"
-import { useUpdateTransaction } from "@cash-fluence/core/react"
+import { useOptionalSync, useUpdateTransaction } from "@cash-fluence/core/react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import dayjs from "dayjs"
 import { useEffect, useState } from "react"
@@ -35,6 +35,7 @@ const formSchema = z.object({
 	description: z.string("Digite uma descrição válida"),
 	categoryIds: z.array(z.coerce.number()).default([]),
 	paymentMethod: z.string().nullable().optional(),
+	createdBy: z.string().nullable().optional(),
 	createDate: z.date("Digite uma data válida").transform((value: Date) => dayjs(value)),
 	dueDate: z.date("Digite uma data válida").transform((value: Date) => dayjs(value)),
 	paymentDate: z
@@ -59,6 +60,8 @@ export const TransactionForm = ({ onOpenChange, open, transaction, onClose }: Tr
 	const [isInstallment, setIsInstallment] = useState(false)
 	const [isPaid, setIsPaid] = useState(false)
 	const { mutateAsync: updateFn } = useUpdateTransaction()
+	const sync = useOptionalSync()
+	const defaultOwnerName = sync?.status.deviceState?.ownerName ?? ""
 	const methods = useForm<SchemaInput, any, SchemaOutput>({
 		resolver: zodResolver(formSchema),
 	})
@@ -120,6 +123,7 @@ export const TransactionForm = ({ onOpenChange, open, transaction, onClose }: Tr
 			description: transaction?.description || "",
 			categoryIds: transaction?.categoryIds || [],
 			paymentMethod: transaction?.paymentMethod || null,
+			createdBy: transaction ? (transaction.createdBy ?? "") : defaultOwnerName,
 			createDate: transaction?.createDate?.toDate() || new Date(),
 			dueDate: transaction?.dueDate?.toDate() || new Date(),
 			paymentDate: transaction?.paymentDate?.toDate() || null,
@@ -127,7 +131,7 @@ export const TransactionForm = ({ onOpenChange, open, transaction, onClose }: Tr
 			currentInstallment: transaction?.currentInstallment?.toString() || null,
 		}
 		methods.reset(defaultValues)
-	}, [transaction, methods])
+	}, [transaction, methods, open, defaultOwnerName])
 
 	return (
 		<FormProvider {...methods}>
@@ -155,6 +159,11 @@ export const TransactionForm = ({ onOpenChange, open, transaction, onClose }: Tr
 								]}
 							/>
 							<TextField label="Descrição" name="description" />
+							<TextField
+								label="Feito por (opcional)"
+								name="createdBy"
+								placeholder="Ex.: André ou Jessica"
+							/>
 							<ControlledSelect
 								label="Meio de pagamento"
 								name="paymentMethod"

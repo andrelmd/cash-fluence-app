@@ -1,0 +1,2296 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"label": "LanSyncNativeModule.kt",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_outgoingresponse",
+			"label": "OutgoingResponse",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L32",
+			"metadata": { "type_path": "OutgoingResponse", "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true,
+			"_callable_class": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"label": "LanSyncNativeModule",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L34",
+			"metadata": { "type_path": "LanSyncNativeModule", "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true,
+			"_callable_class": true
+		},
+		{
+			"id": "module",
+			"label": "Module",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "serversocket",
+			"label": "ServerSocket",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "nsdmanager",
+			"label": "NsdManager",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "wifimanager",
+			"label": "WifiManager",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"label": ".definition()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L52",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"label": ".startInternal()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L94",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"label": ".stopInternal()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L126",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"label": ".acquireMulticastLock()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L157",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "context",
+			"label": "Context",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_releasemulticastlock",
+			"label": ".releaseMulticastLock()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L166",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"label": ".registerService()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L176",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"label": "RegistrationListener",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L191",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true,
+			"_callable_class": true
+		},
+		{
+			"id": "registrationlistener",
+			"label": "RegistrationListener",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onserviceregistered",
+			"label": ".onServiceRegistered()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L192",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "nsdserviceinfo",
+			"label": "NsdServiceInfo",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onregistrationfailed",
+			"label": ".onRegistrationFailed()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L196",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onserviceunregistered",
+			"label": ".onServiceUnregistered()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L197",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onunregistrationfailed",
+			"label": ".onUnregistrationFailed()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L198",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_reregisterservice",
+			"label": ".reregisterService()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L208",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery",
+			"label": ".startDiscovery()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L217",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"label": "DiscoveryListener",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L219",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true,
+			"_callable_class": true
+		},
+		{
+			"id": "discoverylistener",
+			"label": "DiscoveryListener",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_ondiscoverystarted",
+			"label": ".onDiscoveryStarted()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L220",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_ondiscoverystopped",
+			"label": ".onDiscoveryStopped()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L221",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onstartdiscoveryfailed",
+			"label": ".onStartDiscoveryFailed()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L222",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onstopdiscoveryfailed",
+			"label": ".onStopDiscoveryFailed()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L223",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound",
+			"label": ".onServiceFound()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L225",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228",
+			"label": "ResolveListener",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L228",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true,
+			"_callable_class": true
+		},
+		{
+			"id": "resolvelistener",
+			"label": "ResolveListener",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onresolvefailed",
+			"label": ".onResolveFailed()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L229",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"label": ".onServiceResolved()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L230",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicelost",
+			"label": ".onServiceLost()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L257",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"label": ".acceptLoop()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L270",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"label": ".handleClientSocket()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L283",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "socket",
+			"label": "Socket",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt"
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"label": ".sendHttpPost()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L361",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		},
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_findlocalipv4address",
+			"label": ".findLocalIpv4Address()",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L383",
+			"metadata": { "namespace": "com.andrelmd.cashfluence.lansync" },
+			"_callable": true
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "context",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L3",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "android.content.Context" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "nsdmanager",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L4",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "android.net.nsd.NsdManager" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "nsdserviceinfo",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L5",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "android.net.nsd.NsdServiceInfo" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "wifimanager",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L6",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "android.net.wifi.WifiManager" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "module",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L7",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "expo.modules.kotlin.modules.Module" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "moduledefinition",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L8",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "expo.modules.kotlin.modules.ModuleDefinition" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "completabledeferred",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L9",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.CompletableDeferred" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "coroutinescope",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L10",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.CoroutineScope" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "dispatchers",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L11",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.Dispatchers" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "supervisorjob",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L12",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.SupervisorJob" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "cancel",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L13",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.cancel" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "launch",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L14",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.launch" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "withtimeoutornull",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L15",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "kotlinx.coroutines.withTimeoutOrNull" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "bufferedinputstream",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L16",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.io.BufferedInputStream" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "bufferedoutputstream",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L17",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.io.BufferedOutputStream" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "bytearrayoutputstream",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L18",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.io.ByteArrayOutputStream" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "httpurlconnection",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L19",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.net.HttpURLConnection" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "inet4address",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L20",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.net.Inet4Address" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "networkinterface",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L21",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.net.NetworkInterface" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "serversocket",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L22",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.net.ServerSocket" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "socket",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L23",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.net.Socket" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "url",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L24",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.net.URL" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "standardcharsets",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L25",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.nio.charset.StandardCharsets" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "uuid",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L26",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.util.UUID" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "concurrenthashmap",
+			"relation": "imports",
+			"context": "import",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L27",
+			"weight": 1.0,
+			"metadata": { "target_fqn": "java.util.concurrent.ConcurrentHashMap" }
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_outgoingresponse",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L32",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_kt",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L34",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "module",
+			"relation": "inherits",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L34",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "serversocket",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L39",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "nsdmanager",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L40",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "wifimanager",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L41",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "nsdmanager",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L42",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "nsdmanager",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L43",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L52",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L94",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L126",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L157",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"target": "context",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L157",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_releasemulticastlock",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L166",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L176",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L191",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"target": "registrationlistener",
+			"relation": "implements",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L191",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onserviceregistered",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L192",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onserviceregistered",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L192",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onregistrationfailed",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L196",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onregistrationfailed",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L196",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onserviceunregistered",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L197",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onserviceunregistered",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L197",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onunregistrationfailed",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L198",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice_object_registrationlistener_l191_onunregistrationfailed",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L198",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_reregisterservice",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L208",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L217",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L219",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "discoverylistener",
+			"relation": "implements",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L219",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_ondiscoverystarted",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L220",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_ondiscoverystopped",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L221",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onstartdiscoveryfailed",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L222",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onstopdiscoveryfailed",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L223",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L225",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L225",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L228",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228",
+			"target": "resolvelistener",
+			"relation": "implements",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L228",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onresolvefailed",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L229",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onresolvefailed",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L229",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L230",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L230",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicelost",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L257",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicelost",
+			"target": "nsdserviceinfo",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L257",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L270",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"target": "serversocket",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L270",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L283",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"target": "socket",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L283",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L361",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_findlocalipv4address",
+			"relation": "method",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L383",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L58",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L62",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_reregisterservice",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L69",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L81",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_outgoingresponse",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L85",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_findlocalipv4address",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L106",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L112",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L117",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L119",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L120",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_releasemulticastlock",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L154",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L203",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_reregisterservice",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L214",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L275",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"target": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_outgoingresponse",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L344",
+			"weight": 1.0
+		}
+	],
+	"raw_calls": [
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "ModuleDefinition",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L52",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "Name",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L53",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "Events",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L55",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "AsyncFunction",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L57",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "AsyncFunction",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L61",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "AsyncFunction",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L65",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "AsyncFunction",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L72",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L74",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "AsyncFunction",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L80",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "AsyncFunction",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L84",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "complete",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L85",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "remove",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L85",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ConcurrentHashMap"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "OnDestroy",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L88",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_definition",
+			"callee": "cancel",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L90",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "CoroutineScope"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L96",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L99",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "randomUUID",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L99",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_object_receiver": "UUID"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "ServerSocket",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L107",
+			"receiver": null,
+			"via_stub": true
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "launch",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L111",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "CoroutineScope"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "getSystemService",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L118",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startinternal",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L123",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "let",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L128",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "DiscoveryListener"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "stopServiceDiscovery",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L129",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "NsdManager"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "let",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L136",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "RegistrationListener"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "unregisterService",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L137",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "NsdManager"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "close",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L144",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ServerSocket"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "forEach",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L150",
+			"receiver": null,
+			"lang": "kotlin",
+			"qualified_prefix": "pendingRequests.values"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "cancel",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L150",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "clear",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L151",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ConcurrentHashMap"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_stopinternal",
+			"callee": "clear",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L152",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ConcurrentHashMap"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"callee": "getSystemService",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L159",
+			"receiver": null,
+			"lang": "kotlin",
+			"qualified_prefix": "context.applicationContext"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"callee": "createMulticastLock",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L160",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"callee": "setReferenceCounted",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L161",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acquiremulticastlock",
+			"callee": "acquire",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L162",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_releasemulticastlock",
+			"callee": "release",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L169",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "MulticastLock"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "take",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L178",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "filter",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L178",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "String"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "isLetterOrDigit",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L178",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "apply",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L179",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "NsdServiceInfo",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L179",
+			"receiver": null,
+			"via_stub": true
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "setAttribute",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L183",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "setAttribute",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L184",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "setAttribute",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L185",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "setAttribute",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L186",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "setAttribute",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L187",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_registerservice",
+			"callee": "setAttribute",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L188",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_reregisterservice",
+			"callee": "let",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L211",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "RegistrationListener"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_reregisterservice",
+			"callee": "unregisterService",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L211",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "NsdManager"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery",
+			"callee": "discoverServices",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L265",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound",
+			"callee": "resolveService",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L228",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L232",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "sendEvent",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L238",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L240",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L242",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L243",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L246",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L247",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicefound_object_resolvelistener_l228_onserviceresolved",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L248",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicelost",
+			"callee": "remove",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L258",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ConcurrentHashMap"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicelost",
+			"callee": "sendEvent",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L259",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_startdiscovery_object_discoverylistener_l219_onservicelost",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L259",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"callee": "accept",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L273",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ServerSocket"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_acceptloop",
+			"callee": "launch",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L274",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "CoroutineScope"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "use",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L284",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "Socket"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "toInt",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L285",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_object_receiver": "REQUEST_TIMEOUT_MS"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "BufferedInputStream",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L286",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "getInputStream",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L286",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "BufferedOutputStream",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L287",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "getOutputStream",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L287",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "ByteArrayOutputStream",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L289",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "read",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L294",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "BufferedInputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "write",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L296",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ByteArrayOutputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L305",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ByteArrayOutputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "name",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L305",
+			"receiver": null,
+			"lang": "kotlin",
+			"qualified_prefix": "StandardCharsets.UTF_8"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "split",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L306",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "split",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L307",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "firstOrNull",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L307",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "getOrNull",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L308",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "drop",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L311",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "indexOf",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L312",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "equals",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L313",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "trim",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L313",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "substring",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L313",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "toIntOrNull",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L314",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "trim",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L314",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "substring",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L314",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "ByteArray",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L318",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "read",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L321",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "BufferedInputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "toString",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L327",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "randomUUID",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L327",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_object_receiver": "UUID"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "CompletableDeferred",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L328",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "sendEvent",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L331",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L333",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "withTimeoutOrNull",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L340",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "await",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L341",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "CompletableDeferred"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "run",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L342",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "remove",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L343",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "ConcurrentHashMap"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "toByteArray",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L347",
+			"receiver": null,
+			"lang": "kotlin",
+			"qualified_prefix": "response.body"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "toByteArray",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L348",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "write",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L355",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "BufferedOutputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "write",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L356",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "BufferedOutputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_handleclientsocket",
+			"callee": "flush",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L357",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "BufferedOutputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "startsWith",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L362",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "String"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "apply",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L364",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "openConnection",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L364",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "URL"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "toInt",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L366",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_object_receiver": "REQUEST_TIMEOUT_MS"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "toInt",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L367",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_object_receiver": "REQUEST_TIMEOUT_MS"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "setRequestProperty",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L369",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "toByteArray",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L372",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_receiver_type": "String"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "use",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L373",
+			"receiver": null,
+			"lang": "kotlin",
+			"qualified_prefix": "connection.outputStream"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "write",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L373",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "use",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L377",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "bufferedReader",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L377",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "readText",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L377",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "disconnect",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L378",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_sendhttppost",
+			"callee": "mapOf",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L380",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule_findlocalipv4address",
+			"callee": "getNetworkInterfaces",
+			"is_member_call": true,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L385",
+			"receiver": null,
+			"lang": "kotlin",
+			"kotlin_object_receiver": "NetworkInterface"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"callee": "CoroutineScope",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L35",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"callee": "SupervisorJob",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L35",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"callee": "ConcurrentHashMap",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L36",
+			"receiver": null
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_src_main_java_com_andrelmd_cashfluence_lansync_lansyncnativemodule_lansyncnativemodule",
+			"callee": "ConcurrentHashMap",
+			"is_member_call": false,
+			"source_file": "apps/mobile/modules/lan-sync-native/android/src/main/java/com/andrelmd/cashfluence/lansync/LanSyncNativeModule.kt",
+			"source_location": "L37",
+			"receiver": null
+		}
+	],
+	"kotlin_package": "com.andrelmd.cashfluence.lansync"
+}

@@ -31,7 +31,7 @@ function getUserVersionPragma(db: DatabaseSync): number {
 describe("SqlMigrationRunner", () => {
 	const runner = new SqlMigrationRunner()
 
-	it("applies all generated migrations (v1..v4) on a fresh database and enables foreign keys", async () => {
+	it("applies all generated migrations (v1..v6) on a fresh database and enables foreign keys", async () => {
 		const db = new DatabaseSync(":memory:")
 		try {
 			const migrationDb = createNodeSqliteMigrationDatabase(db)
@@ -39,7 +39,7 @@ describe("SqlMigrationRunner", () => {
 			const appliedCount = await runner.run(migrationDb)
 
 			expect(appliedCount).toBe(sqlMigrations.length)
-			expect(getUserVersionPragma(db)).toBe(4)
+			expect(getUserVersionPragma(db)).toBe(6)
 			expect(getForeignKeysPragma(db)).toBe(1)
 
 			const tables = db
@@ -54,6 +54,9 @@ describe("SqlMigrationRunner", () => {
 				"plannings",
 				"recurrence_categories",
 				"recurrences",
+				"sync_device_state",
+				"sync_peers",
+				"sync_tombstones",
 				"transaction_categories",
 				"transactions",
 			])
@@ -162,11 +165,11 @@ describe("SqlMigrationRunner", () => {
 				"2026-03-05T00:00:00.000Z"
 			)
 
-			// Upgrade to v4
+			// Upgrade to v6
 			const upgradedCount = await runner.run(migrationDb, sqlMigrations)
 
-			expect(upgradedCount).toBe(1)
-			expect(getUserVersionPragma(db)).toBe(4)
+			expect(upgradedCount).toBe(3)
+			expect(getUserVersionPragma(db)).toBe(6)
 			expect(getForeignKeysPragma(db)).toBe(1)
 			expect(db.prepare("PRAGMA foreign_key_check").all()).toEqual([])
 
@@ -239,32 +242,34 @@ describe("SqlMigrationRunner", () => {
 
 			const upgradedCount = await runner.run(migrationDb, sqlMigrations)
 
-			expect(upgradedCount).toBe(1)
-			expect(getUserVersionPragma(db)).toBe(4)
+			expect(upgradedCount).toBe(3)
+			expect(getUserVersionPragma(db)).toBe(6)
 			expect(getForeignKeysPragma(db)).toBe(1)
 			expect(db.prepare("PRAGMA foreign_key_check").all()).toEqual([])
-			expect(db.prepare("SELECT * FROM plannings").all()).toEqual([
+			expect(db.prepare("SELECT id, amount, category_id, month, year FROM plannings").all()).toEqual([
 				{ id: 50, amount: 800, category_id: 10, month: 4, year: 2026 },
 			])
 			expect(db.prepare("SELECT * FROM locks").all()).toEqual([
 				{ key: "recurrence_processor", expires_at: "2026-04-15T23:59:59.999Z" },
 			])
-			expect(db.prepare("SELECT * FROM transactions").all()).toEqual([
-				{
-					id: 101,
-					description: "Notebook",
-					amount: 3000,
-					type: 1,
-					create_date: "2026-04-01T00:00:00.000Z",
-					due_date: "2026-04-10T00:00:00.000Z",
-					payment_date: "2026-04-09T12:00:00.000Z",
-					category_id: 10,
-					current_installment: 1,
-					installments: 10,
-					installment_code: "inst-notebook",
-					payment_method: null,
-				},
-			])
+			const transactions = db.prepare("SELECT * FROM transactions").all() as Array<Record<string, unknown>>
+			expect(transactions).toHaveLength(1)
+			expect(transactions[0]).toMatchObject({
+				id: 101,
+				description: "Notebook",
+				amount: 3000,
+				type: 1,
+				create_date: "2026-04-01T00:00:00.000Z",
+				due_date: "2026-04-10T00:00:00.000Z",
+				payment_date: "2026-04-09T12:00:00.000Z",
+				category_id: 10,
+				current_installment: 1,
+				installments: 10,
+				installment_code: "inst-notebook",
+				payment_method: null,
+			})
+			expect(typeof transactions[0].sync_id).toBe("string")
+			expect(transactions[0].updated_at_hlc).toBe("")
 		} finally {
 			db.close()
 		}
@@ -290,7 +295,7 @@ describe("SqlMigrationRunner", () => {
 			const secondRunCount = await runner.run(migrationDb)
 
 			expect(secondRunCount).toBe(0)
-			expect(getUserVersionPragma(db)).toBe(4)
+			expect(getUserVersionPragma(db)).toBe(6)
 			expect(getForeignKeysPragma(db)).toBe(1)
 			expect(db.prepare("SELECT id, name FROM categories").all()).toEqual([{ id: 1, name: "Salário" }])
 		} finally {
@@ -384,8 +389,8 @@ describe("SqlMigrationRunner", () => {
 
 			const appliedCount = await runner.run(migrationDb, reversed)
 
-			expect(appliedCount).toBe(4)
-			expect(getUserVersionPragma(db)).toBe(4)
+			expect(appliedCount).toBe(6)
+			expect(getUserVersionPragma(db)).toBe(6)
 			expect(getForeignKeysPragma(db)).toBe(1)
 		} finally {
 			db.close()
