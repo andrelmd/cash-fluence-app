@@ -55,7 +55,9 @@ const mockCoreServices = {
 } as unknown as CoreServices
 
 const renderDashboardPage = async () => {
-	const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false, gcTime: 0 } } })
+	const queryClient = new QueryClient({
+		defaultOptions: { queries: { retry: false, gcTime: 0 }, mutations: { gcTime: 0 } },
+	})
 	return render(
 		<ThemeProvider>
 			<CoreServicesProvider services={mockCoreServices}>

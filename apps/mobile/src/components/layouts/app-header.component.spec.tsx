@@ -21,7 +21,7 @@ const mockCoreServices = {
 
 const renderAppHeader = (props: { title: string; showDateFilter?: boolean }) => {
 	const queryClient = new QueryClient({
-		defaultOptions: { queries: { retry: false, gcTime: 0 } },
+		defaultOptions: { queries: { retry: false, gcTime: 0 }, mutations: { gcTime: 0 } },
 	})
 
 	return render(

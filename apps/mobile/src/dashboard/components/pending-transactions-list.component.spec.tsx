@@ -23,7 +23,9 @@ const categories: Category[] = [
 ]
 
 const renderPendingList = async (transactions: Transaction[], isLoading = false) => {
-	const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false, gcTime: 0 } } })
+	const queryClient = new QueryClient({
+		defaultOptions: { queries: { retry: false, gcTime: 0 }, mutations: { gcTime: 0 } },
+	})
 	return render(
 		<CoreServicesProvider services={mockCoreServices}>
 			<QueryClientProvider client={queryClient}>
