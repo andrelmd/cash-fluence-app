@@ -82,9 +82,15 @@ export class RecurrenceRepository
 
 	async getMany(options?: SelectOptionsWithoutTable<Recurrence>): Promise<Recurrence[]> {
 		const recurrences = await this.source.find<Recurrence>({ table: this.table, ...options })
+		const recurrenceIds = recurrences.map((recurrence) => recurrence.id).filter((id): id is number => id !== null)
+
+		if (recurrenceIds.length === 0) {
+			return recurrences.map((recurrence) => new Recurrence({ ...recurrence, categoryIds: [] }))
+		}
+
 		const categories = await this.source.find<{ recurrenceId: number; categoryId: number }>({
 			table: Tables.RECURRENCE_CATEGORIES,
-			where: { recurrenceId: recurrences.map((recurrence) => recurrence.id).filter((id) => id !== null) },
+			where: { recurrenceId: recurrenceIds },
 		})
 
 		return recurrences.map((recurrence) => {

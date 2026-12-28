@@ -87,9 +87,17 @@ export class TransactionRepository
 
 	async getMany(options?: SelectOptionsWithoutTable<Transaction>): Promise<Transaction[]> {
 		const transactions = await this.source.find<Transaction>({ table: this.table, ...options })
+		const transactionIds = transactions
+			.map((transaction) => transaction.id)
+			.filter((id): id is number => id != null)
+
+		if (transactionIds.length === 0) {
+			return transactions.map((transaction) => new Transaction({ ...transaction, categoryIds: [] }))
+		}
+
 		const categories = await this.source.find<{ categoryId: number; transactionId: number }>({
 			table: Tables.TRANSACTION_CATEGORIES,
-			where: { transactionId: transactions.map((transaction) => transaction.id).filter((it) => it != null) },
+			where: { transactionId: transactionIds },
 		})
 
 		return transactions.map((transaction) => {
