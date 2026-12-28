@@ -1,8 +1,8 @@
 {
 	".github/workflows/publish.yml": {
-		"mtime": 1798384461.6575198,
-		"seen": 1798384463.639628,
-		"ast_hash": "1293b5b683a22bb82801ba85d4b0401c",
+		"mtime": 1798406112.8084366,
+		"seen": 1798406214.9883282,
+		"ast_hash": "f3b2594fbce7961f58cb2ae309ae1899",
 		"semantic_hash": ""
 	},
 	".vscode/extensions.json": {
@@ -13,21 +13,21 @@
 		"ast_empty": true
 	},
 	"package.json": {
-		"mtime": 1798388246.9817567,
-		"seen": 1798388327.4880152,
-		"ast_hash": "9dc8343f279b3f1ff56b57799df1728d",
+		"mtime": 1798406113.549457,
+		"seen": 1798406214.9949522,
+		"ast_hash": "acd6d29679d508ce3958258a5bf6938a",
 		"semantic_hash": ""
 	},
 	"AGENTS.md": {
-		"mtime": 1798388140.1169126,
-		"seen": 1798388327.4923887,
-		"ast_hash": "73e1b96a6d8d40cd407a43ffe9155114",
+		"mtime": 1798405862.8805132,
+		"seen": 1798406214.9994473,
+		"ast_hash": "8ad87c0a485b9418a71493d9e598c1c5",
 		"semantic_hash": ""
 	},
 	"README.md": {
-		"mtime": 1798384461.7415366,
-		"seen": 1798384463.6459754,
-		"ast_hash": "32c8daf1a35208ccff6701b12f3eec14",
+		"mtime": 1798406113.5544572,
+		"seen": 1798406214.9994488,
+		"ast_hash": "06705fb9198f3d832fcca4c3ded29ffd",
 		"semantic_hash": ""
 	},
 	".agents/skills/unslop/agents/openai.yaml": {
@@ -169,9 +169,9 @@
 		"semantic_hash": ""
 	},
 	"README.pt-BR.md": {
-		"mtime": 1798384461.741634,
-		"seen": 1798384463.645977,
-		"ast_hash": "219e41f674ac407088b4a1145bc4879b",
+		"mtime": 1798405862.8515124,
+		"seen": 1798406214.9994502,
+		"ast_hash": "dee0f05fbe3ba85617fd49af7cfc5797",
 		"semantic_hash": ""
 	},
 	"apps/desktop/components.json": {
@@ -301,9 +301,9 @@
 		"semantic_hash": ""
 	},
 	"eslint.config.mjs": {
-		"mtime": 1798388123.5914733,
-		"seen": 1798388327.4880135,
-		"ast_hash": "119b12cc26304be6730c1fbc26dc6b0d",
+		"mtime": 1798405783.627294,
+		"seen": 1798406214.994951,
+		"ast_hash": "063e1ff5d78feb76c92be8e34d3ca202",
 		"semantic_hash": ""
 	},
 	"packages/core/package.json": {
@@ -1921,9 +1921,9 @@
 		"semantic_hash": ""
 	},
 	"apps/mobile/app.config.ts": {
-		"mtime": 1798388035.446134,
-		"seen": 1798388327.4879818,
-		"ast_hash": "aa5697da7ae7a417058a5e626306bb12",
+		"mtime": 1798405809.6290236,
+		"seen": 1798406214.9917393,
+		"ast_hash": "5ea71b97acda10b51eea3ca6a9758b6c",
 		"semantic_hash": ""
 	},
 	"apps/mobile/app/_layout.tsx": {
@@ -1981,9 +1981,9 @@
 		"semantic_hash": ""
 	},
 	"apps/mobile/tsconfig.json": {
-		"mtime": 1798388035.4361339,
-		"seen": 1798388327.487993,
-		"ast_hash": "7edfcbfc7a427dd493e20408271e7923",
+		"mtime": 1798406114.318478,
+		"seen": 1798406214.9949315,
+		"ast_hash": "6a13dc3ef12ac92dfb44d7f3826af4ef",
 		"semantic_hash": ""
 	},
 	"apps/mobile/assets/adaptive-icon.png": {
@@ -2656,6 +2656,66 @@
 		"mtime": 1798404054.3264916,
 		"seen": 1798405609.0148175,
 		"ast_hash": "50a903e43402bc96213a58608e4da296",
+		"semantic_hash": ""
+	},
+	".github/workflows/ci.yml": {
+		"mtime": 1798405756.887542,
+		"seen": 1798406214.9883258,
+		"ast_hash": "c232b2fcf5d7b964913c899283750ad5",
+		"semantic_hash": ""
+	},
+	".github/workflows/verify-published-release.yml": {
+		"mtime": 1798405756.8955424,
+		"seen": 1798406214.9883296,
+		"ast_hash": "bd4d2ee20a0b98d5e56f2f6563977233",
+		"semantic_hash": ""
+	},
+	".husky/pre-push": {
+		"mtime": 1798405776.870104,
+		"seen": 1798406214.988331,
+		"ast_hash": "7afb40a0c3bd58bcd50d6e9e7d99606f",
+		"semantic_hash": ""
+	},
+	"apps/mobile/plugins/with-release-signing.plugin.js": {
+		"mtime": 1798405827.4305222,
+		"seen": 1798406214.992068,
+		"ast_hash": "c40b6d996eb370bcbd43fc1fe35bb76c",
+		"semantic_hash": ""
+	},
+	"apps/mobile/plugins/with-release-signing.plugin.spec.ts": {
+		"mtime": 1798406125.214778,
+		"seen": 1798406214.992069,
+		"ast_hash": "f9c5a85c320d34b438753bd10cd895f9",
+		"semantic_hash": ""
+	},
+	"scripts/bump-version.mjs": {
+		"mtime": 1798405809.6330237,
+		"seen": 1798406214.9990485,
+		"ast_hash": "8498b8d3e61e8df7a400e3dc7f0422a0",
+		"semantic_hash": ""
+	},
+	"scripts/bump-version.spec.mjs": {
+		"mtime": 1798405780.425204,
+		"seen": 1798406214.9990497,
+		"ast_hash": "3dbaed769e37a9fe416526add3319224",
+		"semantic_hash": ""
+	},
+	"scripts/check-release-readiness.mjs": {
+		"mtime": 1798405790.815496,
+		"seen": 1798406214.999051,
+		"ast_hash": "20b74a87193874b0aac7cd788c794e84",
+		"semantic_hash": ""
+	},
+	"scripts/check-release-readiness.spec.mjs": {
+		"mtime": 1798405783.633294,
+		"seen": 1798406214.999052,
+		"ast_hash": "beaff8f634c3bcd220f4637454a6ffe7",
+		"semantic_hash": ""
+	},
+	"docs/obtainium.md": {
+		"mtime": 1798405862.798511,
+		"seen": 1798406214.9994736,
+		"ast_hash": "d4947b99ab7aa1c2b2342e1983d7ab44",
 		"semantic_hash": ""
 	},
 	"package-lock.json": {
