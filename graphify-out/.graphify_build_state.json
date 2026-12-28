@@ -6,12 +6,12 @@
 	"follow_symlinks": false,
 	"full_clean": false,
 	"gitignore": true,
-	"graph_mtime_ns": 1798417676624806844,
-	"graph_size": 3682435,
+	"graph_mtime_ns": 1798501627570004808,
+	"graph_size": 3686727,
 	"html_present": true,
 	"no_cluster": false,
 	"rcfile": "",
-	"scan_digest": "1f3cfe075a0fc47d063f087f13fe1f39",
+	"scan_digest": "0ec31bb45fd610b6195f5878d9ff3f9a",
 	"scan_root": "/home/andre/Documentos/projetos/cash-fluence-app",
 	"viz_node_limit": ""
 }

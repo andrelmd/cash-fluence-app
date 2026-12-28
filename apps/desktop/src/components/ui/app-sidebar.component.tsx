@@ -6,6 +6,7 @@ import {
 	SidebarGroup,
 	SidebarGroupContent,
 	SidebarGroupLabel,
+	SidebarHeader,
 	SidebarMenu,
 	SidebarMenuButton,
 	SidebarMenuItem,
@@ -27,6 +28,12 @@ export const AppSidebar = ({ onSelect, selectedPage }: AppSidebarProps) => {
 
 	return (
 		<Sidebar variant="sidebar">
+			<SidebarHeader className="px-3 py-3">
+				<div className="flex items-center gap-2.5">
+					<img src="/logo.png" alt="Cash Fluence" className="size-7 shrink-0 rounded-md" />
+					<span className="text-sm font-semibold tracking-tight text-sidebar-foreground">Cash Fluence</span>
+				</div>
+			</SidebarHeader>
 			<SidebarContent className="flex flex-1 justify-between">
 				<SidebarGroup>
 					<SidebarGroupLabel>Páginas</SidebarGroupLabel>

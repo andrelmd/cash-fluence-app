@@ -30,7 +30,7 @@ const config: ExpoConfig = {
 		allowBackup: false,
 		adaptiveIcon: {
 			foregroundImage: "./assets/adaptive-icon.png",
-			backgroundColor: "#ffffff",
+			backgroundColor: "#0a0a0c",
 		},
 	},
 	web: {
