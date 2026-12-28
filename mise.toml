@@ -1,3 +1,16 @@
 [tools]
 node = "26.15.1"
 rust = "1.101.0"
+java = "temurin-21"
+
+[tasks."desktop:dev"]
+run = "npm --workspace @cash-fluence/desktop run tauri dev"
+
+[tasks."mobile:start"]
+run = "npm --workspace @cash-fluence/mobile run start"
+
+[tasks."mobile:android"]
+run = "npm --workspace @cash-fluence/mobile run android"
+
+[tasks.test]
+run = "npm test"

@@ -1,0 +1,574 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_readme_pt_br_md",
+			"label": "README.pt-BR.md",
+			"file_type": "document",
+			"node_kind": "page",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_cash_fluence",
+			"label": "Cash Fluence",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_funcionalidades",
+			"label": "\u2728 Funcionalidades",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L13"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_download",
+			"label": "\ud83d\udce5 Download",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L24"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_tecnologias",
+			"label": "\ud83e\uddf1 Tecnologias",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L30"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"label": "\ud83d\udd12 Dados e Privacidade",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L39"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"label": "\ud83d\udee0\ufe0f Desenvolvimento (Como Compilar da Fonte)",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L46"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_pr\u00e9_requisitos",
+			"label": "Pr\u00e9-requisitos",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L48"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_como_rodar",
+			"label": "Como rodar",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L57"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_scripts_dispon\u00edveis",
+			"label": "Scripts dispon\u00edveis",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L93"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_estrutura_do_projeto",
+			"label": "Estrutura do projeto",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L114"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_testes",
+			"label": "Testes",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L140"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_contribui\u00e7\u00e3o",
+			"label": "\ud83e\udd1d Contribui\u00e7\u00e3o",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L144"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"label": "Fluxo de Release Unificado",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L153"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_declara\u00e7\u00e3o_de_uso_de_ia",
+			"label": "\ud83e\udd16 Declara\u00e7\u00e3o de uso de IA",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L160"
+		},
+		{
+			"id": "$graphify-root$_readme_pt_br_licen\u00e7a",
+			"label": "\ud83d\udcdc Licen\u00e7a",
+			"file_type": "document",
+			"node_kind": "heading",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L166"
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_readme_pt_br_md",
+			"target": "$graphify-root$_readme_pt_br_cash_fluence",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L1",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_md",
+			"target": "$graphify-root$_readme_md",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L3",
+			"weight": 1.0,
+			"target_file": "$graphify-root$/README.md"
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_funcionalidades",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L13",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_md",
+			"target": "$graphify-root$_docs_obtainium_md",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L22",
+			"weight": 1.0,
+			"target_file": "$graphify-root$/docs/obtainium.md"
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_download",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L24",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_tecnologias",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L30",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L39",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L46",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"target": "$graphify-root$_readme_pt_br_pr\u00e9_requisitos",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L48",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"target": "$graphify-root$_readme_pt_br_como_rodar",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L57",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"target": "$graphify-root$_readme_pt_br_scripts_dispon\u00edveis",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L93",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"target": "$graphify-root$_readme_pt_br_estrutura_do_projeto",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L114",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_desenvolvimento_como_compilar_da_fonte",
+			"target": "$graphify-root$_readme_pt_br_testes",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L140",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_contribui\u00e7\u00e3o",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L144",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_contribui\u00e7\u00e3o",
+			"target": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L153",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_declara\u00e7\u00e3o_de_uso_de_ia",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L160",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_cash_fluence",
+			"target": "$graphify-root$_readme_pt_br_licen\u00e7a",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L166",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_readme_pt_br_md",
+			"target": "$graphify-root$_license_md",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L168",
+			"weight": 1.0
+		}
+	],
+	"raw_calls": [
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_funcionalidades",
+			"callee": "Claro",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "Claro",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L21"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_funcionalidades",
+			"callee": "Escuro",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "Escuro",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L21"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_funcionalidades",
+			"callee": "Sistema",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "Sistema",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L21"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "db",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "cash_fluence.db",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L42",
+			"qualifiers": ["cash_fluence"]
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "v1.sql",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L43",
+			"path": "v1.sql"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "v4.sql",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L43",
+			"path": "v4.sql"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "sqlx",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "sqlx",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L43"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "SqlMigrationRunner",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "SqlMigrationRunner",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L43"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "migrations.generated.ts",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L43",
+			"path": "migrations.generated.ts"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_dados_e_privacidade",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "latest.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L44",
+			"path": "latest.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_pr\u00e9_requisitos",
+			"callee": "toml",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "mise.toml",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L50",
+			"qualifiers": ["mise"]
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_md",
+			"evidence_owner": "$graphify-root$_readme_pt_br_pr\u00e9_requisitos",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": ".github/workflows/publish.yml",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L52",
+			"path": ".github/workflows/publish.yml",
+			"file_link": true,
+			"wikilink": false
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_pr\u00e9_requisitos",
+			"callee": "patchelf",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "patchelf",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L52"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_pr\u00e9_requisitos",
+			"callee": "ANDROID_HOME",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "ANDROID_HOME",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L55"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_scripts_dispon\u00edveis",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "migrations.generated.ts",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L109",
+			"path": "migrations.generated.ts"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_contribui\u00e7\u00e3o",
+			"callee": "main",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "main",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L149"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_contribui\u00e7\u00e3o",
+			"callee": "commitlint",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "commitlint",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L150"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_contribui\u00e7\u00e3o",
+			"callee": "release",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "release",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L151"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "release",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "release",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L155"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": ".github/workflows/publish.yml",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L155",
+			"path": ".github/workflows/publish.yml"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "latest.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L155",
+			"path": "latest.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "package.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L157",
+			"path": "package.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "packages/core/package.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L157",
+			"path": "packages/core/package.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "apps/desktop/package.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L157",
+			"path": "apps/desktop/package.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "apps/mobile/package.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L157",
+			"path": "apps/mobile/package.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "package-lock.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L157",
+			"path": "package-lock.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "apps/desktop/src-tauri/tauri.conf.json",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L157",
+			"path": "apps/desktop/src-tauri/tauri.conf.json"
+		},
+		{
+			"caller_nid": "$graphify-root$_readme_pt_br_fluxo_de_release_unificado",
+			"callee": "main",
+			"is_member_call": false,
+			"language": "markdown",
+			"context": "main",
+			"source_file": "README.pt-BR.md",
+			"source_location": "L158"
+		}
+	],
+	"input_tokens": 0,
+	"output_tokens": 0,
+	"_cached_target_files": ["$graphify-root$/README.md", "$graphify-root$/docs/obtainium.md"]
+}

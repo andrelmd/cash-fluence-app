@@ -1,0 +1,55 @@
+name: "verify-published-release"
+
+on:
+    release:
+        types:
+            - published
+
+jobs:
+    verify-release-assets:
+        permissions:
+            contents: read
+        runs-on: ubuntu-24.04
+        steps:
+            - name: verify published release assets
+              env:
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+                  TAG_NAME: ${{ github.event.release.tag_name }}
+                  REPO: ${{ github.repository }}
+              run: |
+                  if [[ "$TAG_NAME" != cash-fluence-v* ]] || [ -z "${TAG_NAME#cash-fluence-v}" ]; then
+                      echo "::error::Published release tag '${TAG_NAME}' does not match expected format 'cash-fluence-v<version>'."
+                      exit 1
+                  fi
+                  VERSION="${TAG_NAME#cash-fluence-v}"
+                  RELEASE_JSON="$(gh release view "${TAG_NAME}" --repo "${REPO}" --json assets)"
+                  RELEASE_JSON="$RELEASE_JSON" TAG_NAME="$TAG_NAME" VERSION="$VERSION" python3 - <<'PY'
+                  import json
+                  import os
+                  import sys
+
+                  tag_name = os.environ["TAG_NAME"]
+                  version = os.environ["VERSION"]
+                  data = json.loads(os.environ["RELEASE_JSON"])
+                  asset_names = {asset["name"] for asset in data.get("assets", [])}
+
+                  missing = []
+                  if "latest.json" not in asset_names:
+                      missing.append("latest.json")
+                  if not any(name.endswith(".AppImage") and f"{name}.sig" in asset_names for name in asset_names):
+                      missing.append("Linux .AppImage + .AppImage.sig")
+                  if not any((name.endswith(".exe") or name.endswith(".msi")) and f"{name}.sig" in asset_names for name in asset_names):
+                      missing.append("Windows .exe/.msi + .sig")
+                  expected_apk = f"cash-fluence-android-v{version}.apk"
+                  if expected_apk not in asset_names:
+                      missing.append(expected_apk)
+
+                  print(f"Published release {tag_name} assets: {sorted(asset_names)}")
+                  if missing:
+                      print(
+                          f"::error::Incomplete published release {tag_name}! Missing required assets: {', '.join(missing)}",
+                          file=sys.stderr,
+                      )
+                      sys.exit(1)
+                  print(f"All required published release assets verified for {tag_name}.")
+                  PY

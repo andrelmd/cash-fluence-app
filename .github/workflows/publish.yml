@@ -6,7 +6,31 @@ on:
             - release
 
 jobs:
+    preflight:
+        runs-on: ubuntu-24.04
+        outputs:
+            version: ${{ steps.read_version.outputs.version }}
+        steps:
+            - uses: actions/checkout@v7
+
+            - name: setup toolchain
+              uses: jdx/mise-action@v2
+
+            - name: check release readiness
+              run: node scripts/check-release-readiness.mjs
+
+            - name: read release version
+              id: read_version
+              run: |
+                  VERSION="$(node -p 'JSON.parse(require("node:fs").readFileSync("package.json", "utf8")).version')"
+                  if [ -z "$VERSION" ]; then
+                      echo "::error::Could not read version from root package.json"
+                      exit 1
+                  fi
+                  echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+
     publish-tauri:
+        needs: preflight
         permissions:
             contents: write
         strategy:
@@ -23,14 +47,16 @@ jobs:
         steps:
             - uses: actions/checkout@v7
 
-            - name: setup node
-              uses: actions/setup-node@v7
-              with:
-                  node-version-file: ".tool-versions"
-                  cache: "npm"
+            - name: setup toolchain
+              uses: jdx/mise-action@v2
 
-            - name: install Rust 1.101.0
-              uses: dtolnay/rust-toolchain@1.101.0
+            - name: cache npm
+              uses: actions/cache@v4
+              with:
+                  path: ~/.npm
+                  key: ${{ runner.os }}-npm-${{ hashFiles('**/package-lock.json') }}
+                  restore-keys: |
+                      ${{ runner.os }}-npm-
 
             # WebKitGTK 2.46+ causes EGL_BAD_PARAMETER / blank window in AppImages;
             # 2.44.0-2 is the last working version available in Ubuntu 24.04.
@@ -59,9 +85,150 @@ jobs:
                   TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
                   VITE_DB_HOST: ${{ vars.VITE_DB_HOST }}
               with:
+                  projectPath: apps/desktop
                   tagName: cash-fluence-v__VERSION__
                   releaseName: "Cash Fluence v__VERSION__"
                   releaseBody: "See the assets to download this version and install."
                   releaseDraft: true
                   prerelease: false
                   args: ${{ matrix.args }}
+
+    publish-android:
+        needs:
+            - preflight
+            - publish-tauri
+        permissions:
+            contents: write
+        runs-on: ubuntu-24.04
+        steps:
+            - uses: actions/checkout@v7
+
+            - name: setup toolchain
+              uses: jdx/mise-action@v2
+
+            - name: setup Android SDK
+              uses: android-actions/setup-android@v3
+
+            - name: cache npm
+              uses: actions/cache@v4
+              with:
+                  path: ~/.npm
+                  key: ${{ runner.os }}-npm-${{ hashFiles('**/package-lock.json') }}
+                  restore-keys: |
+                      ${{ runner.os }}-npm-
+
+            - name: install workspace dependencies
+              run: npm ci
+
+            - name: validate and decode Android release keystore
+              env:
+                  ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+                  ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+                  ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+                  ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+              run: |
+                  for var_name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+                      if [ -z "${!var_name:-}" ]; then
+                          echo "::error::Missing required Android signing secret: ${var_name}"
+                          exit 1
+                      fi
+                  done
+                  KEYSTORE_PATH="${RUNNER_TEMP}/cash-fluence-release.jks"
+                  printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > "$KEYSTORE_PATH"
+                  chmod 600 "$KEYSTORE_PATH"
+                  if [ ! -s "$KEYSTORE_PATH" ]; then
+                      echo "::error::Decoded Android keystore file is empty."
+                      exit 1
+                  fi
+                  echo "ANDROID_KEYSTORE_PATH=${KEYSTORE_PATH}" >> "$GITHUB_ENV"
+
+            - name: prebuild Android project
+              env:
+                  EXPO_NO_TELEMETRY: "1"
+                  ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+                  ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+                  ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+              run: npm --workspace @cash-fluence/mobile exec -- expo prebuild --platform android --clean
+
+            - name: build Android release APK
+              env:
+                  ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+                  ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+                  ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+              run: (cd apps/mobile/android && ./gradlew assembleRelease --no-daemon)
+
+            - name: verify and stage signed Android release APK
+              env:
+                  VERSION: ${{ needs.preflight.outputs.version }}
+              run: |
+                  APK_INPUT="apps/mobile/android/app/build/outputs/apk/release/app-release.apk"
+                  if [ ! -s "$APK_INPUT" ]; then
+                      echo "::error::Signed release APK not found at ${APK_INPUT}"
+                      exit 1
+                  fi
+                  ANDROID_SDK_DIR="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+                  APKSIGNER=""
+                  if [ -n "$ANDROID_SDK_DIR" ] && [ -d "$ANDROID_SDK_DIR/build-tools" ]; then
+                      APKSIGNER="$(find "$ANDROID_SDK_DIR/build-tools" -maxdepth 2 -type f -name apksigner | sort -V | tail -n 1 || true)"
+                  fi
+                  if [ -z "$APKSIGNER" ]; then
+                      echo "::error::apksigner not found in Android SDK build-tools; cannot verify APK signature."
+                      exit 1
+                  fi
+                  "$APKSIGNER" verify --print-certs "$APK_INPUT"
+                  APK_STAGED="${RUNNER_TEMP}/cash-fluence-android-v${VERSION}.apk"
+                  cp "$APK_INPUT" "$APK_STAGED"
+                  echo "APK_STAGED=${APK_STAGED}" >> "$GITHUB_ENV"
+
+            - name: upload Android APK to draft release
+              env:
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+                  VERSION: ${{ needs.preflight.outputs.version }}
+              run: gh release upload "cash-fluence-v${VERSION}" "${APK_STAGED}" --repo "${{ github.repository }}" --clobber
+
+            - name: clean up temporary keystore and staged APK
+              if: always()
+              run: rm -f "${RUNNER_TEMP}/cash-fluence-release.jks" "${RUNNER_TEMP}/cash-fluence-android-"*.apk
+
+    verify-draft-assets:
+        needs:
+            - preflight
+            - publish-tauri
+            - publish-android
+        permissions:
+            contents: write
+        runs-on: ubuntu-24.04
+        steps:
+            - name: verify draft release assets
+              env:
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+                  VERSION: ${{ needs.preflight.outputs.version }}
+                  REPO: ${{ github.repository }}
+              run: |
+                  RELEASE_JSON="$(gh release view "cash-fluence-v${VERSION}" --repo "${REPO}" --json assets,isDraft)"
+                  RELEASE_JSON="$RELEASE_JSON" VERSION="$VERSION" python3 - <<'PY'
+                  import json
+                  import os
+                  import sys
+
+                  version = os.environ["VERSION"]
+                  data = json.loads(os.environ["RELEASE_JSON"])
+                  asset_names = {asset["name"] for asset in data.get("assets", [])}
+
+                  missing = []
+                  if "latest.json" not in asset_names:
+                      missing.append("latest.json")
+                  if not any(name.endswith(".AppImage") and f"{name}.sig" in asset_names for name in asset_names):
+                      missing.append("Linux .AppImage + .AppImage.sig")
+                  if not any((name.endswith(".exe") or name.endswith(".msi")) and f"{name}.sig" in asset_names for name in asset_names):
+                      missing.append("Windows .exe/.msi + .sig")
+                  expected_apk = f"cash-fluence-android-v{version}.apk"
+                  if expected_apk not in asset_names:
+                      missing.append(expected_apk)
+
+                  print(f"Release cash-fluence-v{version} (isDraft={data.get('isDraft')}) assets: {sorted(asset_names)}")
+                  if missing:
+                      print(f"::error::Draft release cash-fluence-v{version} is missing required assets: {', '.join(missing)}", file=sys.stderr)
+                      sys.exit(1)
+                  print(f"All required draft release assets verified for cash-fluence-v{version}.")
+                  PY

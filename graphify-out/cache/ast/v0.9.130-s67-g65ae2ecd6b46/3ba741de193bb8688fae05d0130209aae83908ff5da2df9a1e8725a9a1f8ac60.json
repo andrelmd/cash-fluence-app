@@ -1,0 +1,269 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_yml",
+			"label": "verify-published-release.yml",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_name",
+			"label": "name",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_on",
+			"label": "on",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L3"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_on_release",
+			"label": "release",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L4"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_release_types",
+			"label": "types",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L5"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_jobs",
+			"label": "jobs",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L8"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_jobs_verify_release_assets",
+			"label": "verify-release-assets",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L9"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_permissions",
+			"label": "permissions",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L10"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_permissions_contents",
+			"label": "contents",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L11"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_runs_on",
+			"label": "runs-on",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L12"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_steps",
+			"label": "steps",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L13"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_steps_name",
+			"label": "name",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L14"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_steps_env",
+			"label": "env",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L15"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_env_gh_token",
+			"label": "GH_TOKEN",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L16"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_env_tag_name",
+			"label": "TAG_NAME",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L17"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_env_repo",
+			"label": "REPO",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L18"
+		},
+		{
+			"id": "$graphify-root$_github_workflows_verify_published_release_steps_run",
+			"label": "run",
+			"file_type": "code",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L19"
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_yml",
+			"target": "$graphify-root$_github_workflows_verify_published_release_name",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L1",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_yml",
+			"target": "$graphify-root$_github_workflows_verify_published_release_on",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L3",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_on",
+			"target": "$graphify-root$_github_workflows_verify_published_release_on_release",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L4",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_on_release",
+			"target": "$graphify-root$_github_workflows_verify_published_release_release_types",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L5",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_yml",
+			"target": "$graphify-root$_github_workflows_verify_published_release_jobs",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L8",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_jobs",
+			"target": "$graphify-root$_github_workflows_verify_published_release_jobs_verify_release_assets",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L9",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_jobs_verify_release_assets",
+			"target": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_permissions",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L10",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_permissions",
+			"target": "$graphify-root$_github_workflows_verify_published_release_permissions_contents",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L11",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_jobs_verify_release_assets",
+			"target": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_runs_on",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L12",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_jobs_verify_release_assets",
+			"target": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_steps",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L13",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_steps",
+			"target": "$graphify-root$_github_workflows_verify_published_release_steps_name",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L14",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_steps",
+			"target": "$graphify-root$_github_workflows_verify_published_release_steps_env",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L15",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_steps_env",
+			"target": "$graphify-root$_github_workflows_verify_published_release_env_gh_token",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L16",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_steps_env",
+			"target": "$graphify-root$_github_workflows_verify_published_release_env_tag_name",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L17",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_steps_env",
+			"target": "$graphify-root$_github_workflows_verify_published_release_env_repo",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L18",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_github_workflows_verify_published_release_verify_release_assets_steps",
+			"target": "$graphify-root$_github_workflows_verify_published_release_steps_run",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": ".github/workflows/verify-published-release.yml",
+			"source_location": "L19",
+			"weight": 1.0
+		}
+	]
+}

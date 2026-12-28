@@ -1,0 +1,49 @@
+#!/bin/sh
+
+ZERO_SHA="0000000000000000000000000000000000000000"
+has_checked_readiness=0
+
+while IFS=' ' read -r local_ref local_sha remote_ref remote_sha || [ -n "$local_ref" ]; do
+	if [ -z "$local_ref" ]; then
+		continue
+	fi
+
+	if [ "$local_sha" = "$ZERO_SHA" ]; then
+		continue
+	fi
+
+	case "$remote_ref" in
+		refs/heads/release|refs/heads/main|refs/tags/cash-fluence-v*)
+			;;
+		*)
+			continue
+			;;
+	esac
+
+	if [ "$has_checked_readiness" -eq 0 ]; then
+		if [ -n "$(git status --porcelain </dev/null)" ]; then
+			echo "Push to $remote_ref blocked: working tree has uncommitted changes." >&2
+			exit 1
+		fi
+
+		if ! node scripts/check-release-readiness.mjs </dev/null; then
+			echo "Push to $remote_ref blocked: release readiness check failed." >&2
+			exit 1
+		fi
+
+		has_checked_readiness=1
+	fi
+
+	case "$remote_ref" in
+		refs/tags/cash-fluence-v*)
+			tag_version="${remote_ref#refs/tags/cash-fluence-v}"
+			pkg_version="$(node --input-type=module -e 'import { readFileSync } from "node:fs"; const pkg = JSON.parse(readFileSync("package.json", "utf8")); process.stdout.write(String(pkg.version ?? ""));' </dev/null)"
+			if [ -z "$tag_version" ] || [ "$tag_version" != "$pkg_version" ]; then
+				echo "Push to $remote_ref blocked: tag version ($tag_version) does not match package.json version ($pkg_version)." >&2
+				exit 1
+			fi
+			;;
+	esac
+done
+
+exit 0

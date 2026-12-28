@@ -6,49 +6,53 @@
 [![Latest release](https://img.shields.io/github/v/release/andrelmd/cash-fluence-app)](https://github.com/andrelmd/cash-fluence-app/releases/latest)
 [![License](https://img.shields.io/github/license/andrelmd/cash-fluence-app)](LICENSE)
 
-> Personal finance desktop app focused on clarity, privacy and simplicity.
+> Personal finance desktop and mobile app focused on clarity, privacy and simplicity.
 
-Cash Fluence helps you organize your money: create spending categories, plan monthly budgets, and track income and expenses with charts that make everything easier to understand. It runs as a native desktop app for Linux and Windows, with all data stored locally in SQLite — no account and no cloud sync.
+Cash Fluence helps you organize your money: create spending categories, plan monthly budgets, and track income and expenses with charts that make everything easier to understand. Organized as a monorepo with a shared domain core (`@cash-fluence/core`), it runs natively on Desktop (Linux and Windows via Tauri) and Android (via Expo / React Native), with all data stored locally in SQLite — no account and no cloud sync.
 
 ## ✨ Features
 
-- **Dashboard** — monthly overview of income, expenses and balance (paid vs. projected), a balance evolution chart, a category spending breakdown with budget progress, and a table of pending transactions with one-click "mark as paid".
-- **Transactions** — register income and expenses with amount, description, categories, payment method, purchase date, due date and payment date. Supports installment purchases that automatically generate future installments, and filters by due date or purchase date.
+- **Dashboard** — monthly overview of income, expenses and balance (paid vs. projected), an interactive balance evolution chart (`Saldo em conta` / `Resultado do mês`), a category spending breakdown with budget progress, and pending transactions with one-click "mark as paid".
+- **Transactions** — register income and expenses with amount, description, categories, payment method, purchase date, due date and payment date. Supports installment purchases that automatically generate future installments, and filters by due date, purchase date, category and payment status.
 - **Categories** — organize transactions with custom names and colors, and set an optional monthly spending limit per category.
 - **Plannings** — define a monthly budget per category and follow planned vs. actual spending. The monthly planning overrides the category limit on the dashboard.
-- **Recurrences** — configure monthly recurring income and expenses; due occurrences are processed automatically when the app starts (guarded by a lock to avoid duplicate processing).
-- **Settings** — view the database location, move or delete the database file, and check for app updates.
-- **Experience** — Portuguese (pt-BR) interface, light/dark/system theme, and automatic updates via GitHub Releases.
+- **Recurrences** — configure monthly recurring income and expenses; due occurrences are processed automatically on startup (and on foreground resume on mobile), guarded by an execution lock to avoid duplicate processing.
+- **Portable JSON Backups** — export and import full JSON snapshots (`cash-fluence-backup-*.json`) between Desktop and Android with schema validation, referential integrity checks and atomic transactional replacement.
+- **Settings** — manage JSON backup export/import, theme (`Light` / `Dark` / `System`), version/update checks, and (on Desktop) inspect, move or delete the SQLite database file.
+- **Experience** — Portuguese (pt-BR) interface, light/dark/system theme, automatic signed updates on Desktop via Tauri Updater, and automatic Android updates via [Obtainium](docs/obtainium.md).
 
 ## 📥 Download
 
-Download the latest installer from the [Releases](https://github.com/andrelmd/cash-fluence-app/releases/latest) page. Pre-built binaries are available for Linux and Windows.
+Download the latest Desktop installers (Linux and Windows) and Android APK (`cash-fluence-android-vX.Y.Z.apk`) from the [Releases](https://github.com/andrelmd/cash-fluence-app/releases/latest) page.
+
+- **Android (Obtainium):** follow the [Obtainium installation & auto-update guide](docs/obtainium.md) to track `cash-fluence-android-v*.apk` updates directly from GitHub Releases while preserving your local SQLite database.
 
 ## 🧱 Tech Stack
 
-| Layer    | Technologies                                                                                                    |
-| -------- | --------------------------------------------------------------------------------------------------------------- |
-| Frontend | React 19, TypeScript, Vite 7, Tailwind CSS 4, shadcn/ui, TanStack Query, React Hook Form, Zod, Recharts        |
-| Desktop  | Tauri 2                                                                                                         |
-| Backend  | Rust, SQLite (`tauri-plugin-sql`), SQL migrations                                                               |
-| Tests    | Vitest, Testing Library, jsdom                                                                                  |
+| Layer   | Technologies                                                                                                       |
+| ------- | ------------------------------------------------------------------------------------------------------------------ |
+| Core    | TypeScript, Zod, dayjs, TanStack Query (`@cash-fluence/core` & `@cash-fluence/core/react`), canonical SQL `v1..v4` |
+| Desktop | React 19, Vite 7, Tailwind CSS 4, shadcn/ui, React Hook Form, Recharts, Tauri 2, Rust, SQLite (`tauri-plugin-sql`) |
+| Mobile  | Expo SDK 58, React Native, `expo-router`, NativeWind v5 (Tailwind 4), `expo-sqlite`, `react-native-gifted-charts`  |
+| Tests   | Vitest, Jest (`jest-expo`), Testing Library (React & React Native), jsdom, `node:sqlite`, `cargo test`             |
 
 ## 🔒 Data and Privacy
 
-- **Local-first:** everything is stored in a single SQLite database on your machine. There is no account, no cloud sync and no user data sent to external services.
-- **Configurable location:** by default, the database is `${VITE_DB_HOST || "cash_fluence"}.db` inside the operating system's app config directory. You can move or delete it from **Settings**.
-- **Migrations:** the Rust backend resolves the database path and runs SQL migrations automatically on startup.
-- **Updates:** the app checks GitHub Releases for signed updates through the Tauri updater.
+- **Local-first:** everything is stored in a local SQLite database on your device. There is no account, no cloud sync and no user data sent to external services.
+- **Configurable desktop location & Android isolation:** on Desktop, the default database is `${VITE_DB_HOST || "cash_fluence"}.db` inside the OS app config directory (movable or deletable in **Settings**). On Android, the database lives in app-private storage (`cash_fluence.db`) with `android:allowBackup="false"`.
+- **Shared SQL migrations:** canonical SQL files in `packages/core/src/database/sql/` (`v1.sql`–`v4.sql`) drive both Desktop (embedded in Rust via `sqlx` migrations) and Android (via `SqlMigrationRunner` and `migrations.generated.ts`).
+- **Cross-platform backups & signed updates:** JSON backups move data cleanly between Desktop and Android. Desktop checks GitHub Releases for signed updates (`latest.json`) through the Tauri updater, and Android APKs are signed with a single release keystore so Obtainium upgrades stay seamless.
 
 ## 🛠️ Development (Building from Source)
 
 ### Prerequisites
 
-- [mise](https://mise.jdx.dev/) for the toolchain. [Node.js](https://nodejs.org/) **26.15.1** and [Rust](https://www.rust-lang.org/) **1.101.0** are pinned in `mise.toml` (you can also install them manually at those versions).
-- Tauri 2 system dependencies:
-  - **Linux:** WebKitGTK 4.1, JavaScriptCoreGTK 4.1, `libappindicator3-dev`, `librsvg2-dev`, `patchelf` (see the exact packages used in CI in [publish.yml](.github/workflows/publish.yml)).
-  - **Windows:** WebView2 and Microsoft C++ Build Tools.
-  - See the [Tauri prerequisites guide](https://tauri.app/start/prerequisites/) for details.
+- [mise](https://mise.jdx.dev/) for the toolchain. [Node.js](https://nodejs.org/) **26.15.1**, [Rust](https://www.rust-lang.org/) **1.101.0**, and [Java](https://adoptium.net/) **temurin-21** are pinned in `mise.toml` (you can also install them manually at those versions).
+- Tauri 2 system dependencies (Desktop):
+    - **Linux:** WebKitGTK 4.1, JavaScriptCoreGTK 4.1, `libappindicator3-dev`, `librsvg2-dev`, `patchelf` (see the exact packages used in CI in [publish.yml](.github/workflows/publish.yml)).
+    - **Windows:** WebView2 and Microsoft C++ Build Tools.
+    - See the [Tauri prerequisites guide](https://tauri.app/start/prerequisites/) for details.
+- Android SDK & emulator/device (Mobile native builds): Android Studio / SDK Build-Tools (`ANDROID_HOME` configured) for `expo run:android`.
 
 ### Getting Started
 
@@ -59,63 +63,83 @@ Download the latest installer from the [Releases](https://github.com/andrelmd/ca
     cd cash-fluence-app
     ```
 
-2. **Install the pinned toolchain with mise** (skip if Node.js and Rust are already at the required versions):
+2. **Install the pinned toolchain with mise** (skip if Node.js, Rust and Java 21 are already at the required versions):
 
     ```sh
     mise install
     ```
 
-3. **Install the frontend dependencies:**
+3. **Install workspace dependencies:**
 
     ```sh
     npm install
     ```
 
 4. **Start the development environment:**
+    - **Desktop (Tauri + Vite at `http://localhost:1420`):**
 
-    Tauri will install the Rust dependencies and compile the backend automatically. The frontend is served at `http://localhost:1420`.
+        ```sh
+        npm --workspace @cash-fluence/desktop run tauri dev
+        ```
 
-    ```sh
-    npm run tauri dev
-    ```
+    - **Mobile (Expo Metro / Android):**
+
+        ```sh
+        npm run mobile
+        # or build/run on Android emulator or device:
+        npm --workspace @cash-fluence/mobile run android
+        ```
 
 ### Available Scripts
 
-| Command               | Description                                              |
-| --------------------- | -------------------------------------------------------- |
-| `npm run dev`         | Start only the Vite frontend dev server                 |
-| `npm run tauri dev`   | Start the full desktop development environment           |
-| `npm test`            | Run the test suite once (Vitest)                         |
-| `npm run test:watch`  | Run tests in watch mode                                  |
-| `npm run build`       | Type-check and build the frontend to `dist/`             |
-| `npm run tauri build` | Build production desktop bundles                         |
-| `npm run prettier`    | Format files in `src/` with Prettier                     |
+| Command                                                 | Description                                                                   |
+| ------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `npm run dev:desktop`                                   | Start only the Desktop Vite frontend dev server                               |
+| `npm run build:desktop`                                 | Type-check and build the Desktop frontend (`apps/desktop/dist/`)              |
+| `npm --workspace @cash-fluence/desktop run tauri dev`   | Start the full Desktop development environment (Rust + Vite)                  |
+| `npm --workspace @cash-fluence/desktop run tauri build` | Build production Desktop bundles                                              |
+| `npm run mobile`                                        | Start the Expo dev server for `@cash-fluence/mobile`                          |
+| `npm --workspace @cash-fluence/mobile run android`      | Build and launch the Android app locally                                      |
+| `npm --workspace @cash-fluence/mobile test`             | Run the Mobile Jest + Testing Library suite                                   |
+| `npm --workspace @cash-fluence/mobile run typecheck`    | Type-check `@cash-fluence/mobile` (`tsc --noEmit`)                            |
+| `npm --workspace @cash-fluence/mobile exec expo-doctor` | Validate Expo SDK 58 project health                                           |
+| `npm test`                                              | Run Vitest suites for `@cash-fluence/core` and `@cash-fluence/desktop`        |
+| `npm run lint`                                          | Run ESLint across all monorepo workspaces                                     |
+| `npm run format:check`                                  | Check formatting with Prettier                                                |
+| `npm run sync:migrations`                               | Regenerate `migrations.generated.ts` from `packages/core/src/database/sql/`   |
+| `npm run check:migrations`                              | Verify `migrations.generated.ts` is in sync (`--check`)                       |
+| `npm run check:release`                                 | Validate unified version parity, migrations, Obtainium/updater & hook wiring  |
+| `npm run bump:version -- <X.Y.Z>`                       | Atomically bump versions across all packages, lockfile, Cargo & Tauri configs |
 
 ### Project Structure
 
 ```text
-src/                       # React frontend
-├── categories/            # feature slice: categories
-├── dashboard/             # feature slice: dashboard and charts
-├── transactions/          # feature slice: transactions
-├── plannings/             # feature slice: monthly plannings
-├── recurrences/           # feature slice: recurring transactions
-├── settings/              # feature slice: settings
-├── lock/                  # feature slice: execution locks
-├── database/              # generic SQLite adapter, query builder and service
-├── components/            # app shell and shadcn/ui primitives
-├── contexts/              # theme, period filter and updater contexts
-├── hooks/                 # TanStack Query hooks
-├── helpers/ utils/ types/ # shared utilities and contracts
-src-tauri/                 # Rust backend
-├── src/database.rs        # database path resolution and commands
-├── src/migrations/        # SQL migrations (v1..v4)
-└── src/lib.rs             # app setup, plugins and commands
+packages/core/             # @cash-fluence/core (shared domain, SQL & React hooks)
+├── src/
+│   ├── backup/            # JSON backup Zod schema & BackupService
+│   ├── categories/        # categories domain, repositories & helpers
+│   ├── database/          # DatabaseService, QueryBuilder, DataMapper, migrations/, sql/
+│   ├── lock/              # execution lock entity, repository & service
+│   ├── logger/            # Logger interfaces, LoggerService & ConsoleLoggerAdapter
+│   ├── plannings/         # plannings domain, repository & service
+│   ├── react/             # @cash-fluence/core/react (CoreServicesProvider, PeriodFilterContext, hooks/)
+│   ├── recurrences/       # recurrences domain, schedule helper & processor
+│   ├── services/          # CoreServices contract & createCoreServices wiring
+│   └── transactions/      # transactions domain, repository & service
+apps/desktop/              # @cash-fluence/desktop (Tauri v2 desktop app)
+├── src/                   # React 19 UI, Tauri SQLite/Logger adapters, settings & tests
+└── src-tauri/             # Rust backend (database path, sql_transaction, backup I/O, migrations)
+apps/mobile/               # @cash-fluence/mobile (Expo SDK 58 + NativeWind v5 app)
+├── app/                   # expo-router file-based routes ((tabs)/, settings.tsx)
+├── plugins/               # Expo config plugins (*.plugin.js, e.g. Android release signing)
+└── src/                   # React Native screens, ExpoSqliteAdapter, settings & Jest specs
+scripts/                   # sync-migrations.mjs, check-release-readiness.mjs, bump-version.mjs
+docs/                      # documentation (e.g. docs/obtainium.md)
 ```
 
 ### Tests
 
-Unit and component tests are colocated with the source files as `*.spec.ts(x)` and use Vitest with Testing Library. Run `npm test` before building or opening a pull request. TypeScript checks tests during `npm run build`.
+Unit, hook, migration and component tests are colocated as `*.spec.ts(x)`. Run `npm test` (Core + Desktop Vitest), `npm --workspace @cash-fluence/mobile test` (Mobile Jest), and `cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml` (Rust backend) before opening a pull request.
 
 ## 🤝 Contributing
 
@@ -123,10 +147,15 @@ Contributions, bug reports and feature suggestions are welcome!
 
 1. Open an issue to discuss larger changes before starting.
 2. Create a branch from `main` using Conventional Commit prefixes (for example `feat/...`, `fix/...`, `docs/...` or `refactor/...`).
-3. Keep commits semantic and scoped, run `npm test`, and open a pull request.
+3. Keep commits semantic and scoped (`commitlint` + `lint-staged` run via Husky hooks) and open a pull request.
 4. Do not commit directly to `main` or `release`.
 
-Pushing to the `release` branch triggers the publish workflow, which builds Linux and Windows artifacts in a draft GitHub release. Version bumps must update `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` and `src-tauri/tauri.conf.json` together.
+### Unified Release Workflow
+
+Pushing to the `release` branch triggers `.github/workflows/publish.yml`, which runs preflight readiness checks, builds Linux/Windows Desktop installers (`latest.json` + `.sig`) and a signed Android APK (`cash-fluence-android-vX.Y.Z.apk`), and verifies that every asset is attached to the unified `cash-fluence-vX.Y.Z` draft release.
+
+- Use `npm run bump:version -- <X.Y.Z>` to update root `package.json`, `packages/core/package.json`, `apps/desktop/package.json`, `apps/mobile/package.json`, `package-lock.json`, `apps/desktop/src-tauri/Cargo.toml`, `apps/desktop/src-tauri/Cargo.lock`, and `apps/desktop/src-tauri/tauri.conf.json` together.
+- `.husky/pre-push` runs `npm run check:release` (plus clean-tree and tag parity checks) before pushing to `release`, `main`, or `cash-fluence-v*` tags to prevent incomplete or mismatched releases.
 
 ## 🤖 AI Usage Statement
 
