@@ -52,7 +52,9 @@ describe("RecurrenceLifecycle", () => {
 	})
 
 	const renderLifecycle = async () => {
-		const queryClient = new QueryClient()
+		const queryClient = new QueryClient({
+			defaultOptions: { queries: { retry: false, gcTime: 0 }, mutations: { gcTime: 0 } },
+		})
 		const invalidateSpy = jest.spyOn(queryClient, "invalidateQueries").mockResolvedValue(undefined)
 
 		const view = await render(
