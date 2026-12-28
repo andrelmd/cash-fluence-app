@@ -47,6 +47,11 @@ jobs:
         steps:
             - uses: actions/checkout@v7
 
+            # windows-latest runner images may not expose unzip on PATH, which jdx/mise-action requires.
+            - name: install unzip (windows only)
+              if: matrix.platform == 'windows-latest'
+              run: choco install unzip -y --no-progress
+
             - name: setup toolchain
               uses: jdx/mise-action@v4
 
