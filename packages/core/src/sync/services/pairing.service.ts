@@ -193,7 +193,7 @@ export class PairingService {
 	}
 
 	createPairRequest(params: {
-		sessionId: string
+		sessionId?: string
 		deviceId: string
 		deviceName: string
 		platform: SyncPlatform
@@ -202,7 +202,7 @@ export class PairingService {
 		const clientKeyPair = generateKeyPair(this.randomBytes)
 		const request: PairRequest = {
 			protocolVersion: SYNC_PROTOCOL_VERSION,
-			sessionId: params.sessionId,
+			...(params.sessionId ? { sessionId: params.sessionId } : {}),
 			deviceId: params.deviceId,
 			deviceName: params.deviceName,
 			platform: params.platform,
@@ -259,8 +259,8 @@ export class PairingService {
 		if (
 			this.lastCompletedPair &&
 			this.nowMs() <= this.lastCompletedPair.expiresAt &&
-			this.lastCompletedPair.sessionId === request.sessionId &&
-			this.lastCompletedPair.deviceId === request.deviceId
+			this.lastCompletedPair.deviceId === request.deviceId &&
+			(!request.sessionId || this.lastCompletedPair.sessionId === request.sessionId)
 		) {
 			return this.lastCompletedPair.result
 		}
@@ -270,7 +270,7 @@ export class PairingService {
 			throw new Error("Nenhuma sessão de pareamento ativa ou sessão expirada.")
 		}
 
-		if (request.sessionId !== session.sessionId) {
+		if (request.sessionId && request.sessionId !== session.sessionId) {
 			throw new Error("Sessão de pareamento inválida.")
 		}
 
@@ -328,7 +328,7 @@ export class PairingService {
 		}
 
 		this.lastCompletedPair = {
-			sessionId: request.sessionId,
+			sessionId: session.sessionId,
 			deviceId: request.deviceId,
 			result,
 			expiresAt: this.nowMs() + 15_000,

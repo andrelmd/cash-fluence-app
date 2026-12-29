@@ -29,8 +29,7 @@ export const PairingDialog = ({ open, onOpenChange }: PairingDialogProps) => {
 	const [selectedCandidate, setSelectedCandidate] = useState<DiscoveredPeer | null>(null)
 	const [pinInput, setPinInput] = useState("")
 	const [manualHost, setManualHost] = useState("")
-	const [manualPort, setManualPort] = useState("")
-	const [manualSessionId, setManualSessionId] = useState("")
+	const [manualPort, setManualPort] = useState("47831")
 	const [remainingSeconds, setRemainingSeconds] = useState(0)
 	const openedAtRef = useRef<number>(0)
 	const sessionStartedRef = useRef(false)
@@ -98,15 +97,9 @@ export const PairingDialog = ({ open, onOpenChange }: PairingDialogProps) => {
 
 		const host = selectedCandidate?.host ?? manualHost.trim()
 		const port = selectedCandidate?.port ?? Number.parseInt(manualPort.trim(), 10)
-		const sessionId = manualSessionId.trim()
 
 		if (!host || !Number.isInteger(port) || port <= 0) {
 			toast.error("Selecione um dispositivo na rede ou informe IP e porta válidos.")
-			return
-		}
-
-		if (!sessionId) {
-			toast.error("Informe o ID da sessão exibido no outro dispositivo.")
 			return
 		}
 
@@ -115,7 +108,6 @@ export const PairingDialog = ({ open, onOpenChange }: PairingDialogProps) => {
 			const peer = await coordinator.pairWithHost({
 				host,
 				port,
-				sessionId,
 				pin: normalizedPin,
 				hostDeviceId: selectedCandidate?.deviceId,
 				hostDeviceName: selectedCandidate?.deviceName,
@@ -179,7 +171,6 @@ export const PairingDialog = ({ open, onOpenChange }: PairingDialogProps) => {
 									{session.address
 										? `${session.address.host}:${session.address.port}`
 										: "Endereço local indisponível"}
-									<div className="mt-1 truncate">Sessão: {session.sessionId}</div>
 								</div>
 							</>
 						)}
@@ -225,23 +216,13 @@ export const PairingDialog = ({ open, onOpenChange }: PairingDialogProps) => {
 									<Label htmlFor="sync-manual-port">Porta</Label>
 									<Input
 										id="sync-manual-port"
-										placeholder="45123"
+										placeholder="47831"
 										value={manualPort}
 										onChange={(e) => setManualPort(e.target.value)}
 									/>
 								</div>
 							</div>
 						)}
-
-						<div className="flex flex-col gap-1">
-							<Label htmlFor="sync-session-id">ID da sessão</Label>
-							<Input
-								id="sync-session-id"
-								placeholder="Cole o ID exibido no outro dispositivo"
-								value={manualSessionId}
-								onChange={(e) => setManualSessionId(e.target.value)}
-							/>
-						</div>
 
 						<div className="flex flex-col gap-1">
 							<Label htmlFor="sync-pin">Código de 6 dígitos</Label>

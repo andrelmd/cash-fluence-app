@@ -278,7 +278,7 @@ export class SyncCoordinator {
 	async pairWithHost(params: {
 		host: string
 		port: number
-		sessionId: string
+		sessionId?: string
 		pin: string
 		hostDeviceId?: string
 		hostDeviceName?: string

@@ -27,8 +27,7 @@ export const PairingModal = ({ open, onOpenChange }: PairingModalProps) => {
 	const [isStartingSession, setIsStartingSession] = useState(false)
 	const [pairingError, setPairingError] = useState<string | null>(null)
 	const [hostInput, setHostInput] = useState("")
-	const [portInput, setPortInput] = useState("")
-	const [sessionIdInput, setSessionIdInput] = useState("")
+	const [portInput, setPortInput] = useState("47831")
 	const [pinInput, setPinInput] = useState("")
 	const [isScanCoolingDown, setIsScanCoolingDown] = useState(false)
 	const scannedRef = useRef(false)
@@ -126,8 +125,8 @@ export const PairingModal = ({ open, onOpenChange }: PairingModalProps) => {
 	const handleManualPair = async () => {
 		const port = Number.parseInt(portInput.trim(), 10)
 		const pin = pinInput.replace(/\D/g, "")
-		if (!hostInput.trim() || !Number.isInteger(port) || port <= 0 || !sessionIdInput.trim() || pin.length !== 6) {
-			setPairingError("Preencha IP, porta, ID da sessão e código de 6 dígitos.")
+		if (!hostInput.trim() || !Number.isInteger(port) || port <= 0 || pin.length !== 6) {
+			setPairingError("Preencha IP, porta e código de 6 dígitos.")
 			return
 		}
 
@@ -137,7 +136,6 @@ export const PairingModal = ({ open, onOpenChange }: PairingModalProps) => {
 			const peer = await coordinator.pairWithHost({
 				host: hostInput.trim(),
 				port,
-				sessionId: sessionIdInput.trim(),
 				pin,
 			})
 			toast.success(`Dispositivo "${peer.deviceName}" pareado!`)
@@ -276,18 +274,11 @@ export const PairingModal = ({ open, onOpenChange }: PairingModalProps) => {
 						/>
 						<TextInput
 							className="rounded-md border border-border bg-card px-3 py-2 text-foreground"
-							placeholder="Porta (ex: 45123)"
+							placeholder="Porta (ex: 47831)"
 							placeholderTextColor="#71717a"
 							keyboardType="number-pad"
 							value={portInput}
 							onChangeText={setPortInput}
-						/>
-						<TextInput
-							className="rounded-md border border-border bg-card px-3 py-2 text-foreground"
-							placeholder="ID da sessão"
-							placeholderTextColor="#71717a"
-							value={sessionIdInput}
-							onChangeText={setSessionIdInput}
 						/>
 						<TextInput
 							className="rounded-md border border-border bg-card px-3 py-2 font-mono tracking-widest text-foreground"

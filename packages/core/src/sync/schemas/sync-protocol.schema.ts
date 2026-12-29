@@ -92,7 +92,7 @@ export const SyncExchangeResponsePayloadSchema = z.object({
 
 export const PairRequestSchema = z.object({
 	protocolVersion: z.literal(SYNC_PROTOCOL_VERSION),
-	sessionId: z.string().min(1),
+	sessionId: z.string().min(1).optional(),
 	deviceId: z.string().min(1),
 	deviceName: z.string().min(1),
 	platform: SyncPlatformSchema,

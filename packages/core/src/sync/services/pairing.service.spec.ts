@@ -94,4 +94,33 @@ describe("PairingService", () => {
 		now += 15_000
 		expect(host.getActiveSession()).toBeNull()
 	})
+
+	it("pairs with PIN alone without requiring a sessionId", () => {
+		const host = new PairingService()
+		const client = new PairingService()
+
+		const session = host.startSession({
+			deviceId: "dev-a",
+			deviceName: "Desktop",
+			address: { host: "192.168.1.10", port: 47831 },
+		})
+
+		const { request, clientKeyPair } = client.createPairRequest({
+			deviceId: "dev-b",
+			deviceName: "Celular",
+			platform: "mobile",
+			pin: session.pin,
+		})
+
+		const result = host.handlePairRequest(request, {
+			deviceId: "dev-a",
+			deviceName: "Desktop",
+			platform: "desktop",
+			syncGroupId: null,
+			groupSecretB64: null,
+		})
+
+		const secret = client.completePairingFromResponse(result.response, clientKeyPair, session.pin)
+		expect(secret.syncGroupId).toBe(result.group.syncGroupId)
+	})
 })
