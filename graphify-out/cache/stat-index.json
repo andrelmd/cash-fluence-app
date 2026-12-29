@@ -1,12 +1,12 @@
 {
 	".github/workflows/publish.yml": {
-		"size": 10094,
-		"mtime_ns": 1798417469686882024,
-		"indexed_at_ns": 1798417675223378118,
+		"size": 10359,
+		"mtime_ns": 1798500360334449126,
+		"indexed_at_ns": 1798501626335577850,
 		"hashes": {
-			".github/workflows/publish.yml": "03ac172f6f96402933d8dd3f5d8de19cba292d3131250d25aa6cf1f21ccb7f68"
+			".github/workflows/publish.yml": "16ce83e45755cfc31aee807e04c762e20d539b0deedf251090ef774e94f7eae8"
 		},
-		"word_count": 726
+		"word_count": 755
 	},
 	".vscode/extensions.json": {
 		"size": 83,
@@ -229,16 +229,16 @@
 		"word_count": 40
 	},
 	"apps/desktop/index.html": {
-		"size": 376,
-		"mtime_ns": 1798417469687882050,
-		"indexed_at_ns": 1798417675229271163,
-		"hashes": { "apps/desktop/index.html": "6b6169f7712a758de381021c9a1963909e5dc1ddf210950a817c7afe04648628" },
+		"size": 372,
+		"mtime_ns": 1798501620393809704,
+		"indexed_at_ns": 1798501626339532968,
+		"hashes": { "apps/desktop/index.html": "42926a6d1b7cca05440a856f7257b317cd934e6e20372388f357f73a13dccd97" },
 		"word_count": 33
 	},
 	"apps/desktop/package.json": {
 		"size": 2138,
-		"mtime_ns": 1798417469687882050,
-		"indexed_at_ns": 1798417675229475470,
+		"mtime_ns": 1798501620346527625,
+		"indexed_at_ns": 1798501626339756242,
 		"hashes": { "apps/desktop/package.json": "49c434e0c5a369f7421d746776267cf997ce4203ef17214a368c42a6d8e4bf87" },
 		"word_count": 146
 	},
@@ -262,8 +262,8 @@
 	},
 	"apps/desktop/src-tauri/Cargo.toml": {
 		"size": 1134,
-		"mtime_ns": 1798417469688405483,
-		"indexed_at_ns": 1798417675230279767,
+		"mtime_ns": 1798501620346527625,
+		"indexed_at_ns": 1798501626340472822,
 		"hashes": {
 			"apps/desktop/src-tauri/Cargo.toml": "e5f8b838e5078a35353ce6a2852ffd1c5c8b19685c5039169415f736ed173d3c"
 		},
@@ -307,8 +307,8 @@
 	},
 	"apps/desktop/src-tauri/src/lib.rs": {
 		"size": 2670,
-		"mtime_ns": 1798417469690044955,
-		"indexed_at_ns": 1798417675233003696,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626342527482,
 		"hashes": {
 			"apps/desktop/src-tauri/src/lib.rs": "26e569ce95e1dc023387941bdbe90667d8da195c98728a9ca6dab5752342004f"
 		},
@@ -434,8 +434,8 @@
 	},
 	"packages/core/package.json": {
 		"size": 643,
-		"mtime_ns": 1798417469716882813,
-		"indexed_at_ns": 1798417675302963738,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626380158916,
 		"hashes": { "packages/core/package.json": "c8c67f7b88affc119fca1ec35f29ffd88fbbaa659a9e6ab79a6643f9e95b959b" },
 		"word_count": 58
 	},
@@ -450,8 +450,8 @@
 	},
 	"packages/core/src/categories/entities/category.model.ts": {
 		"size": 380,
-		"mtime_ns": 1798417469718087578,
-		"indexed_at_ns": 1798417675305369995,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626381853593,
 		"hashes": {
 			"packages/core/src/categories/entities/category.model.ts": "45ef92e279263077a2518592d51642d4f0526c8ac8fd4613f9e53139f2c517f7"
 		},
@@ -531,8 +531,8 @@
 	},
 	"packages/core/src/database/constants/tables.constants.ts": {
 		"size": 259,
-		"mtime_ns": 1798417469718531962,
-		"indexed_at_ns": 1798417675307878356,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626383199347,
 		"hashes": {
 			"packages/core/src/database/constants/tables.constants.ts": "7aeece5efc73c123e5d60f84323286cf5df0f1171e429b921697b477223437a6"
 		},
@@ -621,8 +621,8 @@
 	},
 	"packages/core/src/database/interfaces/database-service.interface.ts": {
 		"size": 124,
-		"mtime_ns": 1798417469718940367,
-		"indexed_at_ns": 1798417675310903307,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626384654089,
 		"hashes": {
 			"packages/core/src/database/interfaces/database-service.interface.ts": "3847340fdd68bf1a64acaaee388748e05bb2ba5d79244f236c353208e08dfbcb"
 		},
@@ -792,8 +792,8 @@
 	},
 	"packages/core/src/database/services/database.service.ts": {
 		"size": 1991,
-		"mtime_ns": 1798417469719865723,
-		"indexed_at_ns": 1798417675316596342,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626387985953,
 		"hashes": {
 			"packages/core/src/database/services/database.service.ts": "1bb7f192c500482ef7fbe8015fa0578df802882c56c30fc144d83fda8ff7eb07"
 		},
@@ -1026,8 +1026,8 @@
 	},
 	"packages/core/src/index.ts": {
 		"size": 6080,
-		"mtime_ns": 1798417469721167504,
-		"indexed_at_ns": 1798417675323548838,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626391474546,
 		"hashes": { "packages/core/src/index.ts": "3c69ecd44a7bcf0dcdaef5ffa72282651f197b876e67af97e1fbc159f67ab2b3" },
 		"word_count": 467
 	},
@@ -1168,8 +1168,8 @@
 	},
 	"packages/core/src/logger/services/logger.service.ts": {
 		"size": 734,
-		"mtime_ns": 1798417469721942424,
-		"indexed_at_ns": 1798417675327751324,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626394075924,
 		"hashes": {
 			"packages/core/src/logger/services/logger.service.ts": "10e9cc07b0ec781037a114c0ed6f6a4520240c88d413f24d5db99c2bd4708557"
 		},
@@ -1186,8 +1186,8 @@
 	},
 	"packages/core/src/plannings/entities/planning.model.ts": {
 		"size": 374,
-		"mtime_ns": 1798417469722066791,
-		"indexed_at_ns": 1798417675328302760,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626394531408,
 		"hashes": {
 			"packages/core/src/plannings/entities/planning.model.ts": "81a4cf21a4c5ecfa807d60d5d891cb9e9f1e3046e55230dbb2046c18908cb68b"
 		},
@@ -1429,8 +1429,8 @@
 	},
 	"packages/core/src/react/index.ts": {
 		"size": 1196,
-		"mtime_ns": 1798417469723362610,
-		"indexed_at_ns": 1798417675335395552,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626398257040,
 		"hashes": {
 			"packages/core/src/react/index.ts": "22c5788742c4138a4e84f85400fdae0db258a1b9303ba18eff15ec180e87612e"
 		},
@@ -1456,8 +1456,8 @@
 	},
 	"packages/core/src/recurrences/entities/recurrence-repository.ts": {
 		"size": 4326,
-		"mtime_ns": 1798417645871521469,
-		"indexed_at_ns": 1798417675336490621,
+		"mtime_ns": 1798418723777007721,
+		"indexed_at_ns": 1798501626399148042,
 		"hashes": {
 			"packages/core/src/recurrences/entities/recurrence-repository.ts": "bbbc777806a7c73a832bd728effe2c5d867b44aef8ade3824e9ea995ce44a341"
 		},
@@ -1465,8 +1465,8 @@
 	},
 	"packages/core/src/recurrences/entities/recurrence.model.ts": {
 		"size": 1053,
-		"mtime_ns": 1798417469723657710,
-		"indexed_at_ns": 1798417675336767236,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626399431410,
 		"hashes": {
 			"packages/core/src/recurrences/entities/recurrence.model.ts": "a02a7df37170483950ced2e50050c8ec65bd6c9d8ed17fd97fbd7f38dc599f5f"
 		},
@@ -1501,8 +1501,8 @@
 	},
 	"packages/core/src/recurrences/services/recurrence-processor.service.ts": {
 		"size": 2206,
-		"mtime_ns": 1798417469723865244,
-		"indexed_at_ns": 1798417675337883594,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626400110579,
 		"hashes": {
 			"packages/core/src/recurrences/services/recurrence-processor.service.ts": "562fb5e119d31ca366433a6310ceb4e12bdab194335f4ca79fa84ce156d92911"
 		},
@@ -1572,18 +1572,18 @@
 		"word_count": 7
 	},
 	"packages/core/src/transactions/entities/transaction-repository.ts": {
-		"size": 4635,
-		"mtime_ns": 1798417645878521653,
-		"indexed_at_ns": 1798417675340449314,
+		"size": 4643,
+		"mtime_ns": 1798418723777164479,
+		"indexed_at_ns": 1798501626401600577,
 		"hashes": {
-			"packages/core/src/transactions/entities/transaction-repository.ts": "f57bb19f283a5fbaa330fa147b674c3cf3647d7262f22ba3ea9fcffcf73423eb"
+			"packages/core/src/transactions/entities/transaction-repository.ts": "47c0621cd7ae80384c1226da23a0e894a2a6eb14358f039bd68bcf7953b661a2"
 		},
-		"word_count": 384
+		"word_count": 386
 	},
 	"packages/core/src/transactions/entities/transaction.model.ts": {
 		"size": 1495,
-		"mtime_ns": 1798417469724303596,
-		"indexed_at_ns": 1798417675340735567,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626401864929,
 		"hashes": {
 			"packages/core/src/transactions/entities/transaction.model.ts": "fe448e3ee2292e2a596c4b363464a385291459c55a6bb1d6ac173d8c24b56767"
 		},
@@ -1731,8 +1731,8 @@
 	},
 	"apps/desktop/src/App.tsx": {
 		"size": 1258,
-		"mtime_ns": 1798417469690202544,
-		"indexed_at_ns": 1798417675236168113,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626344155553,
 		"hashes": { "apps/desktop/src/App.tsx": "09584d071336bb7f6a9137173bfa1e8615d6e77e50b2268fcf213433804778dd" },
 		"word_count": 104
 	},
@@ -1818,22 +1818,22 @@
 		"word_count": 94
 	},
 	"apps/desktop/src/components/ui/app-sidebar.component.spec.tsx": {
-		"size": 1943,
-		"mtime_ns": 1798417469691045033,
-		"indexed_at_ns": 1798417675239191841,
+		"size": 2330,
+		"mtime_ns": 1798501620397809813,
+		"indexed_at_ns": 1798501626345732456,
 		"hashes": {
-			"apps/desktop/src/components/ui/app-sidebar.component.spec.tsx": "414efa79fb08929c74557f14bee71828118f6db3107b17ec0552fddb6c663c39"
+			"apps/desktop/src/components/ui/app-sidebar.component.spec.tsx": "adc72494d9aab7986de50c8942e0a1e4451fa2e0892334ae3001fdde8e32770d"
 		},
-		"word_count": 172
+		"word_count": 208
 	},
 	"apps/desktop/src/components/ui/app-sidebar.component.tsx": {
-		"size": 1348,
-		"mtime_ns": 1798417469691171203,
-		"indexed_at_ns": 1798417675239448899,
+		"size": 1675,
+		"mtime_ns": 1798501620397809813,
+		"indexed_at_ns": 1798501626346043136,
 		"hashes": {
-			"apps/desktop/src/components/ui/app-sidebar.component.tsx": "99faa659f92dbd0bc9bc9a973333a4c626e03241ca8ae187c9f079946d9516c3"
+			"apps/desktop/src/components/ui/app-sidebar.component.tsx": "bc4158e8d1a1841916bb6e792146ee17970ba56a35d448cad334f16d92664426"
 		},
-		"word_count": 107
+		"word_count": 131
 	},
 	"apps/desktop/src/components/ui/badge.component.tsx": {
 		"size": 1526,
@@ -2454,8 +2454,8 @@
 	},
 	"apps/desktop/src/recurrences/components/recurrence-form.component.tsx": {
 		"size": 5869,
-		"mtime_ns": 1798417469694556538,
-		"indexed_at_ns": 1798417675258487253,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626355306500,
 		"hashes": {
 			"apps/desktop/src/recurrences/components/recurrence-form.component.tsx": "0c2411941d7c81edfa59491b9aae80385115b14ca995b9539ac8c6acc1ff6db1"
 		},
@@ -2544,8 +2544,8 @@
 	},
 	"apps/desktop/src/settings/pages/settings.page.tsx": {
 		"size": 373,
-		"mtime_ns": 1798417469694877226,
-		"indexed_at_ns": 1798417675261313207,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626356873755,
 		"hashes": {
 			"apps/desktop/src/settings/pages/settings.page.tsx": "69d00fe66691c0b047941dda5d42ef93af79ed26d7e86ceac196511bbb35c0f4"
 		},
@@ -2598,8 +2598,8 @@
 	},
 	"apps/desktop/src/transactions/components/transaction-card.component.tsx": {
 		"size": 6856,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675262993987,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626357845279,
 		"hashes": {
 			"apps/desktop/src/transactions/components/transaction-card.component.tsx": "8ea5f3c9303d1d3d9d8a157e4ffacaf741549bf208605520d96f7cde95ba3027"
 		},
@@ -2616,8 +2616,8 @@
 	},
 	"apps/desktop/src/transactions/components/transaction-form.component.tsx": {
 		"size": 8066,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675263608994,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626358312757,
 		"hashes": {
 			"apps/desktop/src/transactions/components/transaction-form.component.tsx": "bfdb9c597fc553d07bf9808f81fc3a01877d04be3d5367dc37605aec512bcd70"
 		},
@@ -2625,8 +2625,8 @@
 	},
 	"apps/desktop/src/transactions/pages/transactions.page.tsx": {
 		"size": 3442,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675263931426,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626358640950,
 		"hashes": {
 			"apps/desktop/src/transactions/pages/transactions.page.tsx": "884e76ffbb71d7c336c062054cb95eba3845df74296de1f880ed9ec0f393ea86"
 		},
@@ -2661,8 +2661,8 @@
 	},
 	"packages/core/src/backup/schemas/backup-payload.schema.ts": {
 		"size": 6252,
-		"mtime_ns": 1798417469717811945,
-		"indexed_at_ns": 1798417675303757715,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626380567692,
 		"hashes": {
 			"packages/core/src/backup/schemas/backup-payload.schema.ts": "8a7563167692376545250f751305f426e8bed3f0d3a0be82c6a7e6679e3d609f"
 		},
@@ -2670,8 +2670,8 @@
 	},
 	"packages/core/src/backup/services/backup.service.spec.ts": {
 		"size": 40759,
-		"mtime_ns": 1798417469717811945,
-		"indexed_at_ns": 1798417675304180037,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626380880706,
 		"hashes": {
 			"packages/core/src/backup/services/backup.service.spec.ts": "0949fdf8c7810a91404c3da6d235385408c57a70ba010f22fa964f51cd6b1ecf"
 		},
@@ -2679,8 +2679,8 @@
 	},
 	"packages/core/src/backup/services/backup.service.ts": {
 		"size": 9906,
-		"mtime_ns": 1798417469717966378,
-		"indexed_at_ns": 1798417675304782911,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626381403999,
 		"hashes": {
 			"packages/core/src/backup/services/backup.service.ts": "63a9434405d9f917bc894e2baf49c50202d03ffdfbf0c7d954cc38c526618c60"
 		},
@@ -2688,8 +2688,8 @@
 	},
 	"packages/core/src/database/migrations/migrations.generated.ts": {
 		"size": 4547,
-		"mtime_ns": 1798417469718940367,
-		"indexed_at_ns": 1798417675314951260,
+		"mtime_ns": 1798501620356808697,
+		"indexed_at_ns": 1798501626386817275,
 		"hashes": {
 			"packages/core/src/database/migrations/migrations.generated.ts": "64a1feac067b1355580305e454edf616e1e9aa9c2bca8fa6f4a4a9ac3170165b"
 		},
@@ -2697,8 +2697,8 @@
 	},
 	"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": {
 		"size": 11692,
-		"mtime_ns": 1798417469719670513,
-		"indexed_at_ns": 1798417675315231652,
+		"mtime_ns": 1798501620357808725,
+		"indexed_at_ns": 1798501626387100743,
 		"hashes": {
 			"packages/core/src/database/migrations/sql-migration-runner.helper.spec.ts": "8828d6fc62f324c1d2cfaa244d3d18fb3182fa1fa1a061c9fd845f06fe3299d4"
 		},
@@ -2722,15 +2722,15 @@
 	},
 	"apps/mobile/app.config.ts": {
 		"size": 1226,
-		"mtime_ns": 1798417469695418303,
-		"indexed_at_ns": 1798417675265545299,
-		"hashes": { "apps/mobile/app.config.ts": "2cb04ec0d8c808a676537a43af2753f4b8c0dcbc29838149baa9c9f7f5b72f0e" },
+		"mtime_ns": 1798501620397809813,
+		"indexed_at_ns": 1798501626359601653,
+		"hashes": { "apps/mobile/app.config.ts": "99231556b5ec83a85156f2b9e1280654c7ca453495a7d1077989bb41df138920" },
 		"word_count": 124
 	},
 	"apps/mobile/app/_layout.tsx": {
 		"size": 2369,
-		"mtime_ns": 1798417469695996761,
-		"indexed_at_ns": 1798417675267297475,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626360577776,
 		"hashes": { "apps/mobile/app/_layout.tsx": "4b2ed2a17c5fa2ac9e77b665150e3e5ba5fefe63c70c778172c6b748a756d092" },
 		"word_count": 209
 	},
@@ -2773,8 +2773,8 @@
 	},
 	"apps/mobile/package.json": {
 		"size": 1688,
-		"mtime_ns": 1798417469696384267,
-		"indexed_at_ns": 1798417675269245031,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626362005526,
 		"hashes": { "apps/mobile/package.json": "edbd8b22c7a3fdabf836b7b441b1d3fe4d17e32c81e0f83b1de0040c9e876b7a" },
 		"word_count": 118
 	},
@@ -2805,8 +2805,8 @@
 	},
 	"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": {
 		"size": 21527,
-		"mtime_ns": 1798417469699441980,
-		"indexed_at_ns": 1798417675283699645,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626369557041,
 		"hashes": {
 			"apps/mobile/src/database/adapters/expo-sqlite.adapter.spec.ts": "aebbe9fc1189ab0b77d5f13e4ce5819baa1214cb442a6977d943bd2f3400c511"
 		},
@@ -2814,8 +2814,8 @@
 	},
 	"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": {
 		"size": 8039,
-		"mtime_ns": 1798417469699534856,
-		"indexed_at_ns": 1798417675284106898,
+		"mtime_ns": 1798501620346808426,
+		"indexed_at_ns": 1798501626369987568,
 		"hashes": {
 			"apps/mobile/src/database/adapters/expo-sqlite.adapter.ts": "fcc2ac2b38e8d69394789120cdc1a5f8762880925d940efe8255c2195d9c21f9"
 		},
@@ -2858,13 +2858,13 @@
 		"word_count": 47
 	},
 	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": {
-		"size": 4994,
-		"mtime_ns": 1798417469700277967,
-		"indexed_at_ns": 1798417675289252655,
+		"size": 5086,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798501626372641766,
 		"hashes": {
-			"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": "72e638276bdce93f5105f1bf153ae836309eb83c1f27f12f08e1f4cf10bca6f9"
+			"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.spec.tsx": "d27474925d8d35e4fe64959fb67428e2e96f92932a883d7bef6e3aed9985b6ba"
 		},
-		"word_count": 419
+		"word_count": 435
 	},
 	"apps/mobile/src/recurrences/components/recurrence-lifecycle.component.tsx": {
 		"size": 1791,
@@ -3029,13 +3029,13 @@
 		"word_count": 94
 	},
 	"apps/mobile/src/components/layouts/app-header.component.spec.tsx": {
-		"size": 2087,
-		"mtime_ns": 1798417469697449168,
-		"indexed_at_ns": 1798417675272766545,
+		"size": 2113,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798501626363798310,
 		"hashes": {
-			"apps/mobile/src/components/layouts/app-header.component.spec.tsx": "91919901c7c2e0ded0c83f87b1c88829f782c5fdebc878aeae279fb060638f73"
+			"apps/mobile/src/components/layouts/app-header.component.spec.tsx": "c36deb15618ff7e4870d6b6c3418616f2ec1bd5264a3d79a9817d9031e2348f8"
 		},
-		"word_count": 207
+		"word_count": 212
 	},
 	"apps/mobile/src/components/layouts/app-header.component.tsx": {
 		"size": 1189,
@@ -3128,13 +3128,13 @@
 		"word_count": 137
 	},
 	"apps/mobile/src/components/ui/date-filter.component.spec.tsx": {
-		"size": 3382,
-		"mtime_ns": 1798417469697745580,
-		"indexed_at_ns": 1798417675275937203,
+		"size": 3408,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798501626365390973,
 		"hashes": {
-			"apps/mobile/src/components/ui/date-filter.component.spec.tsx": "f4486a303a30b0130e570111e4a7cb6a3efd901444afd6fc66940f31db988fcd"
+			"apps/mobile/src/components/ui/date-filter.component.spec.tsx": "1c989d648c68aa1906627d89ea60cde5ceadeb4df66ea7ace0c939efef6977af"
 		},
-		"word_count": 278
+		"word_count": 283
 	},
 	"apps/mobile/src/components/ui/date-filter.component.tsx": {
 		"size": 2597,
@@ -3326,13 +3326,13 @@
 		"word_count": 214
 	},
 	"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": {
-		"size": 4821,
-		"mtime_ns": 1798417469698785043,
-		"indexed_at_ns": 1798417675281948903,
+		"size": 4851,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798501626368366802,
 		"hashes": {
-			"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": "6c2f25014d3aa170e261770bc5ca63b63a4046f9492e422b94649b42d93ff6e3"
+			"apps/mobile/src/dashboard/components/pending-transactions-list.component.spec.tsx": "6c46a09ae61f4081535590e515d6d8df35ed88b1d8dc62d48f1ee4e8787826aa"
 		},
-		"word_count": 422
+		"word_count": 427
 	},
 	"apps/mobile/src/dashboard/components/pending-transactions-list.component.tsx": {
 		"size": 6994,
@@ -3362,13 +3362,13 @@
 		"word_count": 358
 	},
 	"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": {
-		"size": 3207,
-		"mtime_ns": 1798417469699229938,
-		"indexed_at_ns": 1798417675283121378,
+		"size": 3237,
+		"mtime_ns": 1798418723763224401,
+		"indexed_at_ns": 1798501626369100915,
 		"hashes": {
-			"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": "00997e6e1c1b203e18b4fedf15675c07d0faf179fb7d387d7e48aa15287d4475"
+			"apps/mobile/src/dashboard/pages/dashboard.page.spec.tsx": "3be2c20ccb6d9acc9149e3ff6f8ba65c055a08a87d0bbbada038a5a0e537d476"
 		},
-		"word_count": 288
+		"word_count": 293
 	},
 	"apps/mobile/src/dashboard/pages/dashboard.page.tsx": {
 		"size": 1556,
@@ -3480,8 +3480,8 @@
 	},
 	"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": {
 		"size": 10201,
-		"mtime_ns": 1798417469700277967,
-		"indexed_at_ns": 1798417675288938409,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626372314806,
 		"hashes": {
 			"apps/mobile/src/recurrences/components/recurrence-form-modal.component.tsx": "dc76fd06a82c4eb10418553964ea98a3cdce286106a4d0d703f160beb5c53695"
 		},
@@ -3516,8 +3516,8 @@
 	},
 	"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": {
 		"size": 2084,
-		"mtime_ns": 1798417469700662947,
-		"indexed_at_ns": 1798417675290801254,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626373535523,
 		"hashes": {
 			"apps/mobile/src/recurrences/schemas/recurrence-form.schema.ts": "643f04893d2cfa1fa2e6f71be5e23bcd92d481a74c6b41311af6c0c992546ae8"
 		},
@@ -3588,8 +3588,8 @@
 	},
 	"apps/mobile/src/settings/pages/settings.page.tsx": {
 		"size": 535,
-		"mtime_ns": 1798417469701099676,
-		"indexed_at_ns": 1798417675293588574,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626374885656,
 		"hashes": {
 			"apps/mobile/src/settings/pages/settings.page.tsx": "531edb6ec496e5e304c0a2440af85df1c7563a899e891a24ec4eaa7c97485406"
 		},
@@ -3678,8 +3678,8 @@
 	},
 	"apps/mobile/src/transactions/components/transaction-card.component.tsx": {
 		"size": 7550,
-		"mtime_ns": 1798417469701706177,
-		"indexed_at_ns": 1798417675297357247,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626376769632,
 		"hashes": {
 			"apps/mobile/src/transactions/components/transaction-card.component.tsx": "36262c94ba0f588a8f39b9d31ac82b66ebb0f70b6ef1d4d6f43b68ae7736c4cd"
 		},
@@ -3714,8 +3714,8 @@
 	},
 	"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": {
 		"size": 12258,
-		"mtime_ns": 1798417469701706177,
-		"indexed_at_ns": 1798417675298779386,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626377509737,
 		"hashes": {
 			"apps/mobile/src/transactions/components/transaction-form-modal.component.tsx": "d08cc03caf6d38c3d986696ec48e60ace97923d616c03cb35f472e0cc4935391"
 		},
@@ -3732,8 +3732,8 @@
 	},
 	"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": {
 		"size": 1335,
-		"mtime_ns": 1798417469702088273,
-		"indexed_at_ns": 1798417675299412317,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626378023242,
 		"hashes": {
 			"apps/mobile/src/transactions/helpers/filter-transactions.helper.ts": "0c5880c6f31b5f6a99936932cb6d67dbe129c8b1c38c6f4501532ac54cee2be7"
 		},
@@ -3750,8 +3750,8 @@
 	},
 	"apps/mobile/src/transactions/pages/transactions.page.tsx": {
 		"size": 5992,
-		"mtime_ns": 1798417469702226355,
-		"indexed_at_ns": 1798417675299956140,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626378427800,
 		"hashes": {
 			"apps/mobile/src/transactions/pages/transactions.page.tsx": "6f9d9dfcff2fd6cc70f4422d557e0e2107030817dbc593908adc633bbf610899"
 		},
@@ -3768,8 +3768,8 @@
 	},
 	"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": {
 		"size": 3157,
-		"mtime_ns": 1798417469702362193,
-		"indexed_at_ns": 1798417675300520681,
+		"mtime_ns": 1798501620347808453,
+		"indexed_at_ns": 1798501626378895507,
 		"hashes": {
 			"apps/mobile/src/transactions/schemas/transaction-form.schema.ts": "a10816364d55e6b35889675177c652f09ee9b0abc1e83da8a1976662d649434b"
 		},
@@ -3777,9 +3777,9 @@
 	},
 	".github/workflows/ci.yml": {
 		"size": 2323,
-		"mtime_ns": 1798417469686882024,
-		"indexed_at_ns": 1798417675223041759,
-		"hashes": { ".github/workflows/ci.yml": "4c3b4e57c976a7906bcc09a4860c4ecbac215755294ae73d781000624264149c" },
+		"mtime_ns": 1798418723762939410,
+		"indexed_at_ns": 1798501626335268653,
+		"hashes": { ".github/workflows/ci.yml": "0ba4a308357e4e9e389bcdd9a53f89d027f4c0532a3527cc7cf9275640fdc461" },
 		"word_count": 197
 	},
 	".github/workflows/verify-published-release.yml": {
@@ -3859,8 +3859,8 @@
 	},
 	"packages/core/src/recurrences/entities/recurrence-repository.spec.ts": {
 		"size": 3093,
-		"mtime_ns": 1798417589811044925,
-		"indexed_at_ns": 1798417675336213925,
+		"mtime_ns": 1798418723776930485,
+		"indexed_at_ns": 1798501626398865766,
 		"hashes": {
 			"packages/core/src/recurrences/entities/recurrence-repository.spec.ts": "c171ea5b2bee18946b349c3b8ce4d5f1b1e82b6a93f4b5c1d1535c10eb474ad9"
 		},
@@ -3868,11 +3868,18 @@
 	},
 	"packages/core/src/transactions/entities/transaction-repository.spec.ts": {
 		"size": 3005,
-		"mtime_ns": 1798417589816045056,
-		"indexed_at_ns": 1798417675340157350,
+		"mtime_ns": 1798418723777080349,
+		"indexed_at_ns": 1798501626401303644,
 		"hashes": {
 			"packages/core/src/transactions/entities/transaction-repository.spec.ts": "83d582b4c146a94d887b36e0b7449f0ff857dfd341c82f7765a82e824c88d143"
 		},
 		"word_count": 273
+	},
+	"apps/mobile/expo-env.d.ts": {
+		"size": 110,
+		"mtime_ns": 1798501304575005790,
+		"indexed_at_ns": 1798501626361213844,
+		"hashes": { "apps/mobile/expo-env.d.ts": "87a7418be244443b16d84d1678aeb89a753ddfa2612da9c9d78354d4e32e4cf8" },
+		"word_count": 19
 	}
 }

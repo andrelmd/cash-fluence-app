@@ -17,6 +17,18 @@ describe("AppSidebar", () => {
 		document.cookie = "sidebar_state=; path=/; max-age=0"
 	})
 
+	it("renders the Cash Fluence logo and brand name in the header", () => {
+		render(
+			<SidebarProvider>
+				<AppSidebar onSelect={vi.fn()} selectedPage={AppPage.DASHBOARD} />
+			</SidebarProvider>
+		)
+
+		const logo = screen.getByRole("img", { name: "Cash Fluence" })
+		expect(logo).toHaveAttribute("src", "/logo.png")
+		expect(screen.getByText("Cash Fluence")).toBeInTheDocument()
+	})
+
 	it("keeps the sidebar expanded when selecting a page on desktop", async () => {
 		const user = userEvent.setup()
 		const onSelect = vi.fn()
