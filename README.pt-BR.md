@@ -148,14 +148,14 @@ Contribuições, relatos de bugs e sugestões de funcionalidades são bem-vindos
 1. Abra uma issue para discutir mudanças maiores antes de começar.
 2. Crie uma branch a partir da `main` usando prefixos de Conventional Commits (por exemplo `feat/...`, `fix/...`, `docs/...` ou `refactor/...`).
 3. Mantenha os commits semânticos e focados (`commitlint` + `lint-staged` rodam pelos hooks do Husky) e abra um pull request.
-4. Não faça commits diretamente em `main` ou `release`.
+4. Não faça commits diretamente em `main`.
 
 ### Fluxo de Release Unificado
 
-O push para a branch `release` dispara o workflow `.github/workflows/publish.yml`, que executa validações de preflight, gera os instaladores Desktop para Linux e Windows (`latest.json` + `.sig`) e o APK Android assinado (`cash-fluence-android-vX.Y.Z.apk`), e verifica se todos os artefatos estão anexados ao draft de release unificado `cash-fluence-vX.Y.Z`.
+O push de uma tag `cash-fluence-vX.Y.Z` apontando para um commit na `main` dispara o workflow `.github/workflows/publish.yml`, que executa validações de preflight (incluindo verificar se a tag está na `main` e corresponde ao `package.json`), gera os instaladores Desktop para Linux e Windows (`latest.json` + `.sig`) e o APK Android assinado (`cash-fluence-android-vX.Y.Z.apk`), e verifica se todos os artefatos estão anexados ao draft de release unificado `cash-fluence-vX.Y.Z`.
 
 - Use `npm run bump:version -- <X.Y.Z>` para atualizar juntos `package.json` raiz, `packages/core/package.json`, `apps/desktop/package.json`, `apps/mobile/package.json`, `package-lock.json`, `apps/desktop/src-tauri/Cargo.toml`, `apps/desktop/src-tauri/Cargo.lock` e `apps/desktop/src-tauri/tauri.conf.json`.
-- O hook `.husky/pre-push` executa `npm run check:release` (além de verificar árvore limpa e paridade de tag) antes de permitir pushes para `release`, `main` ou tags `cash-fluence-v*`, evitando releases incompletos ou dessincronizados.
+- O hook `.husky/pre-push` executa `npm run check:release` (além de verificar árvore limpa, paridade de tag e se o commit da tag está na `main`) antes de permitir pushes para `main` ou tags `cash-fluence-v*`, evitando releases incompletos ou dessincronizados.
 
 ## 🤖 Declaração de uso de IA
 

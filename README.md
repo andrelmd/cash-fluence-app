@@ -148,14 +148,14 @@ Contributions, bug reports and feature suggestions are welcome!
 1. Open an issue to discuss larger changes before starting.
 2. Create a branch from `main` using Conventional Commit prefixes (for example `feat/...`, `fix/...`, `docs/...` or `refactor/...`).
 3. Keep commits semantic and scoped (`commitlint` + `lint-staged` run via Husky hooks) and open a pull request.
-4. Do not commit directly to `main` or `release`.
+4. Do not commit directly to `main`.
 
 ### Unified Release Workflow
 
-Pushing to the `release` branch triggers `.github/workflows/publish.yml`, which runs preflight readiness checks, builds Linux/Windows Desktop installers (`latest.json` + `.sig`) and a signed Android APK (`cash-fluence-android-vX.Y.Z.apk`), and verifies that every asset is attached to the unified `cash-fluence-vX.Y.Z` draft release.
+Pushing a `cash-fluence-vX.Y.Z` tag pointing to a commit on `main` triggers `.github/workflows/publish.yml`, which runs preflight readiness checks (including verifying that the tag is on `main` and matches `package.json`), builds Linux/Windows Desktop installers (`latest.json` + `.sig`) and a signed Android APK (`cash-fluence-android-vX.Y.Z.apk`), and verifies that every asset is attached to the unified `cash-fluence-vX.Y.Z` draft release.
 
 - Use `npm run bump:version -- <X.Y.Z>` to update root `package.json`, `packages/core/package.json`, `apps/desktop/package.json`, `apps/mobile/package.json`, `package-lock.json`, `apps/desktop/src-tauri/Cargo.toml`, `apps/desktop/src-tauri/Cargo.lock`, and `apps/desktop/src-tauri/tauri.conf.json` together.
-- `.husky/pre-push` runs `npm run check:release` (plus clean-tree and tag parity checks) before pushing to `release`, `main`, or `cash-fluence-v*` tags to prevent incomplete or mismatched releases.
+- `.husky/pre-push` runs `npm run check:release` (plus clean-tree, tag parity, and `main` ancestry checks) before pushing to `main` or `cash-fluence-v*` tags to prevent incomplete or mismatched releases.
 
 ## 🤖 AI Usage Statement
 

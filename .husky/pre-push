@@ -13,7 +13,7 @@ while IFS=' ' read -r local_ref local_sha remote_ref remote_sha || [ -n "$local_
 	fi
 
 	case "$remote_ref" in
-		refs/heads/release|refs/heads/main|refs/tags/cash-fluence-v*)
+		refs/heads/main|refs/tags/cash-fluence-v*)
 			;;
 		*)
 			continue
@@ -40,6 +40,17 @@ while IFS=' ' read -r local_ref local_sha remote_ref remote_sha || [ -n "$local_
 			pkg_version="$(node --input-type=module -e 'import { readFileSync } from "node:fs"; const pkg = JSON.parse(readFileSync("package.json", "utf8")); process.stdout.write(String(pkg.version ?? ""));' </dev/null)"
 			if [ -z "$tag_version" ] || [ "$tag_version" != "$pkg_version" ]; then
 				echo "Push to $remote_ref blocked: tag version ($tag_version) does not match package.json version ($pkg_version)." >&2
+				exit 1
+			fi
+
+			main_ref=""
+			if git rev-parse --verify --quiet refs/heads/main >/dev/null 2>&1; then
+				main_ref="refs/heads/main"
+			elif git rev-parse --verify --quiet refs/remotes/origin/main >/dev/null 2>&1; then
+				main_ref="refs/remotes/origin/main"
+			fi
+			if [ -n "$main_ref" ] && ! git merge-base --is-ancestor "${local_sha}^{commit}" "$main_ref" </dev/null; then
+				echo "Push to $remote_ref blocked: tag commit is not on main." >&2
 				exit 1
 			fi
 			;;
