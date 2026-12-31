@@ -1,5 +1,7 @@
 # Graph Report - cash-fluence-app (2026-12-28)
 
+# Graph Report - cash-fluence-app (2026-12-28)
+
 ## Corpus Check
 
 - 480 files · ~151,864 words
@@ -15,6 +17,7 @@
 ## Graph Freshness
 
 - Built from commit: `d5a3f7da`
+- Built from commit: `d5a3f7da`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,7 +25,7 @@
 
 - Transaction
 - formatCurrency
-- transaction-form.component.tsx
+- planning-form.component.tsx
 - dependencies
 - lan-sync-transport.interface.ts
 - env
@@ -52,7 +55,7 @@
 - sql_transaction.rs
 - pending-transactions-table.component.tsx
 - vite.config.ts
-- react-native
+- navigation-and-fab.spec.tsx
 - scripts
 - Planning
 - sync-engine.service.ts
@@ -73,7 +76,7 @@
 - Audit Workflow
 - getErrorMessage
 - src/index.ts
-- dropdown-menu.component.tsx
+- app-layout.component.tsx
 - metro.config.js
 - QueryBuilder
 - sync-coordinator.service.ts
@@ -90,9 +93,10 @@
 - Visuals
 - interface
 - Korean, Japanese and Chinese
-- ref_vitest
+- mobile/src/dashboard/pages/dashboard.page.spec.tsx
 - sync-migrations.mjs
 - scripts
+- transaction-form.component.tsx
 - database-settings-service-impl.ts
 - sync-coordinator.service.spec.ts
 - dependencies
@@ -103,7 +107,7 @@
 - ref_react
 - Category
 - @radix-ui/react-dropdown-menu
-- SidebarContextProps
+- packages_core_src_index_transactiontype
 - @testing-library/react-native
 - database.rs
 - packages_core_src_index_transactiontype
@@ -128,8 +132,8 @@
 - desktop/src-tauri/tauri.conf.json
 - Color
 - devDependencies
-- app/\_layout.tsx
-- DatabaseSettingsService
+- react/index.ts
+- daily-series-calculation.helper.ts
 - desktop/components.json
 - SyncPlatform
 - MobileBackupService
@@ -140,9 +144,9 @@
 - cmdk
 - HlcClock
 - scripts
-- .createExecutor
+- desktop/src/dashboard/pages/dashboard.page.spec.tsx
 - desktop/src-tauri/capabilities/default.json
-- tailwindcss@^4.1.17
+- mobile/src/database/components/database-gate.component.spec.tsx
 - App.tsx
 - desktop/src/dashboard/components/balance-chart.component.tsx
 - @tauri-apps/plugin-process
@@ -206,8 +210,8 @@
 
 ## Import Cycles
 
-- 2-file cycle: `packages/core/src/backup/services/backup.service.ts -> packages/core/src/services/core-services.interface.ts -> packages/core/src/backup/services/backup.service.ts`
 - 2-file cycle: `packages/core/src/recurrences/services/recurrence-processor.service.ts -> packages/core/src/services/core-services.interface.ts -> packages/core/src/recurrences/services/recurrence-processor.service.ts`
+- 2-file cycle: `packages/core/src/backup/services/backup.service.ts -> packages/core/src/services/core-services.interface.ts -> packages/core/src/backup/services/backup.service.ts`
 
 ## Communities (168 total, 48 thin omitted)
 
@@ -221,7 +225,7 @@ Nodes (17): TransactionFormProps, TransactionModalContextValue, StatefulServices
 Cohesion: 0.14
 Nodes (34): SettingsScreen(), BadgeVariant, Card(), CardContent(), CardDescription(), CardFooter(), CardHeader(), CardProps (+26 more)
 
-### Community 2 - "transaction-form.component.tsx"
+### Community 2 - "planning-form.component.tsx"
 
 Cohesion: 0.06
 Nodes (53): Collapsible(), CollapsibleContent(), ColorButton(), colorButtonVariants, colorHover, ControlledColorSelect(), ControlledColorSelectProps, ControlledSelect() (+45 more)
@@ -319,6 +323,7 @@ Nodes (42): CategoryCard, getDeleteErrorMessage(), getProgressTone(), mockDelete
 ### Community 21 - "balance-chart.helper.ts"
 
 Cohesion: 0.21
+Cohesion: 0.21
 Nodes (12): BalanceChartProps, BalanceChartProps, BalanceChartDataPoint, ChartSeriesMode, computeYAxisBounds(), formatChartYLabel(), mapDailySeriesToChartData(), MappedBalanceChartData (+4 more)
 
 ### Community 22 - "devDependencies"
@@ -371,7 +376,7 @@ Nodes (59): CategoryCard, Badge(), badgeVariants, Card(), CardContent(), CardDes
 Cohesion: 0.25
 Nodes (6): @tailwindcss/vite@^4.1.17, vite@^7.0.4, @vitejs/plugin-react@^4.6.0, @tailwindcss/vite, vite, @vitejs/plugin-react
 
-### Community 32 - "react-native"
+### Community 32 - "navigation-and-fab.spec.tsx"
 
 Cohesion: 0.09
 Nodes (33): TabsLayout(), TransactionsScreen(), AppHeader(), AppHeaderProps, QuickTransactionFab(), QuickTransactionFabProps, ModalStateObserver(), renderFab() (+25 more)
@@ -476,10 +481,10 @@ Nodes (15): handleConfirmImport(), handleExportBackup(), handleConfirmDelete(), 
 Cohesion: 0.08
 Nodes (14): mockOpenDatabaseAsync, MockSqliteHandle, SqliteQueryHandle, toSqliteNamedParameters(), DashboardDataProbe(), DashboardSnapshot, toNodeParams(), silentLogger (+6 more)
 
-### Community 53 - "dropdown-menu.component.tsx"
+### Community 53 - "app-layout.component.tsx"
 
-Cohesion: 0.11
-Nodes (18): DropdownMenu(), DropdownMenuCheckboxItem(), DropdownMenuContent(), DropdownMenuItem(), DropdownMenuLabel(), DropdownMenuRadioItem(), DropdownMenuSeparator(), DropdownMenuShortcut() (+10 more)
+Cohesion: 0.09
+Nodes (27): AppLayout(), AppPage, CATEGORIES, DASHBOARD, PLANNINGS, RECURRENCES, SETTINGS, TRANSACTIONS (+19 more)
 
 ### Community 54 - "metro.config.js"
 
@@ -541,7 +546,7 @@ Nodes (4): interface, default_prompt, display_name, short_description
 Cohesion: 0.40
 Nodes (5): Copy, Fonts, Korean, Japanese and Chinese, Line breaking, Type
 
-### Community 70 - "ref_vitest"
+### Community 70 - "mobile/src/dashboard/pages/dashboard.page.spec.tsx"
 
 Cohesion: 0.06
 Nodes (31): categories, mockCoreServices, mocks, renderCategories(), mockCoreServices, pending, renderDashboard(), DatabaseGate() (+23 more)
@@ -556,7 +561,7 @@ Nodes (9): formatMigrationEntry(), generateFileContent(), main(), measureVisualW
 Cohesion: 0.40
 Nodes (5): scripts, android, start, test, typecheck
 
-### Community 73 - "database-settings-service-impl.ts"
+### Community 73 - "transaction-form.component.tsx"
 
 Cohesion: 0.16
 Nodes (9): DatabaseGateProps, DatabaseGateStatus, DatabaseGateErrorProps, DatabaseInfo, DatabaseMoveDestination, BackupExportResult, databaseSettingsService, databaseInfo (+1 more)
@@ -653,6 +658,8 @@ Nodes (7): From a downloaded APK (`apksigner`), From the release keystore (`keyt
 
 ### Community 95 - "DatabaseExecutor"
 
+### Community 95 - "DatabaseExecutor"
+
 Cohesion: 0.10
 Nodes (8): DatabaseAdapter, DatabaseExecutor, DatabaseService, TransactionRunner, DatabaseServiceImpl, normalizeComparableDate(), DatabaseUnitOfWork, SyncMutationTracker
 
@@ -661,7 +668,7 @@ Nodes (8): DatabaseAdapter, DatabaseExecutor, DatabaseService, TransactionRunner
 Cohesion: 0.09
 Nodes (39): CategoryForm(), formSchema, SchemaInput, SchemaOutput, Button(), CommandDialog(), Dialog(), DialogClose() (+31 more)
 
-### Community 97 - "ResizeObserverMock"
+### Community 100 - "where-clause-builder.helper.ts"
 
 Cohesion: 0.29
 Nodes (3): @testing-library/jest-dom@^8.0.0, ResizeObserverMock, @testing-library/jest-dom
@@ -691,7 +698,7 @@ Nodes (13): ColorButtonProps, ColorCircleProps, ColorCircleProps, BackupPayloadS
 Cohesion: 0.08
 Nodes (24): devDependencies, baseline-browser-mapping@^2.11.46, jsdom@^31.3.0, @tauri-apps/cli@^2.13.1, @testing-library/dom@^10.4.2, @testing-library/react@^16.3.3, @testing-library/user-event@^14.6.15, tw-animate-css@^1.4.0 (+16 more)
 
-### Community 108 - "app/\_layout.tsx"
+### Community 108 - "react/index.ts"
 
 Cohesion: 0.09
 Nodes (22): queryClient, RootContent(), RootLayout(), DatabaseGate(), DatabaseGateProps, DatabaseGateStatus, mockClose, mockCoreServices (+14 more)
@@ -726,10 +733,20 @@ Nodes (6): compareHlc(), formatHlc(), HlcClock, maxHlc(), ParsedHlc, parseHlc()
 Cohesion: 0.29
 Nodes (7): scripts, build, dev, preview, tauri, test, test:watch
 
+### Community 123 - "desktop/src/dashboard/pages/dashboard.page.spec.tsx"
+
+Cohesion: 0.18
+Nodes (6): BalanceCardProps, mockCoreServices, pending, renderDashboard(), BalanceCardProps, BalanceValues
+
 ### Community 124 - "desktop/src-tauri/capabilities/default.json"
 
 Cohesion: 0.33
 Nodes (5): description, identifier, permissions, $schema, windows
+
+### Community 125 - "mobile/src/database/components/database-gate.component.spec.tsx"
+
+Cohesion: 0.22
+Nodes (8): DatabaseGate(), DatabaseGateProps, DatabaseGateStatus, mockClose, mockCoreServices, mockInit, mockLoggerError, renderGate()
 
 ### Community 126 - "App.tsx"
 
@@ -756,7 +773,7 @@ Nodes (6): RecurrencesScreen(), SkeletonProps, RecurrencesPage(), mockCategories
 Cohesion: 0.14
 Nodes (13): @commitlint/config-conventional@^21.3.0, husky@^9.1.7, vitest@^5.1.2, vitest, name, overrides, lightningcss, private (+5 more)
 
-### Community 137 - "category-expense-calculation.helper.ts"
+### Community 138 - "recurrence-schedule.helper.ts"
 
 Cohesion: 0.12
 Nodes (15): filterCategories(), normalize(), categories, addToActivity(), buildSummary(), calculateCategoryExpenses(), CategoryActivity, CategoryBudgetSource (+7 more)
