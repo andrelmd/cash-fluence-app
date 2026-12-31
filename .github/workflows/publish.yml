@@ -2,8 +2,8 @@ name: "publish"
 
 on:
     push:
-        branches:
-            - release
+        tags:
+            - "cash-fluence-v*"
 
 jobs:
     preflight:
@@ -12,6 +12,16 @@ jobs:
             version: ${{ steps.read_version.outputs.version }}
         steps:
             - uses: actions/checkout@v7
+              with:
+                  fetch-depth: 0
+
+            - name: verify tag is on main
+              run: |
+                  git fetch --no-tags origin main
+                  if ! git merge-base --is-ancestor HEAD origin/main; then
+                      echo "::error::Tag '${GITHUB_REF_NAME}' (${GITHUB_SHA}) is not on the 'main' branch."
+                      exit 1
+                  fi
 
             - name: setup toolchain
               uses: jdx/mise-action@v4
@@ -25,6 +35,11 @@ jobs:
                   VERSION="$(node -p 'JSON.parse(require("node:fs").readFileSync("package.json", "utf8")).version')"
                   if [ -z "$VERSION" ]; then
                       echo "::error::Could not read version from root package.json"
+                      exit 1
+                  fi
+                  EXPECTED_TAG="cash-fluence-v${VERSION}"
+                  if [ "${GITHUB_REF_NAME}" != "${EXPECTED_TAG}" ]; then
+                      echo "::error::Tag '${GITHUB_REF_NAME}' does not match root package.json version '${VERSION}' (expected '${EXPECTED_TAG}')."
                       exit 1
                   fi
                   echo "version=${VERSION}" >> "$GITHUB_OUTPUT"

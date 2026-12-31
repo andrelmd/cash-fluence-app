@@ -479,7 +479,7 @@ dependencies = [
 
 [[package]]
 name = "cash-fluence"
-version = "0.7.1"
+version = "0.8.0"
 dependencies = [
  "axum",
  "dirs 6.0.0",
