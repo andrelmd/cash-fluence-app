@@ -3,7 +3,7 @@ import { useDeleteTransaction, useFetchCategories } from "@cash-fluence/core/rea
 import { cva } from "class-variance-authority"
 import { Dayjs } from "dayjs"
 import { motion } from "framer-motion"
-import { ArrowDownCircleIcon, ArrowUpCircleIcon, Calendar, CalendarCheck, Edit, Trash } from "lucide-react"
+import { ArrowDownCircleIcon, ArrowUpCircleIcon, Calendar, CalendarCheck, Edit, Trash, User } from "lucide-react"
 import { useMemo, useState } from "react"
 import { Badge } from "../../components/ui/badge.component"
 import { Button } from "../../components/ui/button.component"
@@ -54,6 +54,7 @@ export const TransactionCard = ({
 		paymentDate,
 		installmentCode,
 		paymentMethod,
+		createdBy,
 	} = transaction
 	const transactionIcon =
 		type === TransactionType.EXPENSE ? (
@@ -117,6 +118,12 @@ export const TransactionCard = ({
 									{installments && installments > 0 && (
 										<Badge variant="secondary" className="text-[10px] px-1.5 h-5 font-normal">
 											{currentInstallment}/{installments}x
+										</Badge>
+									)}
+									{createdBy && (
+										<Badge variant="outline" className="text-[10px] px-1.5 h-5 font-normal gap-1">
+											<User className="w-2.5 h-2.5" />
+											{createdBy}
 										</Badge>
 									)}
 								</div>

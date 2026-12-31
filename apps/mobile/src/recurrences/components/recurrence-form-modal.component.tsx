@@ -6,7 +6,12 @@ import {
 	TransactionType,
 	type SelectFieldOptions,
 } from "@cash-fluence/core"
-import { useFetchCategories, useUpdateRecurrence, useUpdateTransaction } from "@cash-fluence/core/react"
+import {
+	useFetchCategories,
+	useOptionalSync,
+	useUpdateRecurrence,
+	useUpdateTransaction,
+} from "@cash-fluence/core/react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import dayjs from "dayjs"
 import "dayjs/locale/pt-br"
@@ -38,11 +43,12 @@ const RECURRENCE_TYPE_OPTIONS: SelectFieldOptions[] = [
 	{ label: "Saída", value: String(TransactionType.EXPENSE) },
 ]
 
-const buildDefaultValues = (recurrence: Recurrence | null): RecurrenceFormInput => ({
+const buildDefaultValues = (recurrence: Recurrence | null, defaultOwnerName = ""): RecurrenceFormInput => ({
 	id: recurrence?.id ?? null,
 	type: recurrence ? String(recurrence.type) : String(TransactionType.EXPENSE),
 	amount: currencyMask(recurrence?.amount),
 	description: recurrence?.description ?? "",
+	createdBy: recurrence ? (recurrence.createdBy ?? "") : defaultOwnerName,
 	categoryIds: recurrence?.categoryIds ?? [],
 	month: recurrence?.dueDate ? String(recurrence.dueDate.month()) : String(dayjs().month()),
 	day: recurrence?.dueDate ? String(recurrence.dueDate.date()) : String(dayjs().date()),
@@ -53,6 +59,8 @@ export const RecurrenceFormModal = ({ open, onOpenChange, recurrence, onClose }:
 	const { data: categories } = useFetchCategories()
 	const { mutateAsync: updateRecurrence, isPending: isUpdatingRecurrence } = useUpdateRecurrence()
 	const { mutateAsync: createTransaction, isPending: isCreatingTransaction } = useUpdateTransaction()
+	const sync = useOptionalSync()
+	const defaultOwnerName = sync?.status.deviceState?.ownerName ?? ""
 
 	const {
 		control,
@@ -63,7 +71,7 @@ export const RecurrenceFormModal = ({ open, onOpenChange, recurrence, onClose }:
 		formState: { errors, isSubmitting },
 	} = useForm<RecurrenceFormInput, unknown, RecurrenceFormOutput>({
 		resolver: zodResolver(recurrenceFormSchema),
-		defaultValues: buildDefaultValues(recurrence),
+		defaultValues: buildDefaultValues(recurrence, defaultOwnerName),
 	})
 
 	const watchedMonth = useWatch({ control, name: "month" })
@@ -101,11 +109,11 @@ export const RecurrenceFormModal = ({ open, onOpenChange, recurrence, onClose }:
 
 	useEffect(() => {
 		if (open) {
-			reset(buildDefaultValues(recurrence))
+			reset(buildDefaultValues(recurrence, defaultOwnerName))
 		} else {
-			reset(buildDefaultValues(null))
+			reset(buildDefaultValues(null, defaultOwnerName))
 		}
-	}, [open, recurrence, reset])
+	}, [open, recurrence, defaultOwnerName, reset])
 
 	const isEditing = recurrence !== null
 	const isBusy = isSubmitting || isUpdatingRecurrence || isCreatingTransaction
@@ -128,6 +136,7 @@ export const RecurrenceFormModal = ({ open, onOpenChange, recurrence, onClose }:
 						description: data.description,
 						type: data.type as TransactionType,
 						categoryIds: data.categoryIds,
+						createdBy: data.createdBy ?? null,
 						dueDate,
 					}),
 					saveInInstallments: false,
@@ -138,6 +147,7 @@ export const RecurrenceFormModal = ({ open, onOpenChange, recurrence, onClose }:
 				new Recurrence({
 					id: data.id,
 					amount: data.amount,
+					createdBy: data.createdBy ?? null,
 					description: data.description,
 					type: data.type as TransactionType,
 					categoryIds: data.categoryIds,
@@ -230,6 +240,20 @@ export const RecurrenceFormModal = ({ open, onOpenChange, recurrence, onClose }:
 										value={field.value}
 										onChangeText={field.onChange}
 										error={errors.description?.message}
+									/>
+								)}
+							/>
+
+							<Controller
+								control={control}
+								name="createdBy"
+								render={({ field }) => (
+									<TextField
+										label="Feito por (opcional)"
+										placeholder="Ex.: André ou Jessica"
+										value={field.value ?? ""}
+										onChangeText={field.onChange}
+										error={errors.createdBy?.message}
 									/>
 								)}
 							/>

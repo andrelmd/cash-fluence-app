@@ -62,6 +62,7 @@ export * from "./helpers/balance-summary-calculation.helper"
 export * from "./helpers/category-expense-calculation.helper"
 export * from "./helpers/category-to-kebab-case.helper"
 export * from "./helpers/daily-series-calculation.helper"
+export * from "./helpers/person-summary-calculation.helper"
 export * from "./helpers/transaction-calculations.helper"
 
 // Interfaces
@@ -100,6 +101,23 @@ export * from "./recurrences/services/recurrences.service"
 // Services
 export type * from "./services/core-services.interface"
 export * from "./services/create-core-services.helper"
+
+// Sync
+export * from "./sync/constants/sync.constants"
+export * from "./sync/entities/sync-device-state.model"
+export * from "./sync/entities/sync-peer.model"
+export * from "./sync/entities/sync-peer-repository"
+export * from "./sync/entities/sync-state-repository"
+export * from "./sync/entities/sync-tombstone.model"
+export * from "./sync/entities/sync-tombstone-repository"
+export * from "./sync/helpers/hlc-clock.helper"
+export * from "./sync/helpers/sync-crypto.helper"
+export type * from "./sync/interfaces/lan-sync-transport.interface"
+export type * from "./sync/interfaces/sync-mutation-tracker.interface"
+export * from "./sync/schemas/sync-protocol.schema"
+export * from "./sync/services/pairing.service"
+export * from "./sync/services/sync-coordinator.service"
+export * from "./sync/services/sync-engine.service"
 
 // Transactions
 export * from "./transactions/constants/transaction-filter-type.constants"

@@ -64,7 +64,9 @@ describe("ExpoSqliteAdapter", () => {
 		await adapter.init()
 
 		expect(mockOpenDatabaseAsync).toHaveBeenCalledWith("cash_fluence.db")
-		expect(db.execAsync).toHaveBeenCalledWith("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;")
+		expect(db.execAsync).toHaveBeenCalledWith(
+			"PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000; PRAGMA foreign_keys = ON;"
+		)
 		expect(db.getFirstAsync).toHaveBeenCalledWith("PRAGMA user_version;")
 		expect(db.execAsync).toHaveBeenCalledWith("PRAGMA foreign_keys = OFF;")
 		expect(db.execAsync).toHaveBeenCalledWith("BEGIN IMMEDIATE;")
@@ -85,7 +87,9 @@ describe("ExpoSqliteAdapter", () => {
 
 		await adapter.init()
 
-		expect(db.execAsync).toHaveBeenCalledWith("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;")
+		expect(db.execAsync).toHaveBeenCalledWith(
+			"PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000; PRAGMA foreign_keys = ON;"
+		)
 		expect(db.execAsync).toHaveBeenLastCalledWith("PRAGMA foreign_keys = ON;")
 		expect(db.execAsync).not.toHaveBeenCalledWith("BEGIN IMMEDIATE;")
 	})

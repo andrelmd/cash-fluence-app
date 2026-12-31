@@ -11,6 +11,9 @@ export class Recurrence {
 	dueDate: Dayjs
 	nextExecutionDate: Dayjs
 	categoryIds: number[]
+	createdBy: string | null
+	syncId?: string
+	updatedAtHlc?: string
 
 	constructor({
 		amount,
@@ -21,6 +24,9 @@ export class Recurrence {
 		categoryIds = [],
 		id = null,
 		nextExecutionDate = getNextExecutionDate(dayjs()),
+		createdBy = null,
+		syncId,
+		updatedAtHlc,
 	}: {
 		amount: number
 		dueDate: Dayjs
@@ -30,6 +36,9 @@ export class Recurrence {
 		id?: number | null
 		createDate?: Dayjs
 		nextExecutionDate?: Dayjs
+		createdBy?: string | null
+		syncId?: string
+		updatedAtHlc?: string
 	}) {
 		this.id = id
 		this.amount = amount
@@ -39,5 +48,8 @@ export class Recurrence {
 		this.categoryIds = categoryIds
 		this.dueDate = dueDate.startOf("day")
 		this.nextExecutionDate = nextExecutionDate.startOf("day")
+		this.createdBy = createdBy?.trim() || null
+		this.syncId = syncId
+		this.updatedAtHlc = updatedAtHlc
 	}
 }

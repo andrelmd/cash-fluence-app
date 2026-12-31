@@ -34,6 +34,7 @@ export const recurrenceFormSchema = z
 			.transform(currencyMaskToNumber)
 			.pipe(z.number("Digite um valor válido").finite("Digite um valor válido").min(1, "Valor inválido")),
 		description: z.string("Digite uma descrição válida").trim().min(1, "Digite uma descrição válida"),
+		createdBy: z.string().nullable().optional(),
 		categoryIds: z.array(z.coerce.number()).default([]),
 		month: requiredIntFromInput("Selecione um mês válido").pipe(
 			z.number("Selecione um mês válido").min(0, "Mês inválido").max(11, "Mês inválido")

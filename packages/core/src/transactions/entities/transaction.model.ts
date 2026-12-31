@@ -14,6 +14,10 @@ export class Transaction {
 	categoryIds: number[]
 	installmentCode: string | null
 	paymentMethod: string | null
+	createdBy: string | null
+	syncId?: string
+	updatedAtHlc?: string
+	paymentUpdatedAtHlc?: string
 
 	constructor({
 		amount,
@@ -28,6 +32,10 @@ export class Transaction {
 		installments = null,
 		installmentCode = null,
 		paymentMethod = null,
+		createdBy = null,
+		syncId,
+		updatedAtHlc,
+		paymentUpdatedAtHlc,
 	}: {
 		amount: number
 		dueDate: Dayjs
@@ -41,6 +49,10 @@ export class Transaction {
 		installments?: number | null
 		installmentCode?: string | null
 		paymentMethod?: string | null
+		createdBy?: string | null
+		syncId?: string
+		updatedAtHlc?: string
+		paymentUpdatedAtHlc?: string
 	}) {
 		this.id = id
 		this.amount = amount
@@ -54,5 +66,9 @@ export class Transaction {
 		this.paymentDate = paymentDate?.endOf("day") || null
 		this.installmentCode = installmentCode || null
 		this.paymentMethod = paymentMethod || null
+		this.createdBy = createdBy?.trim() || null
+		this.syncId = syncId
+		this.updatedAtHlc = updatedAtHlc
+		this.paymentUpdatedAtHlc = paymentUpdatedAtHlc
 	}
 }

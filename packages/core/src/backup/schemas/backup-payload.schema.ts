@@ -22,6 +22,7 @@ const TransactionBackupSchema = z.object({
 	installments: z.number().int().nullable(),
 	installmentCode: z.string().nullable(),
 	paymentMethod: z.string().nullable(),
+	createdBy: z.string().nullable().optional(),
 	categoryId: z.number().int().nullable().optional(),
 })
 
@@ -46,6 +47,7 @@ const RecurrenceBackupSchema = z.object({
 	createDate: z.iso.datetime({ offset: true }),
 	dueDate: z.iso.datetime({ offset: true }),
 	nextExecutionDate: z.iso.datetime({ offset: true }),
+	createdBy: z.string().nullable().optional(),
 	categoryId: z.number().int().nullable().optional(),
 })
 

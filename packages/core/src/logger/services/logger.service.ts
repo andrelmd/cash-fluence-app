@@ -16,7 +16,13 @@ export class LoggerService implements Logger {
 	}
 
 	private format(level: LogLevel, params: unknown[]): string {
-		const body = params.map((item) => (typeof item === "string" ? item : JSON.stringify(item))).join(" ")
+		const body = params
+			.map((item) => {
+				if (typeof item === "string") return item
+				if (item instanceof Error) return item.message || item.name
+				return JSON.stringify(item)
+			})
+			.join(" ")
 		return `[${this.now().toISOString()}] [${level}]: ${body}`
 	}
 }

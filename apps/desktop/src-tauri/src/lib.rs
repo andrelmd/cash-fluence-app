@@ -1,12 +1,15 @@
 use dotenv::dotenv;
 
 pub mod database;
+pub mod lan_sync;
 pub mod sql_transaction;
 pub mod migrations {
     pub mod v1;
     pub mod v2;
 	pub mod v3;
 	pub mod v4;
+	pub mod v5;
+	pub mod v6;
 }
 
 pub mod logger;
@@ -15,6 +18,8 @@ use crate::migrations::v1::execute_migration as execute_migration_v1;
 use crate::migrations::v2::execute_migration as execute_migration_v2;
 use crate::migrations::v3::execute_migration as execute_migration_v3;
 use crate::migrations::v4::execute_migration as execute_migration_v4;
+use crate::migrations::v5::execute_migration as execute_migration_v5;
+use crate::migrations::v6::execute_migration as execute_migration_v6;
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
@@ -37,6 +42,7 @@ pub fn run() {
 
     tauri::Builder::default()
         .manage(sql_transaction::SqlTransactionState::default())
+        .manage(lan_sync::LanSyncState::default())
         .plugin(tauri_plugin_process::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
         .plugin(tauri_plugin_dialog::init())
@@ -49,6 +55,8 @@ pub fn run() {
                         execute_migration_v2(),
                         execute_migration_v3(),
                         execute_migration_v4(),
+                        execute_migration_v5(),
+                        execute_migration_v6(),
                     ],
                 )
                 .build(),
@@ -68,7 +76,13 @@ pub fn run() {
             sql_transaction::tx_select,
             sql_transaction::tx_execute,
             sql_transaction::commit_sql_transaction,
-            sql_transaction::rollback_sql_transaction
+            sql_transaction::rollback_sql_transaction,
+            lan_sync::lan_sync_start,
+            lan_sync::lan_sync_stop,
+            lan_sync::lan_sync_update_txt,
+            lan_sync::lan_sync_get_local_address,
+            lan_sync::lan_sync_send_request,
+            lan_sync::lan_sync_respond_request
         ])
         .run(context)
         .expect("error while running tauri application");

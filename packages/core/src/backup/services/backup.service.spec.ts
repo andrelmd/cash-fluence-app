@@ -38,6 +38,9 @@ const createInMemoryRelationalHarness = () => {
 		[Tables.RECURRENCES]: [],
 		[Tables.RECURRENCE_CATEGORIES]: [],
 		[Tables.LOCKS]: [],
+		[Tables.SYNC_DEVICE_STATE]: [],
+		[Tables.SYNC_PEERS]: [],
+		[Tables.SYNC_TOMBSTONES]: [],
 	}
 
 	const cloneStore = (source: Record<Tables, RawRow[]>): Record<Tables, RawRow[]> => ({
@@ -48,6 +51,9 @@ const createInMemoryRelationalHarness = () => {
 		[Tables.RECURRENCES]: source[Tables.RECURRENCES].map((row) => ({ ...row })),
 		[Tables.RECURRENCE_CATEGORIES]: source[Tables.RECURRENCE_CATEGORIES].map((row) => ({ ...row })),
 		[Tables.LOCKS]: source[Tables.LOCKS].map((row) => ({ ...row })),
+		[Tables.SYNC_DEVICE_STATE]: source[Tables.SYNC_DEVICE_STATE].map((row) => ({ ...row })),
+		[Tables.SYNC_PEERS]: source[Tables.SYNC_PEERS].map((row) => ({ ...row })),
+		[Tables.SYNC_TOMBSTONES]: source[Tables.SYNC_TOMBSTONES].map((row) => ({ ...row })),
 	})
 
 	const toRawPersistenceRow = (data: Record<string, unknown>): RawRow => {
@@ -276,6 +282,7 @@ describe("BackupService", () => {
 					installments: null,
 					installmentCode: null,
 					paymentMethod: "pix",
+					createdBy: null,
 					categoryId: null,
 				},
 			])
@@ -290,6 +297,7 @@ describe("BackupService", () => {
 					createDate: "2026-01-01T00:00:00.000Z",
 					dueDate: "2026-01-15T00:00:00.000Z",
 					nextExecutionDate: "2026-05-15T00:00:00.000Z",
+					createdBy: null,
 					categoryId: null,
 				},
 			])
@@ -634,7 +642,7 @@ describe("BackupService", () => {
 			const queryBuilder = new QueryBuilder(dataMapper)
 
 			db.exec("PRAGMA foreign_keys = OFF;")
-			for (const fileName of ["v1.sql", "v2.sql", "v3.sql", "v4.sql"]) {
+			for (const fileName of ["v1.sql", "v2.sql", "v3.sql", "v4.sql", "v5.sql", "v6.sql"]) {
 				db.exec(readFileSync(resolve(sqlDir, fileName), "utf8"))
 			}
 			const fkErrors = db.prepare("PRAGMA foreign_key_check;").all()
@@ -904,7 +912,7 @@ describe("BackupService", () => {
 				const remainingCategories = await executor.find<{ id: number; name: string }>({
 					table: Tables.CATEGORIES,
 				})
-				expect(remainingCategories).toEqual([
+				expect(remainingCategories).toMatchObject([
 					{ id: 9001, name: "Substituta", color: "emerald", monthlyLimit: null },
 				])
 				expect(await executor.find({ table: Tables.TRANSACTIONS })).toEqual([])
@@ -1111,7 +1119,7 @@ describe("BackupService", () => {
 				)
 
 				// Every prior row across all 6 tables must remain 100% intact after SQLite ROLLBACK
-				expect(await executor.find({ table: Tables.CATEGORIES })).toEqual([
+				expect(await executor.find({ table: Tables.CATEGORIES })).toMatchObject([
 					{ id: 1, name: "Original", color: "teal", monthlyLimit: 500 },
 				])
 				const txs = await executor.find<{ id: number; description: string }>({ table: Tables.TRANSACTIONS })
@@ -1121,7 +1129,7 @@ describe("BackupService", () => {
 				expect(await executor.find({ table: Tables.TRANSACTION_CATEGORIES })).toEqual([
 					{ transactionId: 10, categoryId: 1 },
 				])
-				expect(await executor.find({ table: Tables.PLANNINGS })).toEqual([
+				expect(await executor.find({ table: Tables.PLANNINGS })).toMatchObject([
 					{ id: 20, amount: 500, categoryId: 1, month: 4, year: 2026 },
 				])
 				const recs = await executor.find<{ id: number; description: string }>({ table: Tables.RECURRENCES })

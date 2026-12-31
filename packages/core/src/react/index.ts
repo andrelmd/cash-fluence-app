@@ -1,5 +1,6 @@
 export * from "./contexts/core-services.context"
 export * from "./contexts/period-filter.context"
+export * from "./contexts/sync.context"
 export * from "./hooks/use-dashboard-data.hook"
 export * from "./hooks/use-delayed-loading.hook"
 export * from "./hooks/use-delete-category.hook"

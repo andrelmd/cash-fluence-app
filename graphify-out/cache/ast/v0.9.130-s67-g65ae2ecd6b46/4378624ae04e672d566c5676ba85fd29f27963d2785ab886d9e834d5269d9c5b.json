@@ -1,0 +1,13 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_apps_mobile_modules_lan_sync_native_android_build_gradle",
+			"label": "build.gradle",
+			"file_type": "code",
+			"source_file": "apps/mobile/modules/lan-sync-native/android/build.gradle",
+			"source_location": "L1"
+		}
+	],
+	"edges": [],
+	"raw_calls": []
+}

@@ -1,0 +1,1732 @@
+{
+	"nodes": [
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"label": "mod.rs",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L1"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_service_type",
+			"label": "SERVICE_TYPE",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L16"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_default_sync_port",
+			"label": "DEFAULT_SYNC_PORT",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L17"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_request_timeout_secs",
+			"label": "REQUEST_TIMEOUT_SECS",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L18"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_localsyncaddress",
+			"label": "LocalSyncAddress",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L22",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstartoptions",
+			"label": "LanSyncStartOptions",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L29",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansynctxtupdate",
+			"label": "LanSyncTxtUpdate",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L40",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_discoveredpeerpayload",
+			"label": "DiscoveredPeerPayload",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L48",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_incomingrequestpayload",
+			"label": "IncomingRequestPayload",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L61",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_outgoingresponsepayload",
+			"label": "OutgoingResponsePayload",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L69",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"label": "RunningSession",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L74",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "servicedaemon",
+			"label": "ServiceDaemon",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"_rust_use_roots": ["mdns_sd"]
+		},
+		{
+			"id": "sender",
+			"label": "Sender",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/lan_sync/mod.rs"
+		},
+		{
+			"id": "mutex",
+			"label": "Mutex",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"_rust_use_roots": ["tokio"]
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"label": "LanSyncState",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L86",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"label": "ServerContext",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L92",
+			"_rust_declaration_count": 1
+		},
+		{
+			"id": "apphandle",
+			"label": "AppHandle",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"_rust_use_roots": ["tauri"]
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_build_txt_properties",
+			"label": "build_txt_properties()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L97"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"label": "register_mdns_service()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L118"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"label": "forward_to_frontend()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L152"
+		},
+		{
+			"id": "statuscode",
+			"label": "StatusCode",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"_rust_use_roots": ["axum"]
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_pair",
+			"label": "handle_pair()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L200"
+		},
+		{
+			"id": "state",
+			"label": "State",
+			"file_type": "code",
+			"source_file": "",
+			"source_location": "",
+			"origin_file": "$graphify-root$/apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"_rust_use_roots": ["axum"]
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_exchange",
+			"label": "handle_exchange()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L204"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"label": "lan_sync_start()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"label": "lan_sync_stop()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L354"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"label": "lan_sync_update_txt()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L373"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_get_local_address",
+			"label": "lan_sync_get_local_address()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L400"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"label": "lan_sync_send_request()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L408"
+		},
+		{
+			"id": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_respond_request",
+			"label": "lan_sync_respond_request()",
+			"file_type": "code",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L447"
+		}
+	],
+	"edges": [
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "hashmap",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L1",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "std",
+				"segments": ["std", "collections", "HashMap"],
+				"absolute": false,
+				"written": "std::collections::HashMap"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "socketaddr",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L2",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "std",
+				"segments": ["std", "net", "SocketAddr"],
+				"absolute": false,
+				"written": "std::net::SocketAddr"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "arc",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L3",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "std",
+				"segments": ["std", "sync", "Arc"],
+				"absolute": false,
+				"written": "std::sync::Arc"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "duration",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L4",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "std",
+				"segments": ["std", "time", "Duration"],
+				"absolute": false,
+				"written": "std::time::Duration"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "state",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L6",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "axum",
+				"segments": ["axum", "extract", "State"],
+				"absolute": false,
+				"written": "axum::extract::State"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "statuscode",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L7",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "axum",
+				"segments": ["axum", "http", "StatusCode"],
+				"absolute": false,
+				"written": "axum::http::StatusCode"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "post",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L8",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "axum",
+				"segments": ["axum", "routing", "post"],
+				"absolute": false,
+				"written": "axum::routing::post"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "axum",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L9",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_group": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "router",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L9",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "axum",
+				"segments": ["axum", "Router"],
+				"absolute": false,
+				"written": "axum::Router"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "mdns_sd",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L10",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_group": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "servicedaemon",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L10",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "mdns_sd",
+				"segments": ["mdns_sd", "ServiceDaemon"],
+				"absolute": false,
+				"written": "mdns_sd::ServiceDaemon"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "serviceevent",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L10",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "mdns_sd",
+				"segments": ["mdns_sd", "ServiceEvent"],
+				"absolute": false,
+				"written": "mdns_sd::ServiceEvent"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "serviceinfo",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L10",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "mdns_sd",
+				"segments": ["mdns_sd", "ServiceInfo"],
+				"absolute": false,
+				"written": "mdns_sd::ServiceInfo"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "serde",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L11",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_group": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "deserialize",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L11",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "serde",
+				"segments": ["serde", "Deserialize"],
+				"absolute": false,
+				"written": "serde::Deserialize"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "serialize",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L11",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "serde",
+				"segments": ["serde", "Serialize"],
+				"absolute": false,
+				"written": "serde::Serialize"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "tauri",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L12",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_group": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "apphandle",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L12",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "tauri",
+				"segments": ["tauri", "AppHandle"],
+				"absolute": false,
+				"written": "tauri::AppHandle"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "emitter",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L12",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "tauri",
+				"segments": ["tauri", "Emitter"],
+				"absolute": false,
+				"written": "tauri::Emitter"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "sync",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L13",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_group": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "oneshot",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L13",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "tokio",
+				"segments": ["tokio", "sync", "oneshot"],
+				"absolute": false,
+				"written": "tokio::sync::oneshot"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "mutex",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L13",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "tokio",
+				"segments": ["tokio", "sync", "Mutex"],
+				"absolute": false,
+				"written": "tokio::sync::Mutex"
+			},
+			"_rust_use_binding": true
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "uuid",
+			"relation": "imports_from",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L14",
+			"weight": 1.0,
+			"context": "import",
+			"_rust_use_module_path": {
+				"root": "uuid",
+				"segments": ["uuid", "Uuid"],
+				"absolute": false,
+				"written": "uuid::Uuid"
+			}
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_service_type",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L16",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_default_sync_port",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L17",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_request_timeout_secs",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L18",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_localsyncaddress",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L22",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstartoptions",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L29",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansynctxtupdate",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L40",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_discoveredpeerpayload",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L48",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_incomingrequestpayload",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L61",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_outgoingresponsepayload",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L69",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L74",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"target": "servicedaemon",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L75",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_localsyncaddress",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L80",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"target": "sender",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L81",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"target": "mutex",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L82",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L86",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"target": "mutex",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L87",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_runningsession",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L87",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"target": "mutex",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L88",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"target": "sender",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L88",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_outgoingresponsepayload",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L88",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L92",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"target": "apphandle",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L93",
+			"weight": 1.0,
+			"context": "field"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"target": "mutex",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L94",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"target": "sender",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L94",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_outgoingresponsepayload",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L94",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_build_txt_properties",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L97",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L118",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"target": "servicedaemon",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L118",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L152",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L152",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"target": "statuscode",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L152",
+			"weight": 1.0,
+			"context": "return_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_pair",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L200",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_pair",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L200",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_pair",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L200",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_pair",
+			"target": "statuscode",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L200",
+			"weight": 1.0,
+			"context": "return_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_exchange",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L204",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_exchange",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L204",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_exchange",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_servercontext",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L204",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_exchange",
+			"target": "statuscode",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L204",
+			"weight": 1.0,
+			"context": "return_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"target": "apphandle",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstartoptions",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_localsyncaddress",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L209",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L354",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L354",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L354",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L373",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L373",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L373",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansynctxtupdate",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L373",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_get_local_address",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L400",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_get_local_address",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L400",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_get_local_address",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L400",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_get_local_address",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_localsyncaddress",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L400",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L408",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_outgoingresponsepayload",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L408",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_rs",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_respond_request",
+			"relation": "contains",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L447",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_respond_request",
+			"target": "state",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L447",
+			"weight": 1.0,
+			"context": "parameter_type"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_respond_request",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lansyncstate",
+			"relation": "references",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L447",
+			"weight": 1.0,
+			"context": "generic_arg"
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_build_txt_properties",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L132",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_pair",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L201",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_handle_exchange",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L205",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L261",
+			"weight": 1.0
+		},
+		{
+			"source": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"target": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"relation": "calls",
+			"context": "call",
+			"confidence": "EXTRACTED",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L383",
+			"weight": 1.0
+		}
+	],
+	"raw_calls": [
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "take",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L129"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "chars",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L129"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "is_ascii_alphanumeric",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L129"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L134"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "get_fullname",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L144"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L145"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_register_mdns_service",
+			"callee": "register",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L145"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"callee": "emit",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L171"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"callee": "timeout",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tokio::time",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L180"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_forward_to_frontend",
+			"callee": "unwrap_or",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L182"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "as_ref",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L215"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L219"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "local_ip",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "local_ip_address",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L219"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "bind",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tokio::net::TcpListener",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L223"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L225"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "bind",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tokio::net::TcpListener",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L225"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "port",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L229"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L229"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "local_addr",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L229"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "with_state",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L244"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "route",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L244"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "route",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L244"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "post",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L245"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "post",
+			"is_member_call": false,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L246"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "spawn",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "tokio",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L250"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "with_graceful_shutdown",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L251"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L260"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L273"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "browse",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L273"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "spawn",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "std::thread",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L281"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_properties",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L285"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "unwrap_or_default",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L286"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_property_val_str",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L286"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "into_iter",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L294"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_addresses_v4",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L294"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "unwrap_or",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L300"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_property_val_str",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L300"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "unwrap_or",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L304"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_property_val_str",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L304"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_port",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L309"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "unwrap_or_default",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L310"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_property_val_str",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L310"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_property_val_str",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L314"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "unwrap_or_default",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L315"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_property_val_str",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L315"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "try_lock",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L321"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "get_fullname",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L322"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "emit",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L325"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "try_lock",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L328"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_start",
+			"callee": "emit",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L330"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"callee": "take",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L357"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"callee": "unregister",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L361"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"callee": "shutdown",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L362"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"callee": "take",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L363"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_stop",
+			"callee": "clear",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L366"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"callee": "as_mut",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L378"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_update_txt",
+			"callee": "unregister",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L382"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_get_local_address",
+			"callee": "as_ref",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L404"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "starts_with",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L414"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L421"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "timeout",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L421"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "builder",
+			"is_member_call": false,
+			"is_scoped_call": true,
+			"scope_qualifier": "reqwest::Client",
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L421"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L426"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "body",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L426"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "header",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L426"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "post",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L426"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "as_u16",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L434"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "status",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L434"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "map_err",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L435"
+		},
+		{
+			"caller_nid": "$graphify-root$_apps_desktop_src_tauri_src_lan_sync_mod_lan_sync_send_request",
+			"callee": "text",
+			"is_member_call": true,
+			"source_file": "apps/desktop/src-tauri/src/lan_sync/mod.rs",
+			"source_location": "L435"
+		}
+	]
+}
